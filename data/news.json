@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:45:56.412Z",
+  "generatedAt": "2026-12-05T23:51:14.875Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,7 +16,7 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 21,
+      "total": 20,
       "items": [
         {
           "title": "원앤원, 외식 프랜차이즈에 AI 접목…가맹점 지원 경쟁력 강화",
@@ -55,7 +55,7 @@
           "source": "Naver Blog",
           "sourceInitial": "Na",
           "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-05T14:35:12.000Z",
+          "publishedAt": "2026-12-05T20:35:12.000Z",
           "tags": [
             "프랜차이즈"
           ],
@@ -143,8 +143,22 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 30,
+      "total": 29,
       "items": [
+        {
+          "title": "세계식량가격지수 두 달 연속 하락…설탕 9.7%↓·쌀 4.8%↑",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jaXR2R2d6WlNvSWtFOWpNVU8tV1N5OFAzZ0YxTTItSmhwRWRTVmxwY0RJSTM5Z040MFMxTnJyVWoyRkhiZWw1TjdscmFtOW1ZQnlEems4R1d4QXFFNFhTM3Q5UQ?oc=5",
+          "source": "조세금융신문",
+          "sourceInitial": "조세",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-05T22:34:44.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": true
+        },
         {
           "title": "11월 세계식량가격지수, 전월보다 1.3% 하락",
           "summary": "",
@@ -157,7 +171,7 @@
             "가격"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "매운맛 라면 12종 비교해 보니…매운맛 최대 6.9배·가격 2배 차이, 나트륨 함량도 ‘천차만별’",
@@ -181,6 +195,20 @@
           "sourceInitial": "유스",
           "sourceColor": "#333333",
           "publishedAt": "2026-12-04T21:11:15.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "USDA 낙농 시장 뉴스: CME 현물, 연방 주문 가격, 생산·냉장 보관 - 뉴스 및 통계",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWTQxdjJEc3RFZkY4TUM3NFZkOVBGOVNxYmdmNU9CVThxMWhyWFA4bXBBUW1UOHBJRkh0a2xnWjl1Z1gtODlXYTNuUVJOZlhDenpWTzRZNWxqMWJJSG9DY1VJYnYxMGQtOURIQlFvRm9xUHgxRlNIVHpSeUdTam5UTWpDeEVyQkV2WEhleDFzQmloUmF0YTJWUlF0UUNjZw?oc=5",
+          "source": "IndexBox",
+          "sourceInitial": "In",
+          "sourceColor": "#3a6ea5",
+          "publishedAt": "2026-12-04T20:30:31.000Z",
           "tags": [
             "가격"
           ],
@@ -228,34 +256,6 @@
           ],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "“원가 이하 수가로는 K-의료 AI 미래 없다”",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1PZTlhM1h4eFVlSm9PV3lsblhfT3Z6dER3MEFOTElIV1A0YTVlV2Y5VWNkZ2tVLXhDRG9V?oc=5",
-          "source": "식약일보",
-          "sourceInitial": "식약",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-04T06:40:00.000Z",
-          "tags": [
-            "원가"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "CJ제일제당 | 미국 라이신 업황 개선과 식품 가격 인상, 2027년 이익 회복의 조건",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbnpnTkJiaVN2OUtycnVkUVlvMEJqVllmZmMybnBwQ3NXMHQ0aDRlLWlrVGdTakV5c1NleWp3LXZnLXdubDVRcGlIcWpTS19FSHBiRzJZMy1fVGJCS0ppSnhWWnhsbjhJUkZhQ3lidS1sVWZ4RTJ5SVdUUDY5MVNpam56NHpqY28z?oc=5",
-          "source": "네이버 프리미엄콘텐츠",
-          "sourceInitial": "네이",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-04T06:26:00.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -268,7 +268,7 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 12,
+      "total": 11,
       "items": [
         {
           "title": "[유통 Pick] 연말 판촉·팝업 운영…저당 원재료 거래 증가",
@@ -299,6 +299,18 @@
           "feat": false
         },
         {
+          "title": "명세CMK, 올인원 병원 급식 시스템 '이모스 리젠' 출시",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00dXlsM0wwQlhuZG9mcFQtdERxODFiRFFiVUZHb1RLSktBdE56Ry1DNUVYMHpkNnNfcDV1V0tFb2tydVdvU0xyeDF4cjdFc3JYVnMwQVFVRVNRUU0zZVhPVjh2TGFxcWJVQ3NkQw?oc=5",
+          "source": "메디칼타임즈",
+          "sourceInitial": "메디",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-05T16:47:17.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
           "title": "농식품부·aT, 농산물 직거래 구매상담회 개최",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tY1BmWU84b0pCcEhyOHJ2ZHY2UDJiSjUzMlptdTNSYUtGU3A1OUN0ZUxYTUlVTktUMFI2UUc1QzJIQ2p6RlNISkk4eVpYLXNLLXg3SDE4UjZoN2NpbS0yMjlQWllNN1lReEY4?oc=5",
@@ -306,18 +318,6 @@
           "sourceInitial": "BB",
           "sourceColor": "#1a4d8f",
           "publishedAt": "2026-12-05T02:45:26.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "명세CMK, 올인원 병원 급식 시스템 '이모스 리젠' 출시",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00dXlsM0wwQlhuZG9mcFQtdERxODFiRFFiVUZHb1RLSktBdE56Ry1DNUVYMHpkNnNfcDV1V0tFb2tydVdvU0xyeDF4cjdFc3JYVnMwQVFVRVNRUU0zZVhPVjh2TGFxcWJVQ3NkQw?oc=5",
-          "source": "메디칼타임즈",
-          "sourceInitial": "메디",
-          "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-04T16:20:05.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -381,7 +381,7 @@
         "식품 물가 정부 대책",
         "식품 안전 규제"
       ],
-      "total": 9,
+      "total": 7,
       "items": [
         {
           "title": "국제유가 상승 및 농산물 가격 강세 여파 2월 소비자물가 3.1% 상승",
@@ -426,34 +426,6 @@
           "feat": false
         },
         {
-          "title": "식약처 내년 예산 역대 최대 8850억원…식품안전 AI 전환·K-푸드 수출 지원 강화",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kai1YdzNmLU9fRzhybTNDY2NyWXl3QkxXdkdmUngyeVFWMm1tS0FGcUtLdmNyT25Ra09JbnN4cG4zS3JPNnNnOFZYNDYwZ2EwNWZ6aDhqTW9GS2dHM1hrQkcxZVQ0S1JpNGJFMw?oc=5",
-          "source": "푸드아이콘",
-          "sourceInitial": "푸드",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-03T23:42:00.000Z",
-          "tags": [
-            "식약처"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "농식품부 내년 예산 22조8,536억원…농축산물 소비 지원 확대",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JZkhESEoxaXhmblBRX2UwZnhPbjFVSnF1YjhEcGtKQ2tJQ3FzZEJEUjFKYnJMZk52S3gtU2ktMVprRUtRdmoyY19aTW5Qc2dZLXBqUm1rbkhBRGozbUU2bkNhbHo1cDg?oc=5",
-          "source": "한국식품의약신문",
-          "sourceInitial": "한국",
-          "sourceColor": "#8a5cc4",
-          "publishedAt": "2026-12-03T22:05:01.000Z",
-          "tags": [
-            "농식품부"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "보조금 역대급 늘렸는데도 소득 15% 깎인 미국 농가, 연료비·축산 부진 이중고",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNakVKbkRPUF9fYUFIbUV2VElHZVlpQlkwSFQ4VFNIalpFZklZYTBCVmppRFFmS1huY3oxOWo3OWZwbjMyYkVtVDNzRTVwa0lOTXZqdDJzWlhHUTVCbmFVZjNYT1RFWlM1WHJaTkloOTMzNlVXR0tzLUowZmowRTJrb0JR?oc=5",
@@ -488,6 +460,18 @@
           "tags": [],
           "price": null,
           "feat": false
+        },
+        {
+          "title": "한중 '가짜 식품' 막는다…식품안전 MOU·HACCP 교류",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HTHhLYXdXVlpydnZBNjhVRUFFWks0T0VSZTZJRVNQV1Jpck5maE83eUFSMEFQeF9hTGFUM0ZnYUpSb3V6THliVHZqemh3MDJfclNaSGk5Rl9NdEdKMnVnb2V2UF9ZQUnSAWdBVV95cUxNR0x4S2F3V1ZacnZ2QTY4VUVBRVpLNE9FUmU2SUVTUFdSaXJOZmhPN3lBUjBBUHhfYUxhVDNGZ2FKUm91ekx5YlR2anpodzAyX3JTWkhpOUZfTXRHSjJ1Z29ldlBfWUFJ?oc=5",
+          "source": "국민기자뉴스",
+          "sourceInitial": "국민",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-04T00:19:10.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
         }
       ]
     },
@@ -500,21 +484,55 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 6,
+      "total": 11,
       "items": [
         {
-          "title": "LG전자, 신선식품 유통 최적화된 냉장·냉동 솔루션 ‘멀티 V 콜드체인 시스템’ 출시",
+          "title": "[2026유망중소기업대상] 애자식품, 생산 기반 넓혀 ‘제2도약’… 500평 신공장 이전",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nNENTNnMtMnEzZ1lXeFljOHl4aFlNWEl5UVVzN0prVDlxTFlPYTRiSVBoWDdVV241b0NlQzlzYWRCNkxrdTMxSENxeWV2QmVGYm90dmlRSFQ0c1V3TENHLVlSR1BEc190R1c1aDNGSkI?oc=5",
-          "source": "컨슈머뉴스",
-          "sourceInitial": "컨슈",
-          "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-03T20:35:53.000Z",
-          "tags": [
-            "출시"
-          ],
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OXy1uUHNTSHpGNlUzTzYtRzVNQWFHVVozdkV0NVZqcllnQlU2aFN6bjc3Zi1nUktRbFVWeVdFVnRGV1pzY2dPWENLLXJpVElvbGVHcGtPc3ZXUktKMVc5Vlg2cWhuYXZ0Qnc?oc=5",
+          "source": "천지일보",
+          "sourceInitial": "천지",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-05T23:41:42.000Z",
+          "tags": [],
           "price": null,
           "feat": true
+        },
+        {
+          "title": "“한식 메뉴만 17만개”…美 식당 메뉴판 파고든 K푸드 [김연하의 킬링이슈]",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9waUxPZUZoS3NhNE1jVXA5UGNxMUp0dkRZUzZOQkN2OHRXLWJ0ZjRpaUlKZGJhcjRPVkhWelUwd0x1VXJuRWpKemZpR2d0QmVCdHfSAVNBVV95cUxOLTZFd2VRSWtaUXdDaEFCOVh3eHU5SXJWRVJtcmJ3bG5uWHAtZVVIbzhvc0N6clBaSWdwVFQ1Vk11a2FGb1kyZDE5Ym1JVVZCTlhjVQ?oc=5",
+          "source": "서울경제",
+          "sourceInitial": "서",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-05T03:50:00.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "요거트월드, 고소한 피스타치오에 달콤한 생딸기 더했다…겨울 시즌 메뉴 21종 선봬",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42YVU1RUVabE1Ma1RMakJiWWpTLXNOSnp6dnlNd3RWbEhFQkdWTV9qaEg2RGNlbEE4S2hKQUlkZ245Q3NYdC1LTE02YnJGZU42ZWw2Vkkzdy1waGQyTW4tXzFCR0N3NHE0Tnc?oc=5",
+          "source": "뉴스에이",
+          "sourceInitial": "뉴스",
+          "sourceColor": "#2f7d4f",
+          "publishedAt": "2026-12-04T21:29:36.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "bhc, 미국 버지니아 ‘샹틸리점’서 K-치킨 시장 공략…“13번째 매장 돌파로 현지 입지 강화”",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zbU1CalBQU05fNmVrdFFNem1ENjF2V191bE9WejdURVRpUERpUDdfMVlidTlUTnR2eTFkYWVzakNmclJLVFRldWx6S2FmQlZNVXRPQjdGV1B0ZVJrdGs4dVhMOTY2UWFpMVd3?oc=5",
+          "source": "비즈월드",
+          "sourceInitial": "비즈",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-04T18:37:00.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
         },
         {
           "title": "삼양식품, 대한민국광고대상 PR 부문 대상… 5년 만에 정상",
@@ -560,18 +578,6 @@
           "sourceInitial": "데이",
           "sourceColor": "#3a6ea5",
           "publishedAt": "2026-12-04T02:36:16.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "풀무원, 국내 식품기업 최초 AI 경영시스템 국제표준 'ISO 42001' 인증 획득",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DVEFoUmVRSDlYWGQya0hIdDY2dERMQ2o1dmlTZmdLbjlHVXNoNVJLNTlQbWxoVXU3ZTNCU2pGXzVaVWlhV0tGZWw5R0xvRURCV0xJdlJHZm14UzFrSHlUZVUzME9Relhlc0pF?oc=5",
-          "source": "마일드경제",
-          "sourceInitial": "마일",
-          "sourceColor": "#1a7a5a",
-          "publishedAt": "2026-12-04T00:13:00.000Z",
           "tags": [],
           "price": null,
           "feat": false
