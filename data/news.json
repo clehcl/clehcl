@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:14:21.733Z",
+  "generatedAt": "2026-12-09T01:59:48.470Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,7 +16,7 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 29,
+      "total": 27,
       "items": [
         {
           "title": "한식프랜차이즈 양은이네 구로구청에 김장김치 100포기 기부…신규 매장 3곳 동시 오픈",
@@ -64,16 +64,15 @@
           "feat": false
         },
         {
-          "title": "BBQ, 동아프리카 4개국 마스터 프랜차이즈…내년 1월 첫 매장 오픈",
+          "title": "배달앱 입점 어린이 기호식품 프랜차이즈 174곳, 영양·알레르기 정보 표시 ‘미흡’",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OOUxHNDJibWJqUmpmWmF3NUQ0VGRGc2k3U01WQXNpeWxMZjBiemM4RTQ2RFNwZ3ZDQnRhTkFnUXRVQU9kcDdhQnp5dDJhSWNjQVIzcWNrTmI4YVhxNFA0?oc=5",
-          "source": "뉴스1",
-          "sourceInitial": "뉴",
-          "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-06T23:48:04.000Z",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsS05yUWl4ZWZ3aUtYTk9VYkxWaXEwZElGOFVQcEExbE1JRERTcGhlSnZndmhvWjBOSnlkU3BvVXBBSEl6VU11R0gtLUpKNzVuUlgyaFN1d1BSeVlLRGk5Z0tuUFFjYTZ3d0llOA?oc=5",
+          "source": "식품저널 foodnews",
+          "sourceInitial": "식품",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-09T01:10:34.000Z",
           "tags": [
-            "프랜차이즈",
-            "매장"
+            "프랜차이즈"
           ],
           "price": null,
           "feat": false
@@ -95,7 +94,7 @@
         {
           "title": "우아한형제들, '배민프렌즈의 밤' 성황리에 마무리…외식업 파트너와 6년 동행",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4ybml4VWotSFZTVkVMaUVLXzNxT0l6TmZLNnFXVjJKRmRrWDByZElrTHVSM3EtbUdNVUJYUXRQdTUwdEJ1S0JxaXdGMG1ZT0tTaHlZMVhZVm9JZElzbE1tRDRoUlVkR0Iwd1pZ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TZkc1OFZSaWRzVUNrMUxZXzM1U1lMcnAxVlhReVVKNTMxOTB4Qk1nQ2lzVnBpUFJQRnJRT3dsUWdzQnpoWlIyMzBIeGRIMnNNQWtORFZvbXRPZ1pxY2Y1UU5POFdPWTdKVGc?oc=5",
           "source": "비즈월드",
           "sourceInitial": "비즈",
           "sourceColor": "#c0392b",
@@ -145,8 +144,22 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 27,
+      "total": 23,
       "items": [
+        {
+          "title": "오렌지주스 6% 급락·대두유 3% 하락…식품주 원가에 미칠 영향 얼마나?",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11blNFRndPaURkaFlHZXVLYnpYZEJGRTBwUkhJSTNjeUMxWjY3eG8tdUdCYUppQXU2dWh5R2hFLWpJMGVOd1FEc2kyUWUtRUFkYVNRQURiMHJESFh0QWgyQkJBTm11ME1fS05zajBISTQzOEHSAXdBVV95cUxNNlNObE9hd2FlcHk5NGxrQnpMS0l3WTAtYjFyRmJJNXJpRVFWSDE1a1lyM2JMeVdTLXV3M0RqVFV1VzVBSy1oMnlQVlh6TVBVY0FGSkNfbVc5T2ZwRFB0cWc5M0I2cUNuaE4tbnMycUd6Tml0cU1SMA?oc=5",
+          "source": "핀포인트뉴스",
+          "sourceInitial": "핀포",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-08T20:03:45.000Z",
+          "tags": [
+            "원가"
+          ],
+          "price": null,
+          "feat": true
+        },
         {
           "title": "파파존스, 4년 9개월 만에 가격 인상…피자 최대 2000원 오른다",
           "summary": "",
@@ -159,7 +172,7 @@
             "가격"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "선양소주, 640ml '착한소주 1990' 출시…\"파격적인 가격, 상생 경영 실천\"",
@@ -218,20 +231,6 @@
           "feat": false
         },
         {
-          "title": "팔아도 남는 게 없는 음식점…‘성공국밥’, 식재료 원가율 25%대 업종변경창업 제안",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jSm54VEx2VTVmUUpTNl9wVXF6cXppeGZJVnhISHIyRGM4SHJYcEJCOGhsREN1R0ZEUWFibkdlaEFnSTBxV1VoN2VR?oc=5",
-          "source": "얼리어답터뉴스",
-          "sourceInitial": "얼리",
-          "sourceColor": "#8a5cc4",
-          "publishedAt": "2026-12-08T00:26:33.000Z",
-          "tags": [
-            "원가"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "CJ제일제당, 식품공장에 AI 심는다…생산성 높이고 원가 줄이고",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oUDdGTFZ1bEhNMkQxd2VvajN4QXRUUXdCRDdXWThTNFF5UENEb01pdjNJd3hHaWlua1RKaXRaUTJucU50T25JMWNsV3BzRG5qWE9PLTJabDl1MnVXQkQ2dGdveE1FNjJSYWliTDZxVQ?oc=5",
@@ -246,13 +245,13 @@
           "feat": false
         },
         {
-          "title": "한국파파존스, 가격 인상…레귤러 1000원·라지 이상 2000원 ↑",
+          "title": "“딸기 먹으러 33만원 내고 호텔로”…가격 올리고도 예약 30% 늘었다는데 [식탁 위의 돈]",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yVXhiQWlfVEh1cC1GWmNYQkJRajZzRHUyOGJQRmJmUlR4MUVScXVkSjg5eGxMTUloZDNFNnllOEhYZVZTV25wbVZwaDhreWgtNEd3bVp2dGFTWDNJT2s4U0l2OXg?oc=5",
-          "source": "인더뉴스",
-          "sourceInitial": "인더",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-08T00:15:30.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1TEVvdVdXaGtyZ2YxN3BKZDVjdFRzc3YzaEdjWkYwV284ZjdOcExIVnVJaE1xRFBCTmJrU0lQdGVlTGdMMnhHSEVnZUhWd3E4eDJ0VkZn?oc=5",
+          "source": "헤럴드경제",
+          "sourceInitial": "헤",
+          "sourceColor": "#8a5cc4",
+          "publishedAt": "2026-12-07T13:30:00.000Z",
           "tags": [
             "가격"
           ],
@@ -270,8 +269,22 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 20,
+      "total": 18,
       "items": [
+        {
+          "title": "삼성웰스토리, 급식 운영 노하우의 활용 가치 높인다…신규 솔루션 2종으로 식자재 유통 경쟁력 강화",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwLTZsa2hPNDdUX0NYajVEYmYwMkhWTGxuR1BHOF9wNmxadGpzOTdqbUVOQUJHbjZSQ0VsSURKal9FYWVLdlBOUHA0ZjdjRXI3VnBMaVczWlpORVJfaHZGMkRfSmRCTU56blk2ellR?oc=5",
+          "source": "업코리아",
+          "sourceInitial": "업코",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-08T04:47:36.000Z",
+          "tags": [
+            "유통"
+          ],
+          "price": null,
+          "feat": true
+        },
         {
           "title": "[똑똑한유통] CJ제일제당 ‘M.AX 얼라이언스’ 합류, 오리온 진천군과 상생 협약…동서식품·하림·노브랜드버거",
           "summary": "",
@@ -284,16 +297,16 @@
             "유통"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
-          "title": "aT, 농산물 생산자-유통사 직거래 주선...네이버·카카오·마켓컬리 참여",
+          "title": "QR코드로 농산물 당도·수확일 확인하고 구매까지… 천안 농산물 유통 혁신 제안",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDQlBKa3JCa2dlQjVHSnBBa05NVW1qbHV2eDhVb2gtUktvTGEtWjFKVS1qQ2lOSnpSZkt4VVpmbzlCem4yTVJWblJOLXRpajh5Y0hLZ1k2RVNxTUNMdmxNeA?oc=5",
-          "source": "메트로신문",
-          "sourceInitial": "메트",
-          "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-08T03:45:14.000Z",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85ZEpHbjZWRkk5bzFELU0tQ2NFWDFtWFZVZmVfcDFURUptUGluVjRlalk2bFRrSnlFbjB4N3VVWTc2SG9wT0RPZEdRcERrVG9RdFJlTVMyVFhOUUg5UUpUSEpXMTJLTW1zYlJ3?oc=5",
+          "source": "현대경제",
+          "sourceInitial": "현대",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-07T05:37:24.000Z",
           "tags": [
             "유통"
           ],
@@ -315,30 +328,26 @@
           "feat": false
         },
         {
-          "title": "엄기환 천안시의원,5분 발언 통해 농산물 유통·판매체계 개선 제안",
+          "title": "JTI코리아, 연말 맞아 장애인 무료급식 봉사…전국 5개 지역 물품 지원",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBHRnZYMENxQXpZVU9WUkdRQVppTnV3bGhLbUZ5cVVuUTZQQ1VqcEFESkRLMld6ZUtyYmFHVmkxd1p3cVFO?oc=5",
-          "source": "광역행정신문",
-          "sourceInitial": "광역",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-07T01:40:00.000Z",
-          "tags": [
-            "유통"
-          ],
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UYzktREduSWw1QTJpY0VJMTA5REdzYXlUNElsTmhvYVdYWW1peklabzJQNzBmelNyRHg3cVBQdlY4LWl3WFh3czZOQk9mQQ?oc=5",
+          "source": "전자신문",
+          "sourceInitial": "전자",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-09T01:43:10.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         },
         {
-          "title": "[농식품부] 스마트스토어 직거래로 매출 160% 키운 청년농 샤론포도농원, 농산물유통 혁신 대상 영예",
+          "title": "[나눔] JTI코리아, 장애인 복지시설에 급식·물품 지원 外",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80MzFFNm5oUDhiZ3ZOS1VLYmRKbVFCLVJMYlJiRUFzOGNMR25yXzB1SUVKZVVSMzhXY1d1N0dXR0t6QmZIckdIak01UlVOd0JWbHRjZUxKYlJLR3hmWExoRHZ2YjZma2pPS19nMTlzVnBqUQ?oc=5",
-          "source": "월간친환경",
-          "sourceInitial": "월간",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-06T23:37:53.000Z",
-          "tags": [
-            "유통"
-          ],
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uMTM2a0licXRiSzE0NDBZSVNaM3AtbEdadE94MmM2SzhOZVdDTHpKanJPcHJxT0UxRFVadFZMOUx0UmxDWTlCQTRmTEZVSmZsMmNpbEwwb0ZydUIwa2hTbjJWR3lGZw?oc=5",
+          "source": "싱글리스트",
+          "sourceInitial": "싱글",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-09T00:24:20.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         },
@@ -365,18 +374,6 @@
           "tags": [],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "[aT] 공공급식통합플랫폼 군 급식까지 확장, aT 국제지상군방위산업전서 전자조달 시스템 공개",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CTG01cmZZbHF6NlI2TXpzSDU2ZnFvb3hlVUlQMGNqWmNxQnNrOW5pTkU5ZXFERktBZGhiOURWS3E1TnRERFNaWjNtOVI1WkdlcVhMUGdsQklfN3BoZnM4b1FSb21MU3drUTM5WnJNWWdNZw?oc=5",
-          "source": "월간친환경",
-          "sourceInitial": "월간",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-08T09:22:44.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -389,16 +386,16 @@
         "식품 물가 정부 대책",
         "식품 안전 규제"
       ],
-      "total": 4,
+      "total": 5,
       "items": [
         {
-          "title": "식약처, 해외 식품규제 정보 확대.. \"K푸드, 수출기업 연간 336억 절감 기대\"",
+          "title": "식약처, 해외 식품안전규제 정보시스템 ‘30개국·50개 품목’으로 대폭 확대",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaVVYYTRzZFRBSk0zQjNvNFI5VFYyOGNoYW1wMHVhY242YU1TQkNPR2h4YTVBZUNNeUt6MlFpLXRLS05ReHlJSlBIbTViYjFFa1ZFM1gyS21lQQ?oc=5",
-          "source": "파이낸셜뉴스",
-          "sourceInitial": "파",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-08T05:03:34.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JdXBkOGt1WURKNVRmNUZRMmc5dThpaW44VUVPQU5GdTNrWVZDSmd2UC1MeG4wUXoxVHZIUDgzaWlQakpZUmZ0bHp3aml4bVJ1RlZpUA?oc=5",
+          "source": "더글로벌기빙뉴스",
+          "sourceInitial": "더글",
+          "sourceColor": "#8a5cc4",
+          "publishedAt": "2026-12-08T06:03:00.000Z",
           "tags": [
             "규제",
             "식약처"
@@ -407,13 +404,13 @@
           "feat": true
         },
         {
-          "title": "식약처, 해외 식품안전 규제정보 30개국·50개 품목으로 확대",
+          "title": "식약처, 해외 식품규제 정보 확대.. \"K푸드, 수출기업 연간 336억 절감 기대\"",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45MEtCVl91aFRzUzV6aGR5bEdldDJMOGI2QU5wV3l4VFZEdVV3VFVJUEYtTEpfUHpaU2x2cEppT2tVVUkyS0VGRFNJYU1VUTRGZHpqNld3RUx0RTN3cWtKSHVYN1ZhZw?oc=5",
-          "source": "푸드투데이",
-          "sourceInitial": "푸드",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-08T00:42:08.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JaVVYYTRzZFRBSk0zQjNvNFI5VFYyOGNoYW1wMHVhY242YU1TQkNPR2h4YTVBZUNNeUt6MlFpLXRLS05ReHlJSlBIbTViYjFFa1ZFM1gyS21lQQ?oc=5",
+          "source": "파이낸셜뉴스",
+          "sourceInitial": "파",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-08T05:03:34.000Z",
           "tags": [
             "규제",
             "식약처"
@@ -432,6 +429,20 @@
           "tags": [
             "물가",
             "정부"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "식약처, 11일 식품 표시제도 설명회…AI 부당광고 처분 기준 안내",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92VjBlNUItVkMzd2U0ZzhScFR1a2dBbjh4Y2lEMERNMWRTRDNMNFRsYWJtYldxblpnXzI4Y1RadUZwSzd4WEh0MUhsSFJ2bVpERFM3bm02a0RIaHFGYm9FV0NTLVE?oc=5",
+          "source": "푸드투데이",
+          "sourceInitial": "푸드",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-08T23:13:42.000Z",
+          "tags": [
+            "식약처"
           ],
           "price": null,
           "feat": false
@@ -461,8 +472,23 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 12,
+      "total": 15,
       "items": [
+        {
+          "title": "식품업계, IP 협업 신제품 연이어 출시",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44eHVyLVMxNXB6Z2h0TmEyRXNtdktlc0VNQk1mYlRDdW9vYmRabVg0SDFELXJLNmU4Y0Z3b1ZaM0NYdTRSbFlzRW1xTDNYMWh2LVptc1AxcFJmVmt1dXA3YUJ0enlONDg?oc=5",
+          "source": "여성소비자신문",
+          "sourceInitial": "여성",
+          "sourceColor": "#3a6ea5",
+          "publishedAt": "2026-12-08T06:39:23.000Z",
+          "tags": [
+            "신제품",
+            "출시"
+          ],
+          "price": null,
+          "feat": true
+        },
         {
           "title": "현대그린푸드, 간편식 고객 40%가 4050…세대 넘어 취향 읽는 소비 트렌드",
           "summary": "",
@@ -476,7 +502,7 @@
             "트렌드"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "동서식품, 카누 브라질 세하도 스틱·원두 10일 출시...RA 인증 원두 사용",
@@ -535,6 +561,20 @@
           "feat": false
         },
         {
+          "title": "대상, '스키피 초콜릿 땅콩버터 팝콘'…동서식품, '카누 싱글 오리진 브라질 세하도' 출시 [유통 PICK]",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PU1JIQzU1dEpWd0lha3BMQW5vRHlycnQ2ZktZaDBmR2pBQkRGcGk2WUVDYURXQWcwQkowN0xpRXlPOU80SEhxRUNUX3VlVV9DQkpzamlhWnpSZ05CUkpFZk13Zm1ISV9yR2c?oc=5",
+          "source": "뉴스포스트",
+          "sourceInitial": "뉴스",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-08T02:02:39.000Z",
+          "tags": [
+            "출시"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
           "title": "[유통소식] GS25, 겨울 제철 딸기 디저트 출시",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmOHFJbXB0V2xpSmFpUlJIdGp2MHhUdmU4ZGJIcFIzc0swYmZOV2xCN0tySVljanpJbkNNdXk4UVdJaTVYY0IxQmhKWGN4c19HallaN1l3RV9aaUpuTnlZbHBsc2Y?oc=5",
@@ -542,34 +582,6 @@
           "sourceInitial": "포쓰",
           "sourceColor": "#b03a6a",
           "publishedAt": "2026-12-08T01:33:19.000Z",
-          "tags": [
-            "출시"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "동서식품, ‘카누 싱글 오리진 브라질 세하도’ 한정판 2종 출시",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByOTA5ZVBNTE80b1BPR1dTMm9EUzVHRGplb2lGb1lyMG12ME1uNTN5b1dnM3ZsOVl3dzBaNVhaOFBSMzAtZmZuZmdxR29JV1FmQ01YSkdmTGdzUUMwNVB1MERRck1jT0pla2FZ0gFuQVVfeXFMTVh5Nkp6NTlLZ1lVcTZyVUVfR1RVWlU4YW1ZaGdhWk9SSmtKSkFmRU5KajJrYmpzNkZPQ0M0dUc1c2VmMVhoVmVydHctcTRtZE5JYXNKTk1DcmcxdzhkR3dRODd5X2x4R2NMVjhzRlE?oc=5",
-          "source": "뉴스드림",
-          "sourceInitial": "뉴스",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-08T00:04:48.000Z",
-          "tags": [
-            "출시"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "신세계푸드 노브랜드 버거, 치즈 3종 넣은 '트리플 맥앤치즈' 출시",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2OUxsX3lFZXc0SUZJUXNXcVU1clh3WDJ0ZDk1bEIzMmwwWmZIZXdDMHNtZmxVLVJyX0g4RFU5X01GajM4LUJhRlVuU084UllKd3RIS1hUcFZLdGlBVWdTdWhISG0wZ0FtajZLNnRhaWs1RDTSAXdBVV95cUxQLThHQ2xMSV9QQkVUenoxcVg0bDl5RFlaOWlOdDVNZTZBRVlxVVloajVGRkFsQlo3dWVrVUprZzR3Q25peDRsZ2FJZTlKeTZyWGhTeWdNUHNDNmZiam9nQ0hoYXFIY2xUVmNzbVJFU2xVMWtyNXhzTQ?oc=5",
-          "source": "스트레이트뉴스",
-          "sourceInitial": "스트",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-08T00:00:07.000Z",
           "tags": [
             "출시"
           ],
