@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:00:08.029Z",
+  "generatedAt": "2026-12-14T13:50:28.534Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,8 +16,53 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 14,
+      "total": 20,
       "items": [
+        {
+          "title": "스토어스토리, 프랜차이즈 가맹점 통합 관리 서비스 ‘세일즈랩 BIZ’ 출시",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85SmU0RzFKZHg3Z1d4R1pkQ3BkdjMtYTNyc21hd1NRdDhZRmloLWlBTUFYYmd2U0RybnRGMGF0Q3QwMnJZbW9LTUpwRXMyS1dLcUdXY281LXkwMVkxV0MxSUgweVVBX0xPanZN?oc=5",
+          "source": "내외경제TV",
+          "sourceInitial": "내외",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-14T06:51:02.000Z",
+          "tags": [
+            "프랜차이즈",
+            "가맹"
+          ],
+          "price": null,
+          "feat": true
+        },
+        {
+          "title": "BBQ, \"대한민국 100대 브랜드 '11년' 연속 프랜차이즈 1위\"…글로벌 외식 브랜드 위상 강화",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85OTZYS2VMRXZrRGRsUlVzenRETHhUdGE2R0p0cWlKWm5xei1yVVVPa05VWm42R0ZRQU8zS1pqbm5iUUw1bXJ2LWNRc2hJblpIMXFhYnFsMmZWM3dzeTVaNE9lOGlZc1pTT0tB?oc=5",
+          "source": "비즈월드",
+          "sourceInitial": "비즈",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-14T02:51:00.000Z",
+          "tags": [
+            "프랜차이즈",
+            "외식"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "외식 프랜차이즈 '장사 접는 브랜드' 속출…올해 132개 순감, 전년의 9배",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IMmtYcDRJdExRWmZzQ1VNOUhmV0owRkxkbk03RzFrbWFrd0taT0ZEMUFqTzB4THZfZF93ZEs2V3RyM0IyNFhEWGRsdmN3N0dPRUh3NzhyaFRYRzVsV3U3RmpXdzRDYTV3QTBtSg?oc=5",
+          "source": "미래경제",
+          "sourceInitial": "미래",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-13T22:40:00.000Z",
+          "tags": [
+            "프랜차이즈",
+            "외식"
+          ],
+          "price": null,
+          "feat": false
+        },
         {
           "title": "소비 한파에 흔들리는 프랜차이즈…올 들어 외식 브랜드 등록취소 1175건",
           "summary": "",
@@ -31,44 +76,30 @@
             "외식"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
-          "title": "2026 프랜차이즈산업발전 유공 시상식 개최…산업 발전 기여 기업 표창",
+          "title": "[현장] 추억의 메뉴 되살린 아웃백, '다음 30년' 연다",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGUTlwSjA2WHFQbHQ3ejlYZkh1dmJLVm1acXl0LTJqbnc2RTFIbHRYZ1Y3dGpidHZ5bW9jeHlnZ3lRR1ljdlVPalg4VklxM3VraDRxc0lMLU5Wa0VWR1BiVGIzNmYtdWtjQkJhRGpFejg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkQzNuT1RzT1Z0am5naVlUc3k0T2JmSmFjZWVYRXlHZFdJUGZEaEFMNGlHeE5GcHJCVXpQemRPWWpsV0ZPdWViOVgwMjlNREl5RHAwN0dlRE4wY284RnpfTFQwU29nazNhbHRvLVBGM3E?oc=5",
           "source": "신아일보",
           "sourceInitial": "신아",
           "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-13T23:10:00.000Z",
+          "publishedAt": "2026-12-14T10:27:29.000Z",
           "tags": [
-            "프랜차이즈"
+            "메뉴"
           ],
           "price": null,
           "feat": false
         },
         {
-          "title": "[ 2026년 12월 14일(월) 프랜차이즈 뉴스 ] : 네이버 블로그",
+          "title": "한국프랜차이즈산업협회 ‘2026 프랜차이즈산업인의 밤’ 개최",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZGNnQlhvaDdGeTMwR3hlMjNVeW80anN4bUZ5UXhDd0FrS29TSFhRUE1kLWxWWWttUFFac2Jzc0tGbTdkWlNqMjZwaFp0ZmxPNTVrMkdCRVQ2djh6UERLc29jUkhBX0xYZ3J0bDA0elBqZEdsWW00WXZNQzNyX2xjWDNGTW9HQTJPNUhpU3B3?oc=5",
-          "source": "Naver Blog",
-          "sourceInitial": "Na",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-13T14:46:52.000Z",
-          "tags": [
-            "프랜차이즈"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "올해 프랜차이즈 최고의 별은 ‘BBQ’",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ybjBkUG5BMUFXTkY0ZUtPLW55NTlibDlpU3g5eGotYm9DdVg4cGwyT0VBRnBuM0x2aWpFaFRoNXpvOERNd0E4WFlTS0M3Sm5TQldUOTg1XzJqUXM2OUdQV2JnS1pPWnFGUTkteDZoYw?oc=5",
-          "source": "식품음료신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rc3BwLU5uYXNucm9kSGd6ajJzZ29ocm9raVpYbWlTa2Y1U1A1SWJ1QjUwaDlnckhieXUwSmpWRFdBQ3dMdWM4cmVXV2VDZ0ZfTFhiOWMzNVFSZGJtenhxcGY0SC1KQ1VfanVGbQ?oc=5",
+          "source": "식품외식경제",
           "sourceInitial": "식품",
-          "sourceColor": "#8a5cc4",
-          "publishedAt": "2026-12-13T11:03:08.000Z",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-14T08:22:53.000Z",
           "tags": [
             "프랜차이즈"
           ],
@@ -76,27 +107,13 @@
           "feat": false
         },
         {
-          "title": "고기 손질부터 절단·염지·숙성·양념까지… '신우미트앤푸드', 프랜차이즈 맞춤형 육가공 OEM 주목",
+          "title": "“손님 대신 AI가 전화 걸었다”… 연말 예약 전쟁 속 외식업계 ‘딜레마’",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8xSGRCS3JJeEZDcmlYSS1DTC1rT2d3MlNWT3lzQ3VlZ0x3ZlUzal9Wc3pOai1qSnBmR05uSFJBUWZvaTdSVWFQcHhB?oc=5",
-          "source": "얼리어답터뉴스",
-          "sourceInitial": "얼리",
-          "sourceColor": "#8a5cc4",
-          "publishedAt": "2026-12-13T08:26:52.000Z",
-          "tags": [
-            "프랜차이즈"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "2035년 너겟 아이스 머신 시장 전망: 외식 인프라 현대화와 씹는 얼음 수요가 성장 견인",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdmQxek9sNDVaOUlhbzRqbTBvRm9KOFU3dGxpdTYybHdfSy1tTmF1TnNNeEk3N0QzUkJEdzJmUXdvZWh4RzRYQWNIOHNneTc1Y21JRndlQXZNTFh4WVhmM0FZYkR2U3NKTGVCWk9XQzd1UlpoN3RjamJ4ODJubFYyMEJaOF9fY2VYZEh2Nl94N3JWOC1ob1JVVjlRMUV5eGM1UVY4NlRTU0RzQ0dLcVE3cXZyU3ZxYXkzLTZEMHZOUE5vSlpJaTJQZ04wT2JjdlNjYXl2bGl3?oc=5",
-          "source": "IndexBox",
-          "sourceInitial": "In",
-          "sourceColor": "#3a6ea5",
-          "publishedAt": "2026-12-12T23:51:07.000Z",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaFhmZmNBUm1OMF9vdDlteVBiazdSSlc1cHJvdUFXVE5nUEs4R0NwcW8xNnlIMDUzSXhDWUltVUEzWFpyVTAydzNQWFFadkU4RXk2WGNpaE9oOVU5ZnN3UHdweFM3dy1zYk9fMmlyMXN4V1d4VkJqQ2FvVFoyYzZFdA?oc=5",
+          "source": "이데일리",
+          "sourceInitial": "이",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-14T05:57:50.000Z",
           "tags": [
             "외식"
           ],
@@ -104,29 +121,15 @@
           "feat": false
         },
         {
-          "title": "제86회 프랜차이즈창업박람회, 1월 14일 코엑스 개최…사전등록 5000원",
+          "title": "일품양평해장국, 프랜차이즈산업 유공포상 협회장상 수상…500호점 기반 확대",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55MzRtbVNzTnVJTkU0TWlLVUZKN0MzNDNZN1Mtbk5WTHo3dDRLSlA4NURXZVh4MkxwVUxZb2xGNnRDelhWbzhDSTZVSHJDRUxLMjNpZ0tDQld3c2ZBTlI2ZWhMSG5jZmU3bnI2MVNaUXY?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Cd0tIRy1MczZaRzFTdm5LdW5WaGJVV1hTczFBQndGaEFGRUNySHB3cUtkN013WjhDbVMwanhKNlNmY0kzSFA5V25vb3pRelRmcHhBeXBZWG1xNlNuSXMzWGZHOEFMWGllWE9kdmMzeW0?oc=5",
           "source": "신아일보",
           "sourceInitial": "신아",
           "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-12T09:10:00.000Z",
+          "publishedAt": "2026-12-14T05:10:00.000Z",
           "tags": [
             "프랜차이즈"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "쿠우쿠우, 겨울 제철 방어 활용한 초밥·세비체 등 신메뉴 4종 출시 : 네이버 블로그",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbk5jU0RnV0JzVExJVFpxRmFnZnF3REh2Rzh1ZW52SUVKTEdaeENQZl9udDVKTS1NaWFWMXJIbGo2aHo5RmJYamFZSm1ZRDR2Uk5pUEUzQjVWTUdQRldhU2NzYkZyWmlQand4SnZfTmJubTlmMF9JaGh2YmhrLUU3WVcyWkxqd2xtSGp3Y1NR?oc=5",
-          "source": "Naver Blog",
-          "sourceInitial": "Na",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-12T02:30:47.000Z",
-          "tags": [
-            "메뉴"
           ],
           "price": null,
           "feat": false
@@ -142,46 +145,33 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 12,
+      "total": 22,
       "items": [
         {
-          "title": "국제 금 가격, 주간 상승세로 마감, 투자자들은 여전히 Fed를 경계",
+          "title": "11월 인도 도매물가 11.92%↑…\"연료·제조품 가격 둔화\"",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOXNWQUNpYmR6ZklvMWtWanhzRTJJNmZ2ZHNleENEMmRlWTlLQ29yb0N6TG1TQ3BqLWtzTUlhWWh3OC1MbzFRQWp6ekxZT3lwNy03YnBqcHNwWldVdFprV1pReExvWVVQbENnaGdTd24tbElGbDcwYmFxSDRYbGVhMktvUGtmUlVZUDNNZUZFSXQ3NmgwQmQwUDVPTDNRbU5pRWJIOUlZZlJpNTkxUS1CRkNPVXRWV0pEQnJ3?oc=5",
-          "source": "Laodong.vn",
-          "sourceInitial": "La",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-13T09:30:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKcnMtR2FPbTZ1WFhuaDZUQjFPSC1rR3lVRlNHUkhIX3l1UEhRVlpUUVFQajhITzFJWlp1Z2xtNkRORVBrelBHRFlpemVvRm1yUGUwcjNfQTh1WDY5Vi1uUNIBeEFVX3lxTE1QcUtvSkw0X083VEo2TktxRXJkRGUyZ1hEc3JUczMzb2FFOGpuaEZQQWUwNk9POXVfRGlhSHRiUWVZQkI5aEljZEZZMWg2Nm5CMmhRNlNXcGpLLWhvSko5TmlBUUY5ekM5ZHRmRGU0dmxHOHZieHN0Yw?oc=5",
+          "source": "뉴시스",
+          "sourceInitial": "뉴",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-14T08:12:54.000Z",
           "tags": [
+            "도매",
             "가격"
           ],
           "price": null,
           "feat": true
         },
         {
-          "title": "2026년 12월 13일 오늘과 지난주 쌀 가격: 생벼 가격은 변동이 있었습니다.",
+          "title": "식봄, 외식사업자 식자재 부담 덜어준다…최대 100만원 포인트 지급",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdG9CeDI1cGhzVEdaUzE1NlZzX0NmRXNoWl8yTWRtWkozVXFlVlRUOFlMRXFmMU0tLXczUlJRSEc3dmRDXy1kR2MtYkdqdFlpaHB3RkR0SFFVTEZTcUNRUU1ndHZrd0tpaGQ1Q1VjaW5pQWFCQ0JtMXBlcmpVVGFMajJBRkNuS1k1RTB2R2NTMHJ3dk03UVBIQw?oc=5",
-          "source": "Vietnam.vn",
-          "sourceInitial": "Vi",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-13T05:42:53.000Z",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QTTR0T2tIdVVFVXg3WDcxZmk5ajRoUWVteEh4a3h1ZTBhUnZvekZfQlRSbFZFVnc5SGl5aGdyTXpCSHg1dDBhcWJXazVxdGZOY25QSlJEQ1FiMUU3RzhhSE9vU0ZiMWxLUXotNlExTQ?oc=5",
+          "source": "뉴스퀘스트",
+          "sourceInitial": "뉴스",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-14T00:02:34.000Z",
           "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "마포구 '착한가격업소' 83곳 이용 권장",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kMG9BYUxBbTdrSnRGWmdfQWhjT0RTS2NEUWNBTmFsbXNlaEo0RGlYOFdBcS1yS2ozc1RuWkY0OTJjWjNkRGpaZThhLWtOelFuVW9PcnZCaEt0MmUtR21uMUZIZGptLXZUbGNqTUlseFY?oc=5",
-          "source": "산경일보",
-          "sourceInitial": "산경",
-          "sourceColor": "#333333",
-          "publishedAt": "2026-12-13T02:10:45.000Z",
-          "tags": [
-            "가격"
+            "식자재"
           ],
           "price": null,
           "feat": false
@@ -189,11 +179,11 @@
         {
           "title": "정유사 공급가격 상한 리터당 60원 인하…가계·점포 유류비 비교 요령",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pN1dWcDgxM3l1YTBJTWhGTnhFa045VVc4N0JpT09iZEMtaktHZFoxMk9xU0k1azdNdFdxeGhSdGpnNzNkUWlYSGphMHpaQQ?oc=5",
-          "source": "한국IT산업뉴스",
-          "sourceInitial": "한국",
-          "sourceColor": "#3a6ea5",
-          "publishedAt": "2026-12-12T08:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wY3JhaWVveUpmMm15dnZLbHd0bmkwUTZpMnJMcUFSSTQtTk13aVBWbUdvMTF6LWZ4MkEzTEhtbml2dkh3dUU5MzJlSElqYmM?oc=5",
+          "source": "https://www.didimkorea.net/",
+          "sourceInitial": "ht",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-13T23:10:48.000Z",
           "tags": [
             "가격"
           ],
@@ -201,51 +191,61 @@
           "feat": false
         },
         {
-          "title": "제주 겨울무 생산량 22.8% 9만 톤 감소 전망·경매가격도 28.9% 하락…농가 경영안정 비상",
+          "title": "日, 식품 소비세 8%→1% 인하 확정…물가 안정 효과는 '글쎄'",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52WW1pd3l5UlRqdDF3dzI0TUxXWmRidHF2ejVpRHVVSmIyNjJqY0V4MHJ0bFhHRXF6cXZiNjhQUHdKZmJ6MWVydTBzU3FYNmZoRHVfdHUwdFpHRS05RDRFY092aDJzSUhDX2Fz0gFuQVVfeXFMTy05eVM4d1JuNkU0bVhjTFlEOFBlOWZranMzaG9sM0tid3V1MFhqZVlCajZKQWZuby01enJJQlNSc2xLZnV6N3BUY2tSelkwN21qY3pJWHRrTExWZ21lVVhBNjQ5RE83VlR0RHlSYWc?oc=5",
-          "source": "제주뉴스",
-          "sourceInitial": "제주",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-12T04:07:03.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "원자재값 상승 부담 덜 납품대금 연동제…경기 식품기업 8%만 도입",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1feF9uRGplRllCMFk3alJ6SEV6cWJuYnJORDUzNERqbVZZbTBNeHRwT0hDQlBONjF2a2FVLUxSS1IzYktKRVRwemVISUNqaEpFVkcwWFJR?oc=5",
-          "source": "뉴스1",
-          "sourceInitial": "뉴",
-          "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-13T23:46:55.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "한국 물가상승률 2.7%로 둔화…식품물가 OECD 2위",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoUTJLU20yelRWTjllUUx1WUpUYmY5cE5xbW9Ya1A4SGJXSW5sTWpHeTNFVzlQOEFaY0xpWnFjcEpibEpxRGI5SFhUNA?oc=5",
-          "source": "재경일보",
-          "sourceInitial": "재경",
-          "sourceColor": "#1a7a5a",
-          "publishedAt": "2026-12-13T08:20:59.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "[식품 리뷰] 커피숍에서 해장을? 3,300원의 행복...메가커피 ‘컵어묵탕’ 직접 먹어보니…",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1T2RzaGQ4SkVTbk1Kb3RBa0dIMDgzai0yVmtXdll1VkJhSFdRSWR2R1l5eGp5Sl9LVnBKb1N0YnJpekJjdnZ4VEJtMkxlVnVNQ011SFVJWmI5UlNqRFFHUTNyLUJKZVNuRHVjMGp1eTI?oc=5",
-          "source": "리뷰타임스",
-          "sourceInitial": "리뷰",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNUlVfT0VHbTFwaDZxVndaVFdQY1pXNDlic1lZNVVHUnprZGc0YUFfdVBXMHBORFRYb09EcS1PTUxTU2hVcXVoeXNGWnhqZkdyU3lqN3BxN1hXS3dEcllrUHBvS1hSRnNa0gFuQVVfeXFMUGpHZ2wyQW4zckVaZnhqV0E5U19YZENNUHh0M2VQd0NiRnRZVFZ0OWJwaUgtNHhsajhGbUViWWFRbWNFT0ViSG1LNXZ5LXhwMWg1OHlZYUNlWHlMclRhSVRSWDQwZnlqUWlEbTFyNUE?oc=5",
+          "source": "머니투데이",
+          "sourceInitial": "머",
           "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-13T04:01:41.000Z",
+          "publishedAt": "2026-12-14T10:45:11.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "피나치공, 연말 맞아 대규모 할인 행사 진행···\" 피자·치킨 세트 1만 원대\"",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRVklJV0x0MElsV0RwZm42UkxzLUJfTVlrMHE4YlFtUldQZUR1U0h1YTQySml2QTluNklOMW9odWZLbk82TllhTGRyNmpwLU5paTVaVkkwNFVwaGFQemhKd2NaTFprcmtQMGZ5bdIBcEFVX3lxTFBYNEJaMWlWd1FWdXM1N3VCc204c25mVVBfc0ZLSzVFdkJnSHZPejZjMFljOGpwZlZQWGN5M3FsMFg0aEpJWVRGRDhWZUMzU3QwZVFINXVIeUp5TmZZeTJyaHJCV0NvbHhvZE5HeFlvNHE?oc=5",
+          "source": "이넷뉴스",
+          "sourceInitial": "이넷",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-14T07:07:04.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "밀가루·버터 수입값 내렸는데…빵값은 1년 새 6% 껑충",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JSFpTOFh4TE9lV3p6b2o5R2Y3cUxIVEZvSVFJbF9TZGhMMmhWVHJ5VFVReXdvemhrTkJXQTJtWTJ0Wm5pcDJDQXhnazBCRU1zQkYwVEdYYW03cXpMTXRpSklYVlU2Z25DUlkw0gFwQVVfeXFMTS1ESWV4SU13ZEhtbzVyUEM5RldIN2hWUTVoRFZ6Q0ZpNmRFazVESWZzNlUzalFaNzAzMFNmWGR6WWdkV0lxeEdLbGl0ekFnSDlQRGVGVUJQWm5EcmxUZldYbjdlQ0tSbHpza1dNTUJtRQ?oc=5",
+          "source": "머니투데이",
+          "sourceInitial": "머",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-14T06:34:13.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[2026년 국내 식품업계 결산] 수출은 날고 내수는 주춤… 위기 속 성장동력 찾은 K-푸드",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSLTJISnc1SUtyaWljYWFZZF9mWW5sRlhaSzFpbzRGWHUtY2lobTZCbFpkR2FfR1d5ZmRpckNTcEtlS1pKTjFSTmt6Y09uOTRCWUlDcjNhWEtQUzdkNGpQR3J5RGt2aWM?oc=5",
+          "source": "한국식품의약신문",
+          "sourceInitial": "한국",
+          "sourceColor": "#8a5cc4",
+          "publishedAt": "2026-12-14T01:31:07.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "원재룟값 20.5% 뛰었는데…경기 식품기업 연동제 체결 8%뿐 - 보도자료 | 기사",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXNWFBcVl1SHJCRGF5ZmRUeG1QVW5uMnFweHJSdlFKU2R5RkotV0lRYXFUVjdTaGIyeWZHLWRUTUs4RVU4RWlManhRNEJtSkdKZ2FibUc0LWMtMWwxMFg4?oc=5",
+          "source": "더팩트",
+          "sourceInitial": "더팩",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-14T01:14:09.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -261,8 +261,70 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 3,
+      "total": 7,
       "items": [
+        {
+          "title": "매출 400억 식자재 유통업체 매물로",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fVm52aEhEX3o1bjY4TkFyS3Q1bmhiZFphSGJrT3NPWE1NakZ1R3VEYXVQQmpvaTlqZjM4Rzl2SXJ3WkE4azZyWHFJMUZGdkpVZ29WNDZ4RXBNUQ?oc=5",
+          "source": "한국경제",
+          "sourceInitial": "한",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-14T06:27:54.000Z",
+          "tags": [
+            "유통"
+          ],
+          "price": null,
+          "feat": true
+        },
+        {
+          "title": "현대그린푸드, 고령친화우수식품 31종으로 확대…케어푸드 경쟁력 강화",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JWXRyNEFFaldMajRlQTcyVjBKWV8teVhyQS1raTRJeENJVGlWbkdaYkxhaGxMUkw0VmFCb1NKSjlnQmpVdWVsaUotOTBWdU1rRlk5TzJCYnRoQWxyUFZhdkl6LVFiOHlFb2FB0gFvQVVfeXFMUDFZaE45d3lobUxVSVE0aHlqd0l6ZnlHM3JUd3NlbHh0X19BTFRuaTBoUEVLTDF5aE1IdEd2S3hweVhIamU2dzZ5cmtyNTBFXzUxb1BtMkRjMXhQSW9oMkhDNE9hWnlnQnctOVVfSjhN?oc=5",
+          "source": "더퍼블릭",
+          "sourceInitial": "더퍼",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-14T12:37:41.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "완주공공급식지원센터, 친환경 농가 찾아 ‘일손 돕기’ … ESG 경영 실천 앞장",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jQ2p0dEl5cnRFdHdBTTFMOWtzUVlpSi16VmxpdXdNazQ2OHBvaElLOGVLYzhwdmRleVlOYW1KTXI2S3dNLVBDUE9FSlF5eGhqNVhXOGU1MkU0amlKUzc2WDVncWNtYTc4?oc=5",
+          "source": "투데이안",
+          "sourceInitial": "투데",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-14T02:51:10.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "정읍단풍미인조합공동사업법인·학교급식지원센터, 이웃돕기 성금 각 300만원 기탁",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kbjNITm9ka3cxdE5GZ2l2Rkw2SkkzLUh2R2Fib2RHNGEtUk4xcDhVUFppbzR5dUc1ZTVhdEZKV0duTXlqX0gwekt5azlSM3EyT1BSbXlUcUlFLUVEWUJUWXhLTUN0dw?oc=5",
+          "source": "이로운넷",
+          "sourceInitial": "이로",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-14T02:18:44.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[진단_식품업계 ①아워홈] 인수·합병 통한 사업 확대와 실적 반등... 수익성 변화와 산업안전·노무관리 실태",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MczFaVVlQZVgxX2tyS0NhSmFWTW5oQzc1RFphUWREdk90WlJLS1VXX2pTbzFUakhiUmI2ZVdzbE53aXA1NnNBajVZdG1NT1Y4T2dabEtpaEVaVEZXN3hVTS0tc1FYbFc4YXR3WTZXYkl4cUxy?oc=5",
+          "source": "뉴스워커 인사이트",
+          "sourceInitial": "뉴스",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-14T01:19:58.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
         {
           "title": "샵풀무원 고객 약 57만명 개인정보 유출…공동현관 비밀번호도 포함",
           "summary": "",
@@ -273,7 +335,7 @@
           "publishedAt": "2026-12-13T23:44:16.000Z",
           "tags": [],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "국산밀 맛집 38곳, 한눈에 본다",
@@ -283,18 +345,6 @@
           "sourceInitial": "대한",
           "sourceColor": "#b03a6a",
           "publishedAt": "2026-12-13T13:18:39.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "“캐나다 식탁도 점령”…김치 수출 24.5% 껑충, 사상 첫 ‘1000만 달러’ 돌파 눈앞 [김연하의 킬링이슈]",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qd25OZTRMM19lRkpGX3BuSDlsWTczV0hGYW5mYTgwSGxabzN1TDVWOFd0Y3RFVS1rYWxJS29NYkJWeXZOYUpVcV94bU1aRkpzYmfSAVNBVV95cUxPVXVIdVItUThWUUNBS1RTakY4X0NxUUlsdnRvbldYNWFlNUg1TW81ejhKaVB0dk1TYlVWZThKZGljV2ZrVmpzUzNKOWtXdlRYa2pnNA?oc=5",
-          "source": "서울경제",
-          "sourceInitial": "서",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-12T03:45:00.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -310,8 +360,60 @@
         "식품 물가 정부 대책",
         "식품 안전 규제"
       ],
-      "total": 1,
+      "total": 5,
       "items": [
+        {
+          "title": "Korean News – 베트남 식품·소방 규제 강화… “절차 줄어도 기업 책임은 커진다”",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TWVNNMXh1NVl0c09VN0k5bVpJMGtsbUNFZzMxY0M1cTFIT0pFTjFyemZsaDhodE1BS05tSmtBbHNmUnExcFdQVg?oc=5",
+          "source": "씬짜오베트남",
+          "sourceInitial": "씬짜",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-14T07:10:47.000Z",
+          "tags": [
+            "규제"
+          ],
+          "price": null,
+          "feat": true
+        },
+        {
+          "title": "한국식품안전관리인증원, ‘2026년 수출국 정부 현지실사 대응지원 사업’ 부적합 0% 달성",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OeXZxZ3U0YkUwVDN3Yk9fdVFhSW5hRTZFU2Z6NkR3ZXBoUGdoZGF1aHZSOHJnR1lwaDc3NGU4NlNwOFc2Y2FxMEp2Vjg?oc=5",
+          "source": "이코노믹포스트",
+          "sourceInitial": "이코",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-14T01:10:41.000Z",
+          "tags": [
+            "정부"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "해썹인증원, 식품 수출기업 현지실사 지원… 부적합 판정 0건",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rTDFlSFVTcml1UDFKcXRlZDVQQVlGbEZ6cXBjNGJIQjlNQk5iQkl5dUpzYk5kUFAxMnB5Rlp5RS1JR1oxSnViOXAta2ZtTjFZRmRtc0YxWmN1YlBrd0ZiUkY1VmRzNlF4Zzduc3ZaTkvSAXRBVV95cUxQMDNycU05OEZFOGtQNU1wNW93V3JOa3VKSHowMjBVbkZvS3R1ZXU0dENZVXJpM3NYQ2QtaHJ5aUJJTU9OcWhhYzhqcHJVMFRDTURlcUw2cFlJZktJQWNzd0t4YlBuNFNPM3FDdVEydURvN1pGaQ?oc=5",
+          "source": "포인트데일리",
+          "sourceInitial": "포인",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-14T03:27:39.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "김 제품 CODEX 세계규격 등재 추진",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QN1pGcm9UUWs3aU1BaEVPNlRNaGFFZ1puR1pNWTBxU2o0eDFwYnk0U1ZlR0lhRHJvUC1NRnlMaEgySFp4enVBZExCRHRPS1NJRTlXZnJZYlRjak1FZkJfelg5YUY?oc=5",
+          "source": "보건신문",
+          "sourceInitial": "보건",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-14T00:34:01.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
         {
           "title": "3세 때 먹은 초가공식품, 5세 아동 불안·과잉행동 부른다",
           "summary": "",
@@ -322,7 +424,7 @@
           "publishedAt": "2026-12-13T11:18:15.000Z",
           "tags": [],
           "price": null,
-          "feat": true
+          "feat": false
         }
       ]
     },
@@ -335,21 +437,50 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 8,
+      "total": 13,
       "items": [
         {
-          "title": "동서식품, 2027년 양의 해 맞아 한정판 '오레오 윈터 에디션' 출시",
+          "title": "[오늘의 신상] 정관장·동원F&B·파파존스·동서식품, 연말연시 겨냥 신제품 출시",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SR2VGdXdPeWFSZlc4d1FFdEsweS1IMHliMnRKN0Q2QkNwa2dmal9OMlJzVTVNQ1I5U21OeU1LR3BlNVN4dzRadDF2alExY1VmWVNEal9XcmxKMUc5MExJ?oc=5",
-          "source": "뉴스1",
-          "sourceInitial": "뉴",
-          "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-13T23:41:26.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hZ29kZnFOVXpOM0lXZlhSWGs4SE9KX1RyUzdlWDVFbjljVWFLRDViZDBqY1QxMUxlYkRsQ1Jzd1RaMHZFVmtKWUY5eUhBYUtDLXh0WFl5UDNuUWQ5U29velFfbU9OVXpDRXc?oc=5",
+          "source": "한국면세뉴스",
+          "sourceInitial": "한국",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-14T02:40:31.000Z",
           "tags": [
+            "신제품",
             "출시"
           ],
           "price": null,
           "feat": true
+        },
+        {
+          "title": "제주TP, 청정 농축산물 활용 가정간편식 전문인력 양성 본격화",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zRHFRQ3ZHdHdDNERLb1JvYk5PQ2F2NDRpaG1qbl9QUjdKUUd5NGFKRHkwamctVVhBUDYxQzRTVlRKRmJZX25jWUZxQWpQMjE1bmZDUTkyZ1FxN2JuSDE3aldXa3Y0SVJRcWc?oc=5",
+          "source": "한국시사경제",
+          "sourceInitial": "한국",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-14T06:12:39.000Z",
+          "tags": [
+            "간편식"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[식품업계 11월 동향] 배스킨라빈스 ‘길리안 헤이즐넛 프랄린’ 출시...무신사 협업 ‘40주년 기념 컬렉션’을 선보여",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LbV9rWnlDbDhvdzhBdTBqdjR5WHhQQUdXMFpPUzJqcXJJWDRhai1IN1Z0clNWWWI1TW5aZlo2UWd4d1dCdzJtN3AzZEpFbUFTa3BERzVzWjk2eGlzRUV3Q3YtRmJLeE0?oc=5",
+          "source": "여성소비자신문",
+          "sourceInitial": "여성",
+          "sourceColor": "#3a6ea5",
+          "publishedAt": "2026-12-14T00:11:24.000Z",
+          "tags": [
+            "출시"
+          ],
+          "price": null,
+          "feat": false
         },
         {
           "title": "[식품] 풀무원 대통령 표창·풀무원푸드머스와 대상 브랜드 협업…삼양사 CDP 3년 연속 최고 등급·동서식품 환경 인증 커피 출시…삼립 호빵 온라인 매출 31% 증가·파리바게뜨 프리미엄 케이크 출시",
@@ -394,51 +525,25 @@
           "feat": false
         },
         {
-          "title": "풀무원, RMR 브랜드 '본격' 론칭…프리미엄 간편식 시장 공략",
+          "title": "\"한국음식은 맵다\" 통념 깬 美 2030…K푸드 1위는 '바비큐 풍미'",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HUXltaVRNbjFXMGhnV0I1S041WWhEOFd2Vml4b2l4OG9OYk5tc1R6WTN6TnB3ZWxNZUFzeUFCbnRVMF9ST0xxQ2haYXJ6V1FMOE1tZzY5Ni1yS2VGRUZoWHd2b3FWTFRSSHA2UFk0UdIBb0FVX3lxTE9HUXltaVRNbjFXMGhnV0I1S041WWhEOFd2Vml4b2l4OG9OYk5tc1R6WTN6TnB3ZWxNZUFzeUFCbnRVMF9ST0xxQ2haYXJ6V1FMOE1tZzY5Ni1yS2VGRUZoWHd2b3FWTFRSSHA2UFk0UQ?oc=5",
-          "source": "더퍼블릭",
-          "sourceInitial": "더퍼",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-12T00:57:52.000Z",
-          "tags": [
-            "간편식"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "[식품] CJ제일제당 ‘M.AX 얼라이언스’ 참여·식품 제조용 피지컬 AI 기술 개발…오뚜기, 국산 현미 100% 누룽지 활용",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYc0MzTmU1eFU2VExGb21rV2RoQVcwN1V6Mm1PQ3hNa1NGTDJvSVNWY2dOalFFX1FCcTlyLXJ0WnV5QmJNYkV5ck93VmZLb2Y0QUZTa3ljMHhRMmp1RFEwbDlvMFFzWDVYOVlHS1ZaN3Y1QQ?oc=5",
-          "source": "웹이코노미",
-          "sourceInitial": "웹이",
-          "sourceColor": "#333333",
-          "publishedAt": "2026-12-13T12:33:39.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "[식음료] 오리온 4600억원 투자 진천군과 일자리 협약…삼양식품 미국 크로거 협업·해태제과 겨울 에디션 100만개 한정 판매",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fRGhvVlJFNWJpRkdLbDQwZFBqMXVxU3JrRl9hR1h0X3Z5WDN2U1RZaVI3Y0RxY04xXy1WM3BCN2puWFdSWmV2WW11MmNRYjUyLXhaZFJ1WWFiakROa1loamFLSk1haUpqWm1JNE52RVI4UQ?oc=5",
-          "source": "웹이코노미",
-          "sourceInitial": "웹이",
-          "sourceColor": "#333333",
-          "publishedAt": "2026-12-13T12:09:45.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "해피푸드 냉동가공식품이 6년 연속 베트남 국가 브랜드로 선정되었습니다.",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjBLWnA5ZEQzV1MtTXRvOFZvMU50eXRPNjlOTHREdFY5YmFXVHVxcTQzVDJhWHRYYmNNMFZnXzc2YXRvMjBBd2t1R19JXzFIRkZVMWhpZEk4RDkycWoyMXlvZ2c5NkxBcVM2dkh3ejZHb01MVUVSXzhSZ1VFd0s1Z3BhTjRtaXJUUjRrMWNMc3M3TGxTTkRTelJtd3lZLURDMlVBTFRDX095SFNXeGE0TGdobw?oc=5",
-          "source": "Vietnam.vn",
-          "sourceInitial": "Vi",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wd0VaZ1Bsc2NEeFRoTjZmN3V0TkRuYW9qbVpHRlR0bEM3NFdyVWZGUnZTNTBPX2ZNWG9QMlNIZi1adldUN0Z3dkV2NVIxS3VXa0t6QWJKcnpyU3l0YUYzSDdweDI2eG1rMjl2d2ZrWQ?oc=5",
+          "source": "https://www.trend-korea.co.kr/",
+          "sourceInitial": "ht",
           "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-12T10:26:18.000Z",
+          "publishedAt": "2026-12-14T08:01:42.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[유통가 오늘] 동서식품·정관장·식봄·동원F&B·제너시스BBQ",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RNHVFTHlmR3V4QmdtNHFmR2dpQjB0cnh3eUJKQlpROThzOFRPbXNReG9QZXZCWkhaODdkZHdfWEVtbHV6V3EzSkZRazRiMW90MnNfV1k0SV9wbm5YM19HSnI5ZGtOM0swYmxB?oc=5",
+          "source": "CNB뉴스",
+          "sourceInitial": "CN",
+          "sourceColor": "#8a5cc4",
+          "publishedAt": "2026-12-14T07:57:47.000Z",
           "tags": [],
           "price": null,
           "feat": false
