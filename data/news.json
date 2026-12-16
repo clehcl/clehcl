@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:13:45.609Z",
+  "generatedAt": "2026-12-16T23:10:38.233Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,7 +16,7 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 28,
+      "total": 27,
       "items": [
         {
           "title": "땅스부대찌개, 우수프랜차이즈 6년 연속 지정···안정적인 가맹사업 운영 역량 인정",
@@ -109,21 +109,6 @@
           "feat": false
         },
         {
-          "title": "풀무원푸드앤컬처, 플랜튜드 겨울 신메뉴 5종 출시…지속가능 외식 확대",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tSzJuMlJMU2x4OG9wbTNPck9LS3lNbG8xSGF5SnFXXzlzTnBtcEdKb1VLQUxfUm13S0kwY1NZaHMwNlV0SXAwMlVIS0tRaUxUbnVIbWkxb0dTUWJXVmxrY2tYVGo1Mk9Oa1pqejNn?oc=5",
-          "source": "업코리아",
-          "sourceInitial": "업코",
-          "sourceColor": "#1a7a5a",
-          "publishedAt": "2026-12-15T03:53:02.000Z",
-          "tags": [
-            "외식",
-            "메뉴"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "조은음식드림 x 하르모니아랩 , 마스터프랜차이즈 계약 체결…일본 전역 가맹사업 본격화",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mTFdNN2xNbU5hNFZuaUhhcUlnWkstNGdVaDRXMkpRdVZtTWx4V0V6ZjQ4dVAwTGdoLTJYSkZDZTZ6OGF0VDJmU2dqTFlMN2ltemJyNktKaHI2WTZWSmR0T184cWpHOG5KTzU1eWc0ZDA?oc=5",
@@ -134,6 +119,21 @@
           "tags": [
             "프랜차이즈",
             "가맹"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "외식·프랜차이즈 해법 한자리에…내년 4월 코엑스서 프랜차이즈 창업·산업 박람회",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DdnNVeG9WZjhRcFZ0OC12eF9CNnB6NVh1bGFZRldzVmtlZ2xWS1hPbUhVVG92UG9MRU9pUy1xT3FiZkhzclRjTkVDSGgxaE5tX0xLeE9rdEMyLUctMl9OU3RrUVhGOWhXM29XV1RB?oc=5",
+          "source": "식품저널 foodnews",
+          "sourceInitial": "식품",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-15T01:50:00.000Z",
+          "tags": [
+            "프랜차이즈",
+            "외식"
           ],
           "price": null,
           "feat": false
@@ -173,6 +173,20 @@
           "sourceInitial": "ID",
           "sourceColor": "#8a5cc4",
           "publishedAt": "2026-12-16T04:20:00.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[MD여행레저] 웨스틴 서울 파르나스, 연말 뷔페 가격 동결…한우·킹크랩 강화",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52dmdrOXJNdG9jRUI5QXFkSFItVVZ3QmpsaVZjY2EyZ3c3bUpyWllIcE1kSE5pRjh3Uzd4TDBjWHgzY0NUYnFWclE5T3lXem5nMV9VVmFZVlFRVEtFTEQtUg?oc=5",
+          "source": "마이데일리",
+          "sourceInitial": "마이",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-16T02:41:27.000Z",
           "tags": [
             "가격"
           ],
@@ -248,20 +262,6 @@
           ],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "생필품 가격 인상 주기 15개월→11개월…한은 \"내년까지 인상 압력 지속\"",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0TkFrX0ZaNVdrTXRmcndzMjVkcjRub2xQcFE3bk9heWlkaUFkX2ZRMXJhWHo3UVM4VW1wSUhBam5KNENHZFZiYzIyc3JRaWtVTVM4ZVA0M0Vubi1S?oc=5",
-          "source": "뉴스핌",
-          "sourceInitial": "뉴스",
-          "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-15T05:00:00.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -274,7 +274,7 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 13,
+      "total": 16,
       "items": [
         {
           "title": "한국농수산식품유통공사, ‘공공급식통합플랫폼(eaT)’ 2년 연속 거래액 4조 원 돌파",
@@ -291,6 +291,18 @@
           "feat": true
         },
         {
+          "title": "예산군, 2026년 지역먹거리지수 A등급·우수상 수상",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzbE1nLU0zWGNYT093ZF90TmdtUHFSeWFSOVBsYlpTb3ljUXVIMDRjeVlwUkVYY01tVnhCMHRCU2RyQ25HRFJlRGVRSjlhQmdiaTNweW1ldV9hN09WdzJPRWh2b0NHNVM0TDNZMA?oc=5",
+          "source": "메가충청뉴스",
+          "sourceInitial": "메가",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-16T21:16:08.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
           "title": "공공급식 식재료 조달 4조원…eaT 거래액 2년 연속 돌파",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5nT0dSYlpFZGdEakVNQVM5bGpXajhmd1VoZUpObnpnRXFYTTBnWDB2WnNsYVdxRVhUZFdR?oc=5",
@@ -303,13 +315,13 @@
           "feat": false
         },
         {
-          "title": "괴산군, 2026년 지역먹거리지수 A등급…3년 연속 우수상",
+          "title": "공공급식통합플랫폼, 2년 연속 거래액 4조 원…역대 최대",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZcFRFZE5iZkZyUGdFOWlDNElKWmR2RVBIME1zQmxRSmpLTWZIREI2alN6NXdETWpYRFB4ZXk0bUhQVlA5SFl2MWF3TW9JLS12eTF3aDNJNGk5QUZpbTl6bmhTM0lYQTVXSWxab1Jn?oc=5",
-          "source": "괴산타임즈",
-          "sourceInitial": "괴산",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-16T09:27:38.000Z",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mOERtejNNVThqczV5b1pOLXpsdWktdlYxNlA3RHBlcXB6MHZEZVEwdXBhYWtuaXlISkdIVi1rUy1BLXZpZkR3UThodjJKdTBiWWMzelNGS0IxSjFUU2tCSURadW9qY3RzRkxVS2Nn?oc=5",
+          "source": "국제뉴스",
+          "sourceInitial": "국제",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-16T07:59:24.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -351,25 +363,13 @@
           "feat": false
         },
         {
-          "title": "본푸드서비스, 단체급식서 장례식장 식음 시장으로 사업영역 확장...부산에 '온담' 1호점",
+          "title": "완주군, ‘지역먹거리 지수’ 7년 연속 대상",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UY3BEQW85RS0yaXB0WWR3VGduSDhrMDVYS29jUzhBVHVsZlViVVFSUzVadUp3XzFHdFQycVZ0ZmxxUS1yNnNpTzhQSy1KN2QwX1F0LUZMZzJVQ21TMzJuRVh2MENhRm5CUnRPMA?oc=5",
-          "source": "생생비즈플러스",
-          "sourceInitial": "생생",
-          "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-16T05:56:41.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "하남시, ㈜식자재의모든것서 안흥찐빵 200박스 기탁받아",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Eandxd1lYalZLdk8zbDlHYzllR0JMNGRRbUhETkZ0SFVhWXJRdnVzS3VTZEt1VjdYbThRX01jaERvT3k1a3hTWE8yanhQaFo5R3U0OVVIS05Gaks2OTA5cW8tcnNlZmVE?oc=5",
-          "source": "수도권지역뉴스",
-          "sourceInitial": "수도",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-16T05:53:47.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE90bXNHRU1lcWk2Y1Ryb21XVmN6ZzdHbUNtQlFWNzJ5b0t2VVFwVTRvaTlfMkJxOFZwWUNiYXJpa0U?oc=5",
+          "source": "전북금강일보",
+          "sourceInitial": "전북",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-16T06:00:00.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -385,7 +385,7 @@
         "식품 물가 정부 대책",
         "식품 안전 규제"
       ],
-      "total": 12,
+      "total": 10,
       "items": [
         {
           "title": "정부, 농산물 가격안정 기반 강화…105개 지방정부 전담 인력 보강",
@@ -472,20 +472,6 @@
           "feat": false
         },
         {
-          "title": "‘슈퍼 엘니뇨’ 덮친 밥상물가…시금치 54% 급등ㆍ봄철 과수 냉해 비상",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OUi1oQ2EtX3dkcDJTZnJ4LW1HX0JQYkxoenhkR1pvV1J6VEhWNVBfdUdVUmxFY1JfdTFGbFdnZ193RTBjb2ZFQVhoSFB4UUdybjNIUWRYUV9ycy1xdFRtM1Ntcno4VWdBT0M4V3VIOXBIcmV0?oc=5",
-          "source": "이투데이",
-          "sourceInitial": "이투",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-14T23:07:00.000Z",
-          "tags": [
-            "물가"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "식품 수출기업 22곳, 미국·대만 현지실사서 부적합 ‘0건’",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ac3hQekN3aXZlT3Baa0l3eHl4dGlBZ0ZDQnByVFJXRlVadkNJMVA1ZEdMa0M3MkxpalFnNDU2ejJ5WHNrUTBuc3ZtcXJLS2J3cmw4bHVHaEJ4YlZ6Uk5rN3NJajhITEl6ZGVxSHB3?oc=5",
@@ -493,6 +479,18 @@
           "sourceInitial": "한국",
           "sourceColor": "#1a7a5a",
           "publishedAt": "2026-12-16T12:28:30.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "한국식품안전관리인증원, 하람(Haram) 성분의 국제적 분석 역량 입증",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBaQ0ZpclJkS09HdWprdzBnYjhkZ1h5NzkzNG9CN2w4cW1iM2VXX2Z0LWlCZEdLVGl6dFFNb1FaMEtyZ1NkSUE?oc=5",
+          "source": "시사코리아",
+          "sourceInitial": "시사",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-16T01:27:00.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -511,21 +509,6 @@
       "total": 14,
       "items": [
         {
-          "title": "[식품업계 11월 동향] 대상(주), 식품 소재 박람회 참가...저당 소갈비·소불고기 양념 신제품 출시...창작 활동 지원",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZbnRRcVB5TDNUQ3hoZW92VVJwbEI4cnNKREhuNDRJZlVWSS1Fb0l5MjYxU1JHVVc2Qnl4U25WWm9QSFFvY2hDZ1pEMUFXeG1RZi1qNVN0d2VHenFGY3RUUzdRVnJSZlU?oc=5",
-          "source": "여성소비자신문",
-          "sourceInitial": "여성",
-          "sourceColor": "#3a6ea5",
-          "publishedAt": "2026-12-15T06:22:30.000Z",
-          "tags": [
-            "신제품",
-            "출시"
-          ],
-          "price": null,
-          "feat": true
-        },
-        {
           "title": "일품양평해장국 스마트스토어, 얼큰양평해장국·내장탕 HMR 2종 출시",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15LWR2YVF1TnJVbGwzUzlfSGtiRHNxeWo0OUtsTXI1bENlZkgwWVV1MlNmUjJ4UUlRZW9MSGlRQmptS0c5cW9mV29LbnJGUQ?oc=5",
@@ -538,7 +521,7 @@
             "HMR"
           ],
           "price": null,
-          "feat": false
+          "feat": true
         },
         {
           "title": "장례식장 음식 매출만 164억…대기업들 눈 돌린 '이 시장' [권용훈의 트렌드워치]",
@@ -578,6 +561,20 @@
           "publishedAt": "2026-12-15T08:08:54.000Z",
           "tags": [
             "간편식"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "풀무원푸드앤컬처, ‘플랜튜드’ 겨울 신메뉴 5종 출시",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OQThmNVh2QVdobUZYYVJWWjVIc0p6OFhKMW9sbURwNHU4R3NCUkFEc0xvREQ5UkxXSGd6MXQ4T01aNGNhWENLcl9TdFJiaXVsTTNHVmdpVS1Vdl9SNWhpeERkZnc?oc=5",
+          "source": "서울경제TV",
+          "sourceInitial": "서울",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-15T01:06:59.000Z",
+          "tags": [
+            "출시"
           ],
           "price": null,
           "feat": false
