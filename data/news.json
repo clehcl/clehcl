@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:47:55.648Z",
+  "generatedAt": "2026-12-18T21:38:20.995Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -78,6 +78,20 @@
           "feat": false
         },
         {
+          "title": "BBQ, 간장치킨 신메뉴 ‘쏘이뿜’ 출시…특제 소이소스 차별화 : 네이버 블로그",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOak9OT1JwQkRvOHhpN1VQVlVlVXJGVWdKdHAzb2JwQkxMN0JjdFBLeEg1YktoN1RxbVhnZlAydUhvdlFZSEJUck1fVnEzVE82MEhhMi10RG1mUm94TnRHUHBmZHlBdTgteElPelhCUVBGSUdHV01hR0Z0X0ZoeTNHOEJ4Ri1STVNUZi1qWDdn?oc=5",
+          "source": "Naver Blog",
+          "sourceInitial": "Na",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-18T14:00:25.000Z",
+          "tags": [
+            "메뉴"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
           "title": "[2026 유통 입법 결산④] 가맹점주 협의권 31일 시행, 시행령은 미확정",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBnTExhQnJXMHhURlZRVlgyUXowLXdtLTRNUGh3MHRVWFZIYjUwdUllaGgtSUpGcDYzZ21aVS01MmJERXk1a0c2dDRDX3lGNWE1dHB4SFFrUUVZNlptd29tQ3dyZmZtX2RiYTZHVGlR?oc=5",
@@ -87,20 +101,6 @@
           "publishedAt": "2026-12-18T08:07:27.000Z",
           "tags": [
             "가맹"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "BBQ, 간장치킨 신메뉴 ‘쏘이뿜’ 출시…특제 소이소스 차별화 : 네이버 블로그",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOak9OT1JwQkRvOHhpN1VQVlVlVXJGVWdKdHAzb2JwQkxMN0JjdFBLeEg1YktoN1RxbVhnZlAydUhvdlFZSEJUck1fVnEzVE82MEhhMi10RG1mUm94TnRHUHBmZHlBdTgteElPelhCUVBGSUdHV01hR0Z0X0ZoeTNHOEJ4Ri1STVNUZi1qWDdn?oc=5",
-          "source": "Naver Blog",
-          "sourceInitial": "Na",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-18T08:00:25.000Z",
-          "tags": [
-            "메뉴"
           ],
           "price": null,
           "feat": false
@@ -144,7 +144,7 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 18,
+      "total": 17,
       "items": [
         {
           "title": "식육 이물질 잡는 AI… 가격 부담",
@@ -203,13 +203,13 @@
           "feat": false
         },
         {
-          "title": "환율 올라도 남는 게 없네…수출업 65% ‘이득보다 원가 부담’",
+          "title": "환율 높다고 수출기업 유리? 수출업종 65%도 원가 부담 더 커",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qekhTWWhxRFNlY2xKMHNfRXB5cUNQYmo1UVhLOFdzaG1WSVY0aDVMcnQxSVViWUM2MHdtMzhpRVNGN081U1cxcm5XWUZGMHZmWHpiandjbzRMUdIBX0FVX3lxTE1OVjQ2RXJSUC1ZSkd1MHRNbjRlTXdLWkVKUHk2Vm8xVlhWcVE3czE0VWtZYUlkeGtHSV9ZNThrZmVVN3R5bDFBbzRhbXJqWGFmdjcxSWF0dFdLclNwUXg0?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GM0lHcnFjM2FNV1lCWkUycmFhZGpZWXhsc1JRYnphVExzbmhJODFRSGRxSmVJckhkMVI1LXdpT0pIdlVuNERNWTZnVUtQM1ROYlRGd2h0WUV0UdIBX0FVX3lxTE5Lbzh0Y0Q2Z0FBR2FaVUlETHByMzVka2RqUmRUdW9pWThyU1dQdkRzY1pjeFQ5Q0tXRzV6NWRnaHVuSTZtdzVLd2xJaUI3bXN4WjAtcjFRem5TdmNkNmZ3?oc=5",
           "source": "경향신문",
           "sourceInitial": "경향",
           "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-17T11:22:00.000Z",
+          "publishedAt": "2026-12-17T08:21:00.000Z",
           "tags": [
             "원가"
           ],
@@ -265,7 +265,7 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 18,
+      "total": 19,
       "items": [
         {
           "title": "[2026 유통총수 경영결산] 구본걸의 LF '대전환'…실적 반등 속 승계·주주 갈등 고비",
@@ -280,6 +280,18 @@
           ],
           "price": null,
           "feat": true
+        },
+        {
+          "title": "aT, 국민안전급식점검단 성과 공유…올해 108명 활동",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80c05pWlVvQWw1M05TVXM4Y1B1aWxGYnA1Q0FGcVNOOHU0d2FTTUJPWlc1MnBiYmpoWGp3MkFRQk5Ya3VIejlxR25DNzNMLTF6YXJfSkJpd0tYcGVoTGFxZS00ZDJPSEhFTC1PeXpn?oc=5",
+          "source": "국제뉴스",
+          "sourceInitial": "국제",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-18T08:31:23.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
         },
         {
           "title": "[기획] 공공급식통합플랫폼 ‘eat’ 거래액 4조 넘어 ‘역대 최대’",
@@ -342,18 +354,6 @@
           "feat": false
         },
         {
-          "title": "aT, '국민안전급식점검단 108명'... 최종 간담회 열고 성과 공유",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Jd05rY3lBSVgzOGsxVi10MnlBbVRGZGFtOG9TeVVTYnhmYmFRblBGMXh2emlodXZGMDJ2TklEa19jTlZoRk15VXI3cGxrVGRKYkxGVnc5dFczZllKbTZXclkyeWM5UkRTeGtIeG1vemTSAXRBVV95cUxQbUdCRENrMW1hRDNNVTl1cERkYm9GQ2hJcHljcjdDXzlNeFVDbUp1WF9JcXpoQ2cydGlYaDFhOWg3MDRlMlpGYzVvY0c0RjJ3eUo4REhER3BvVXNMWjJNMTFMLXVKYkJTYmdBdkVSczV6YmNjVQ?oc=5",
-          "source": "뉴스워커",
-          "sourceInitial": "뉴스",
-          "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-17T07:25:00.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "[강화는 지금] 강화섬쌀 연 50톤 공공급식 공급 추진…전입주민 정착 지원·산업안전 관리체계 정비",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43aGtpOEY0NnQ0UXRRYkVJRjB1NWEtM0tiY0JZaURaTnRadE8wb2lkQWNrVElrWDA5Z0E5Tm9YMjJZajVzM0dNckJVaG5WNG41Zk41OUxldTZ1QnNaVmUxaFl3cGJCMFZkN2s5bHE0Zw?oc=5",
@@ -376,7 +376,7 @@
         "식품 물가 정부 대책",
         "식품 안전 규제"
       ],
-      "total": 9,
+      "total": 8,
       "items": [
         {
           "title": "CDMO 특별법부터 바이오시밀러 허가절차까지 … 식약처, 민관 협력 통해 규제 개선 | 프린트 | BIZ 뉴데일리",
@@ -448,18 +448,6 @@
           "feat": false
         },
         {
-          "title": "[식품안전 365] 알레르기 유발물질 미표시 ‘프로틴 피스타치오 초코’ 회수",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOeDBtbkh3cUZkc2hoS1NRTGlEeWtfZWdYZ2ZBMTZPZnI2ekJxLUF6UXl3ZVNGZDFpdUJwVGNsc21kSU9yQkp0ZGxIZFRlckgtMGZub2ZYbUd5UlBWbEdNT1VBR2pvWV9ZcV9fdQ?oc=5",
-          "source": "식품저널 foodnews",
-          "sourceInitial": "식품",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-18T01:04:00.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "해썹인증원, 식품안전 5대 국제협력사업 마무리…20개국과 협력",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HeUpqMFJqODFhZEJmVzktS0Q0TXNKcmc2eDhiRWZ5UFBuZHFHOGstSUdDeURnaU9YeDU1SW1zMzdpUFdtZUtUbU5Zd3lhSERxanhocHFCRWtENnZTWkZrNVV0TUpHVEg2RjVWcVZ3?oc=5",
@@ -479,6 +467,18 @@
           "sourceInitial": "라디",
           "sourceColor": "#2f7d4f",
           "publishedAt": "2026-12-17T18:13:40.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "인도 포장식품 초록 V자, 비건 표식 읽는 법",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iMjh5eWJ3d2RFdjJ4RGxVYVppYTU5aWkxN3pWR1VvaU1lMlhvNkhjOWJ3WkNTQkE5RkFyNlBfVkZXd2k4RmFkaW5oS3RmSXB6czU3ZERma3BRZ0hJRHdWWml0V3hCdw?oc=5",
+          "source": "비건뉴스",
+          "sourceInitial": "비건",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-16T22:44:47.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -521,6 +521,20 @@
           "publishedAt": "2026-12-18T05:15:02.000Z",
           "tags": [
             "트렌드"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "GS25, 웰니스 식품 라인업 확대…‘닭가슴살양배추쌈’ 출시",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vNHJZYzhlbXJzZ0NIbWFvQ0gxcWJVS05GRkRxZjlWSUdUM0pma3ZJOVZoVUdKY05HSU45cUZfSHpFQUo4dGJoTnRQLXcxZTFjT0lKR2wxRi1fdHpqTE5TSl9QcEN0TmdsUDlnc2VvS00?oc=5",
+          "source": "스마트경제",
+          "sourceInitial": "스마",
+          "sourceColor": "#3a6ea5",
+          "publishedAt": "2026-12-18T04:20:00.000Z",
+          "tags": [
+            "출시"
           ],
           "price": null,
           "feat": false
@@ -577,20 +591,6 @@
           "publishedAt": "2026-12-17T02:30:38.000Z",
           "tags": [
             "트렌드"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "식품업계, 음료형 ‘마시는 식이섬유’ 라인업 확대...MAC 성분 제품도 출시",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxUHFPWEJsUDE3LVd0aWJneGNabFR5cEhTVWs5MXdOUFU5OGpSbmgzZFFhUkJ2TFJGQ25lbjcxNzkwVmlsNUNiR3hGeFVudS1xVVByajl4dlFKVEpFdEhQdXZSTXJ5dkp1NDJZTmxBelRFcHFQeEhja0V3?oc=5",
-          "source": "로이슈",
-          "sourceInitial": "로이",
-          "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-16T23:55:00.000Z",
-          "tags": [
-            "출시"
           ],
           "price": null,
           "feat": false
