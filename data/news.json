@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:57:24.563Z",
+  "generatedAt": "2026-12-19T17:29:45.000Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,7 +16,7 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 22,
+      "total": 20,
       "items": [
         {
           "title": "BBQ, 윤홍근 회장 체제 해외 57개국 800개 매장… 프랜차이즈산업발전 유공 대통령 표창",
@@ -143,8 +143,22 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 18,
+      "total": 14,
       "items": [
+        {
+          "title": "“유명 브랜드 못지않은 맛에 가격은 저렴”…코스트코 추천 식품 7가지 > 시애틀 뉴스/핫이슈",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5QlJfWXJTbTBoZWlFV3VqQjYyVWFiN2FiQWUwX2ZleTdyTmt2c2t3Z09PU3ljdC1qQW0zVVI3dUI5X0VBdnNYV3BR?oc=5",
+          "source": "SeattleN",
+          "sourceInitial": "Se",
+          "sourceColor": "#2f7d4f",
+          "publishedAt": "2026-12-18T23:48:02.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": true
+        },
         {
           "title": "기업들은 2027년 음력 설 연휴를 맞아 재고를 늘리고 가격을 선제적으로 안정시키고 있습니다.",
           "summary": "",
@@ -157,7 +171,7 @@
             "가격"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "식육 이물질 잡는 AI… 가격 부담",
@@ -188,20 +202,6 @@
           "feat": false
         },
         {
-          "title": "청양 구기자 농가, 중국산 수입 반발...가격 31% 급락",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55U0hHYXJMd1BpSExVNlZuNGcwYVdtSkoyNm1HWE5TSjdBbXBValFSZGU0d1BFelQ2NEp3WEg2UjM0YS1PWlV5QWs5R004VWQ3Y1liSUE0NmdpMmI4QVVyZW9GZmFzYTNBeWI2NA?oc=5",
-          "source": "한국농어민신문",
-          "sourceInitial": "한국",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-18T02:00:19.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "“中 소비자 지갑에 맞춰”…K푸드, 용량도 가격도 낮췄다",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVzFEM1ZkdklLYXhnZjNZdjdDYkJjUVpfeVVKWVFfSWNoMU5nbW44Q2xpVjdDNE41U01LZVNPTURQcUV2RHpTZXRKLWpLNjhKSHI0dVo4T2xyVUpMa2RGQlkyTTFmNVZ3U2dwMmRnbk52cmpwVjYzMVBZb01tME1KZA?oc=5",
@@ -216,44 +216,38 @@
           "feat": false
         },
         {
-          "title": "탈지분유 현물 가격: 12월 17일 파운드당 $1.8900 - 뉴스 및 통계",
+          "title": "삼양식품·농심, 3분기 미주 매출 성장…닛신은 미국서 감소",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRC15NXRxb0VMbXRHVmlsdzY0Tk03SEMxc3JZaXZSRnBIbTZoTTlNNzg4cXA0NXpMTjk3UDJqUmhDdHBRSEY2cEppRUM3N3BWendLX0loT2FYOUZNdlV6MU9vc1hoRF9Lakpqd3RING1MZDhZN3dzWW1kTHo1LXU3RnY0MXpWTm1mSzlNYjZSRWRjLUdZLVNJN29B?oc=5",
-          "source": "IndexBox",
-          "sourceInitial": "In",
-          "sourceColor": "#3a6ea5",
-          "publishedAt": "2026-12-17T18:02:44.000Z",
-          "tags": [
-            "가격"
-          ],
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT1FDNGJWWmpZeXZLRk1oT1l2V1ZWX3dMOThaQVdhWWlKWjhtMEZhRVNyZEdGYWVzb1ZhalF0VGdsakRBMVhRYk5LWTl4YVR3RzRIVWlSc0x6VHE5bTk1M09MQ1R5MU9mc1dYMEsxcVRaVzZKYUpBU0kwMTZvTUZxcFdtQS1SdWEzYkFNb2daQzVFOVZ6WnM0?oc=5",
+          "source": "Traders Union",
+          "sourceInitial": "Tr",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-19T05:35:33.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         },
         {
-          "title": "12월 17일 CME 치즈 가격: 배럴형 보합, 블록형 하락 - 뉴스 및 통계",
+          "title": "물가 2%중반 뛰자 日 BOJ 기준금리 0.25%P 인상...고물가·고금리 시대",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbmQ4RnJOUTY3NDBFeVdDNzk1Vl9iWWlVY1ZkMi1oLVJuMHhLRDh6NGk3ckdLbXRWclRYV3o4ZmVJVF81TmtVRHhpNlFoN2FFSWRMN0F6eEhrX0hYbVViMGh6T2Fwc1NYN280VjltNmlhVm5FTXJZeGtTUWNhWW1QbGJ2ZzNjN3NMSWpJ?oc=5",
-          "source": "IndexBox",
-          "sourceInitial": "In",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82VXJkSU82eWs5RXViSTExU2FNZS1vUkktT2VwSlc4dnhZeUdpbVk2QlNsM0xSU1p0ekcxNmtja1U4YkRLN2JPOVlmYm9RVWFjMHE2Z3VZWlIxdlpGOXZsX2JBd1ZULUdBZi04MGNWRnY4LWgwZlE?oc=5",
+          "source": "www.thecommoditiesnews.com",
+          "sourceInitial": "ww",
           "sourceColor": "#3a6ea5",
-          "publishedAt": "2026-12-17T18:02:01.000Z",
-          "tags": [
-            "가격"
-          ],
+          "publishedAt": "2026-12-18T05:48:46.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         },
         {
-          "title": "“유명 브랜드 못지않은 맛에 가격은 저렴”…코스트코 추천 식품 7가지 > 시애틀 뉴스/핫이슈",
+          "title": "치킨·프랑크·김부각·만두까지 1+1… 다농마트, 연말 인기상품 ‘하나 더’ 행사",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5QlJfWXJTbTBoZWlFV3VqQjYyVWFiN2FiQWUwX2ZleTdyTmt2c2t3Z09PU3ljdC1qQW0zVVI3dUI5X0VBdnNYV3BR?oc=5",
-          "source": "SeattleN",
-          "sourceInitial": "Se",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-17T16:59:00.000Z",
-          "tags": [
-            "가격"
-          ],
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YeHZieUVvWDMwREl5YTNvZElkY3BleVd0Z1FpNGlfMGxUQ2tZc1d0eU1PZFkwUTVwMzlGUVE0Y0xhcEQxUUE0MTFUeVM2Y1BIQWtZ?oc=5",
+          "source": "유스연합",
+          "sourceInitial": "유스",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-18T04:35:03.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         }
@@ -268,7 +262,7 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 12,
+      "total": 11,
       "items": [
         {
           "title": "B2B 육가공·세절육 공백 뚫는 '신우미트앤푸드', 프랜차이즈·급식·식자재 유통 '다품종 맞춤형 OEM' 확대",
@@ -488,7 +482,7 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 12,
+      "total": 11,
       "items": [
         {
           "title": "[리빙 트렌드] 써모스, 대용량 ‘투고 컵앤텀블러’ 600ml 출시… 한겨울에도 아이스커피 넉넉하게 外",
@@ -536,7 +530,7 @@
         {
           "title": "풀무원, 중국서 냉동김밥 580만줄 판매…신제품으로 유통망 확장",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Xb21zOHZacmRwZDBOUGtrbGtRRnBhVGN6SVRKcUstNFlEeVVlQ3ROUzJKdXh0SjNaMHZPTlVxVUUzNW1DQ2xMY3Z4LTBPTGlxQ29ybDVpbTQ3RFNwUHowVXpOUkRhQ3lkY3fSAW5BVV95cUxPTmc3SHZQWVZNdGU1UzlSSmg3c0N2ZjhGMmNwMTVPMjh6MXdIdlo5U1UxVldqYVIwbUdUNWxxTFg0WlpxWTVRdTNwVzlqekVwZDZBRzItcFBjZ21faUVjVEVCUnZWY2RTOHY0Zkc4QQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YRGl6SmlDM0RYZHIwWlp5X1p3WTBhLURGVVR0RHBKRElKR2pRSHBxVVdjTEFQdmpQaThsMml1Q3YyRDNzaHpxbXdycUVETGZEckt2enJWM1pVQVJfcFFPY3dWRU9Jb2FhXzVv0gFuQVVfeXFMT05nN0h2UFlWTXRlNVM5UkpoN3NDdmY4RjJjcDE1TzI4ejF3SHZaOVNVMVZXamFSMG1HVDVscUxYNFpacVk1UXUzcFc5anpFcGQ2QUcyLXBQY2dtX2lFY1RFQlJ2VmNkUzh2NGZHOEE?oc=5",
           "source": "뉴스드림",
           "sourceInitial": "뉴스",
           "sourceColor": "#c0392b",
