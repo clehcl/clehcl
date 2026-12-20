@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:03:54.719Z",
+  "generatedAt": "2026-12-20T19:27:55.016Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,7 +16,7 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 18,
+      "total": 15,
       "items": [
         {
           "title": "쿠우쿠우, 위생·매출·메뉴 평가…2026 우수 가맹점 8곳 선정",
@@ -70,23 +70,9 @@
           "source": "Naver Blog",
           "sourceInitial": "Na",
           "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-20T09:02:58.000Z",
+          "publishedAt": "2026-12-20T15:02:58.000Z",
           "tags": [
             "프랜차이즈"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "굽네치킨, 파기름 소스 입힌 신메뉴 ‘파떡치’ 출시…치킨·떡 조합에 매운맛 3단계",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ibkxiWEkxZURtekdBU3pCbXV2MFJLQUFTSDNPSlRCWTRzWk00TmJaZ3A5Q2EyUlkxU29RQ3pWcjRFWlcxVXZ1bVpRdnhSSS0wMEI2ZGdwdzNQYll5RTZnT29fanp1S3c2NnAta0JLY3Q?oc=5",
-          "source": "신아일보",
-          "sourceInitial": "신아",
-          "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-20T05:10:00.000Z",
-          "tags": [
-            "메뉴"
           ],
           "price": null,
           "feat": false
@@ -120,15 +106,29 @@
           "feat": false
         },
         {
-          "title": "22일부터 24일까지 서울 삼성동 코엑스에서 열리는 '2026 IFS 프랜차이즈 창업·산업 박람회' 현장.",
+          "title": "23일 서울 삼성동 코엑스에서 열린 '2026 IFS 프랜차이즈 창업·산업 박람회'의 한식 브랜드 '밥풀릭스' 부스에 관람객들이 모여 있다.",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMi6wdBVV95cUxOMXltcnNfNWNhZ3g4QjkwMWMtU2JVOUFXOUFPa0tkUDVDbTZsX3YxTDR0ZHZkOXAwLWdxb1EtT2JPeXI5ZE15c3VDMVV4ZDRob2hmWEVLQnRFSndLeU5zZU9PQ0hLV3FTdG4xNkNGUXRIZVlONTIyTmQ4SDA3NFE5TGdVckNHV004UnZkeW82QWRhRTkzeHFVRVVQRjhaMTJtR2ZKdGZZc0FHRXVvYTVSUDBqUDZOamt0aUh6dElNUXhkLVVLQkNKMzVWM0VKaS1FcWp5eW1FdTJ4MGsxX0IwODZoaGZzcjc4Y0RXSndON2VMem1LdkttN3lCR3hJYUR6dW5rLWtrVWRIRFNKSlVKTGNXcnJWcEhCVDBjUk56RDVFRksya0VzcTE0N1BJb25QSVllbjV1bi1Tbkl4WURqNTZmei1mYUZFRi0xWW5EcG9hcnVuamdiVjZwdVNhbkZHUkZnVjJndkdhZTR2ZlROMnNvX2xSdlJTQmFWcThzcFlKZlBiRGVHZlc4NlphZlZXNHFxeGJ6SGd0eWVva3F1SHJNdlpvTkNDRnF2TElrVWdfWE9OUERnQUlxNXJMbzhpV3VpWjJvMEplXy1sUnhoMUY1YU9LNXdXQ0J0UEVPd0pLQkp0VURhMEZ0S3NjYWxhNlpqUW5TQlhGNjY4OGJWTlMybEFuYl9iY0UyQXRERkVTWFE5LXZiT21hSWNSQVlHNmxrOEEtcU1WaHdzcUdqYUliMk9kQkZveFUyVTNVYXdiTjk2aTg2NUdtdjRsY3E3SHV3U3dRdmpGLWMxbGtlanlTNlJISnhhZGNzbDNjUG1xek90MFowM2YwdlctYlh1MDVvcHdPOGxVMlhaRldJaFBjMUE2VmpXVUpBU3ZmVF9fVHhZRW1UT0JnR3RWdzZScGo3S05iaUlTVTZSeXVpZ3pPZXdSZm0yYk5hd0ZFN3ZyUUpfYVZ2Uk52SXJYZlFKRFhMQWlrX3BmTG5XclJKaFF2ZHdiZ01zMzBtTHFFNG56N0hyQ25lOExSeS1nWVFacU5Xc0hXSTFBQ0h0Z0tvZ2tlelBKOF8yYWxEb19ZbzRReHVXcC05NXd6cFNqNzAxV2hZQ3AzLVN6ZlhLcG9LRHdPdmpBc3JDNFpkYkhycTVLOTF0dFpNbTZXeEpab2FQYmw2OEFPajF4SUFrdklDb1VuY3BhVlN6bVBLQ1pGWFdBUWJtR090UzRJRVdPb2w4TXRkX2ptX1Z4RTdfcmxZUzBmZjRaaHlSckdRbU5mYzJaTnBtdVR2elFxWW1naHZFRS0xbkU1aldncTdpTngxX3BYSTRDbE91a1Jn?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiqwlBVV95cUxPQ0NHX3lNck0yVmo0cGNhUDZtaE1aZzB1dzJ6R2NMS25rYnh1RXNnVnQ2V0ZHT09wX3pKVDZpa0RJMTFpdXh2aGV1SWJvS01zVVMtZ3Q5Q1FQeHg1Nl94YlZ3SnZHZWtSNjVXWk83cDBtdzcwWXZWalBKS1VPUk0zY2RzbDR0WDl3NnUzMzU0NHRfN0JNZDQ3SXkxTGJHa2xMVXZvUlBJWUdDY3pYMGtmcFhBQmhhZC1TSUM1SUh2NXNkTVVHcG16YzNyUHVrbDVHM0xqZVFmOWctS29WckgxSTYtU1ZfNUZ2VVllbVpWOTJFV3FReUVPZzlrM3ExUDFDV3JKU0VETkxiR0VuNVNzS1NaQjAxNlVabXprU2dkOXpaVmRiaWxHenZBSWx6U0dWTTlyTTN6Y08ybVFTc1g2ZDlnU0dTWl9ReU5KYnA2d0VXUGxlcjRYX0tRRHhxd1RsbDJOZHUtaUFVR3pxZDcyM21hdDh5bFBNbTV1RTZkRUFBTFJ6MnlEc1gxQlJyNDZPVHFtUm1ES0MwZURycjZVLWpQYXF1ekZIR2s1UldYOEtTak1vSWJKU2pvM3c3Z1d1LXI2LVFKb3JSZWNMQm94eVJ3N3VLWndVS09FV25HWkpUV1d2WkMtRVg5SEZRNDZiT3FiV09TWWJ4N3JER2V5SWNqRXRTTmpSRGQ5X3V3RWx5ZkR5dTFrNWQ5Rll6R3hFV2dHdjV5QTJqdWppeEc4bl9uY294ZFhOVGQxS21DMENkVkJiVnp5enVLeGY2cFdVbkV3TEVhcnc1UVd4X2JJclNiSU55U2I3WUpLWmptQUYtWUdmeUhrc2NuU3V2UFpFeHJmQ2Z2MzdVdWhJZjFKN2p0ckQ3S1JFMHNXWFdhWEFDWFUxZk1ZRnlrOHQ2dGFnSHoxc3pqdGZHVmFwVTNIY0ZkeUxlWlZ5Z2RiWkplZGRSVnlUb0Fhejk2V0hXeHl1SGJwcHVDS21HWUhVUDFFbm1aWm91VEdiTkp6QXgtMFlwWTNoOHhrcU9ON0FCR1Y5cXJsd3E5Y25Na2xaVHA3aUZLaEx0WDAzSnZfU2UyNmpnQldldUY4clRROFpsazdaY205aXlDZld4Q2Z5Q0tPWW1ia0k1elFmTDZtUnp6RVlaalQ2RlBPNHN1N002R09CTTVROXUtdE43cU5BT3ZUemdOWVlsVnFocjluQU1RUHVmX2FZM3lEZ2M2UElwVGIzcUxRWURBVU1OWFJFU3ZGWDFwNng1M0dFODNEYmJMMjFpQ0cwYjEyeWx0c0p5ZGt2eHp2R1lyY0p1REZTeExMZkpCQl9UUFhxZDBVX2JPLXozcE15TkxPbWxpZ29TeE9yQjA4SkRsR0NKbHY0a0RRSGxUUDhEcTVwa3Jta0pIeWtaaTRJUndSc010TXF6WDQ1WFJReURqZXdpbjBqTkF3cVhOZ0paWTg2ODhjRW1VUDg1RVd2YXJEeTl1Qy1IdWxGdHFaTUtOVE5aNGp2eVJUd0x0SWpvWDB5RGR0MlB5eFpPSlh5RG5INlJBZVQ4dm5abFl4QjdMSmVvWVZ2TUFjT1ZDbWhodjV1My13?oc=5",
           "source": "전자신문",
           "sourceInitial": "전자",
           "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-19T20:24:22.000Z",
+          "publishedAt": "2026-12-19T09:01:07.000Z",
           "tags": [
             "프랜차이즈"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "치킨까스부터 묵은지 김치찌개까지…한솥도시락, 메뉴 2종 재출시 : 네이버 블로그",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVHBINVdid3dZenptZGhJTHlfX24tMVotbEpQbDNJS1VtbW9Ed3ZaRDkwRUFpYjQ3UUVJTjlHZHJsYUJEcU4wdHlKUnl6X2dWc0F6Y0x2TTR2eC1vWmhLYm5iWDY1SjcyZWRnVC1kTnB4MDlVdDhoeUJ2RlNsZDdzRnlTdkxUUVBjTFR2eThB?oc=5",
+          "source": "Naver Blog",
+          "sourceInitial": "Na",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-19T07:07:43.000Z",
+          "tags": [
+            "메뉴"
           ],
           "price": null,
           "feat": false
@@ -144,23 +144,8 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 22,
+      "total": 20,
       "items": [
-        {
-          "title": "디트로이트 도매시장 농산물 가격: 2026년 12월 18일 - 뉴스 및 통계",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaURUTkFnS1lSYXpzVGpVMFF3N0ZldVU0djM3UDFDNVJzUXc3VklNdEo1TkI0WHk1eUotYmgwcXEzN2xHa05lVURTNGl3Qzg4Ymlra2IyWXRLaE40MGFjMzdnWU1kQkVXU3ZzcGJEd1NBVXVOSGxKYXMyT3VxLVNURkRwWFNhTVBCUE02ZjdVbVk0ekE?oc=5",
-          "source": "IndexBox",
-          "sourceInitial": "In",
-          "sourceColor": "#3a6ea5",
-          "publishedAt": "2026-12-18T19:22:39.000Z",
-          "tags": [
-            "도매",
-            "가격"
-          ],
-          "price": null,
-          "feat": true
-        },
         {
           "title": "슈퍼마켓에서 장을 볼 때 \"골든아워\"를 잘 활용하면 최대 50%까지 할인된 가격으로 식료품을 구매할 수 있습니다.",
           "summary": "",
@@ -173,7 +158,7 @@
             "가격"
           ],
           "price": null,
-          "feat": false
+          "feat": true
         },
         {
           "title": "CJ프레시웨이 식자재 플랫폼 '식봄', 12월 관심도 급등...사장님들 '편리' 호평",
@@ -258,6 +243,20 @@
           ],
           "price": null,
           "feat": false
+        },
+        {
+          "title": "농산물 소비자 가격 1000원 중 유통비가 478원 차지",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42V3dhcXBoN2h6WVgycS02VWFVbC1SazNnQWlwbVlZRnppX3cxYm9aVnNhY2xSQnVCcGJqN3VEVnVxMzBXX0xOWnYzb3NGT0QyOVJnMkh3dG14N2FVX1Y0RUhLb1Biektk?oc=5",
+          "source": "강원도민일보",
+          "sourceInitial": "강원",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-20T02:34:55.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": false
         }
       ]
     },
@@ -270,7 +269,7 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 8,
+      "total": 6,
       "items": [
         {
           "title": "인도네시아, 2027년 3kg CNG 가스통 유통 준비",
@@ -349,30 +348,6 @@
           "tags": [],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "한국마사회 영남지역본부, 부산 지역아동센터에 ‘축산드림’기부금 5000만원 전달",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNMUFmU3BmaW1mdDNDcUZtTWZXYWZ5NkY5T01ULVY3c0NRRVFjNno5R2Y2empYTnR0RFZ3NklGcVF5VlFMRGZ3Ylo3MldpVTdQTDQxWWt5dFBUcklrTmZ3d9IBWEFVX3lxTE5Bd1U1WlFQMk1fVm85UnB5MnRqT0lrckR4SE9oZy1QMEJFR3JBZ0ZFMi1OVmhGR3g3ei0wODZTMXpmWVpoS3lZTmk0NFZNdko2NzVjWnIxQVk?oc=5",
-          "source": "로컬세계",
-          "sourceInitial": "로컬",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-18T16:24:48.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "남은 급식 자판기·남은 빵 사물함… 461만t ‘잔반과의 전쟁’ 나선 일본",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWHdBU3pmSWh2UzJ4dF9NNFM2WE15cWdscnBXR1NpR3JyZk42ZWtUbDNtalAza3o5OE40ZThEYWo2M3I1WXVQdmJ1QVlTaW9jOWVGaV8zQVlTWm40aU4zNjI0bkkzNURlUnBpal90dlVNd2psY0NGUF8wdHJyTTNrVFlveEVTZFRx?oc=5",
-          "source": "조선일보",
-          "sourceInitial": "조선",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-18T15:42:30.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -438,7 +413,7 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 10,
+      "total": 11,
       "items": [
         {
           "title": "[농협] 농업박물관, 농사랑 쌀사랑 공모전 수상작 전시…IT사랑봉사단, 배식 봉사·우리 쌀 간편식 전달…농협중앙회, 종합청렴도 전년 대비 한 등급 상승…농협식품, 쌀 가공식품 12종 출시",
@@ -454,6 +429,20 @@
           ],
           "price": null,
           "feat": true
+        },
+        {
+          "title": "강원테크노파크, 식품기업 45곳 지원…신제품·수출 결실",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rNldNeUlzZlJqY2E0bm9aWjIxMTEyNHpGUzFxLVJ6RUw4LWVJMmxMYThUN0JvTHRwLVVqdVJfMmpDWWExUmxxWVpyeUZVdGF5T3p0cHRLb2Vwdw?oc=5",
+          "source": "파이낸셜뉴스",
+          "sourceInitial": "파",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-20T15:00:00.000Z",
+          "tags": [
+            "신제품"
+          ],
+          "price": null,
+          "feat": false
         },
         {
           "title": "농협식품, 쌀가공식품 12종 신규 출시",
@@ -524,25 +513,13 @@
           "feat": false
         },
         {
-          "title": "中서 냉동김밥 580만줄 판매한 풀무원…'K-밥' 제품군 키운다",
+          "title": "백종원 LA 빽보이피자 푸드트럭 21일 마무리…현지 반응 반영해 국내 신메뉴 추진",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91QmlyT0J6RnpRcVZzVjQwYlVDNlVienZMSzdUY2RtYUdNMzlMZksyRVM4X0hFbzJYQWV2ZnhEdmxiS2p5NFYza3FJVnduVVo5c1N6OFZYbjlvamIySHphc2J1d3NWTldvQUluOA?oc=5",
-          "source": "미래경제",
-          "sourceInitial": "미래",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CZkE1ay1GOHZIS0gwRTYwV0h2MGFMSWUtc281RVFKX0tiME5sYlYzLU92NFUyNC1EUVJCY05sdHk5S1N0TWpSbHktalVRTk00UktqelNYRDN2VGFjam8xRTgyWVl0ekNMVVU4?oc=5",
+          "source": "https://www.diarypoint.com/",
+          "sourceInitial": "ht",
           "sourceColor": "#333333",
-          "publishedAt": "2026-12-19T02:30:00.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "GS25, 밀가루 대신 양배추로 감싼 ‘닭양쌈’ 선보여… 건강하고 간편하게",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5S3d0SzNtUVZvcy00dG93Um5pczNsVGVUTWVfYlBHa2psZ2lxbGZhVzQ1TE5GUU9sU3VnUTJ0TW51RlJFcHFBeDY4cXNtMk1YQ0IwUVQ1b0tkRV9CSTFlS1VDcWNUYXRYbTdz?oc=5",
-          "source": "미디어데일",
-          "sourceInitial": "미디",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-18T23:20:59.000Z",
+          "publishedAt": "2026-12-20T03:39:00.000Z",
           "tags": [],
           "price": null,
           "feat": false
