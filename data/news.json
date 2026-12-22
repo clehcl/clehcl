@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:13:31.719Z",
+  "generatedAt": "2026-12-22T20:58:37.043Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,7 +16,7 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 27,
+      "total": 28,
       "items": [
         {
           "title": "외식 프랜차이즈 M&A, 핵심 잣대는 ‘해외 확장성’ [시그널]",
@@ -148,7 +148,7 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 34,
+      "total": 33,
       "items": [
         {
           "title": "“식자재 가격 믿고 살 수 있게” 디어니언, AI로 산지·식당 다시 잇는다",
@@ -164,6 +164,20 @@
           ],
           "price": null,
           "feat": true
+        },
+        {
+          "title": "[MSM 분석] 10개 제품 주성분 30%·가격 6배차이···부작용·섭취 주의 팁은",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEMVdxVTZIZTJ0VmtZUUJCYktxVXo5N1N3YnlyVGZwUm05aFdrNk9JRUVEUUx5WkhDR3c0SjJRTEVlZ0JXVkZRSUhKbGR5am54ano1OWJDRnFqVno5aWZSVXphYl9ESkFaV291STRXWdIBc0FVX3lxTE03VmFWeDExUUxjUUNJZV9BNTVISHgycmJhRlhEbjhVOHVIbjJIZmQ5a19UYlNWbGlPTHI2UkRlYlZZMFVteVZ0Y25KNmNtQ1dkazlzTGZvVU55U0RuTkM4c3lWT0VoRXp6dEtWQ2pfSW5NbU0?oc=5",
+          "source": "소셜타임스",
+          "sourceInitial": "소셜",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-22T07:12:00.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": false
         },
         {
           "title": "국제 코코아 8.95% 급등…업계 원가 부담↑",
@@ -248,20 +262,6 @@
           ],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "칼국수 한 그릇도 1만원 넘었다…서민 외식 메뉴 가격 줄줄이 인상",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfaGdzUlhpenE2SzNrcDVVckVSa0hoZlJ6TmhZbUx1TVhKWWVmRUVNRDVXeWVoVkZXeWt4UWl2WEVndmZVZ0hxQzRBQjVxT0VL?oc=5",
-          "source": "세계일보",
-          "sourceInitial": "세계",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-21T05:48:21.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -320,16 +320,14 @@
           "feat": false
         },
         {
-          "title": "[2026 유통 결산]'홀로서기' 나선 유통가 오너 3세들",
+          "title": "식자재 공룡 시스코, 레스토랑 디포 290억 달러에 인수",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56U2wwRTJqRERlenFfYlJ0Tlk0NFVmd1IxWEphblFkNG9IU2NUcVA1RExCZ0R4MXJSd1ByY0RKVEhZYjRaSk4yTUpEd05tQW9zRWJVa3djeEs0bnF1cXNSa3cxWDAwRThzcFNGeA?oc=5",
-          "source": "비즈워치",
-          "sourceInitial": "비즈",
-          "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-22T01:30:02.000Z",
-          "tags": [
-            "유통"
-          ],
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vY0pDN2FpRF84UDlKQmxNbEVQTkF0SzYweE5WX1F3RzdybHV0Zm5aZVBVak5aZElxejNTSDV1ODl5cnRLeTdkbGJZOUFHd29IdG5SN2xHYUtHY2JqR1Qw?oc=5",
+          "source": "KNEWSLA",
+          "sourceInitial": "KN",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-22T12:26:34.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         },
@@ -392,7 +390,7 @@
         "식품 물가 정부 대책",
         "식품 안전 규제"
       ],
-      "total": 12,
+      "total": 13,
       "items": [
         {
           "title": "일본 '진짜 물가' 3.8% 뛰었다…3월 또 금리 올리나",
@@ -407,6 +405,20 @@
           ],
           "price": null,
           "feat": true
+        },
+        {
+          "title": "생산자물가 4개월 만에 하락…한은 \"물가 상승 압력 여전\"",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94NFpobzBoY3NOS3JCWm5KbGN1UllDdFh3V0dFR3RJenU2WG5jeXBBNEF4VDdfNmlmOGM2b2RONk5vWmJQY29pYXlxcEJvR0h1VFctUGVjRms2MXNDd212TkJERmVaNjh3WGhqbTRtYjBMWU0?oc=5",
+          "source": "서울특별시 미디어재단 TBS",
+          "sourceInitial": "서울",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-22T02:36:00.000Z",
+          "tags": [
+            "물가"
+          ],
+          "price": null,
+          "feat": false
         },
         {
           "title": "식품으로 비염예방?…식약처, 부당광고·불법유통 334건 적발",
@@ -487,18 +499,6 @@
           "tags": [],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "소규모 식품업체 위생관리 사각지대 해소…868곳 맞춤형 기술지원",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JdTUzVFUzVmM5by13bEZXa2otUDBqdVM4TVZ0cU81cGExSzBRdjIyNlpiMExfbHZROFVNTFRxUFdBeUF6OGRiaS04dGpra0t1STNXTmdocVFBY2Q2UlF0dUVjWURwSl9UVUVBRg?oc=5",
-          "source": "푸드아이콘",
-          "sourceInitial": "푸드",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-22T00:10:00.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -511,7 +511,7 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 14,
+      "total": 13,
       "items": [
         {
           "title": "[식품] CJ프레시웨이, 지역 농산물 누적 1970t 매입…CJ제일제당, AI 기반 스타트업 투자 플랫폼 공개 / 오뚜기, 용산역 참깨라면 팝업스토어 운영…글루텐프리 즉석수프 2종 출시",
@@ -549,18 +549,6 @@
           "sourceInitial": "베이",
           "sourceColor": "#c15a37",
           "publishedAt": "2026-12-22T12:05:21.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "유과ㆍ볶음청국장ㆍ진주비빔밥ㆍ쌀엿 등 전통식품 분야 명인 4인 신규 지정",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxWTRQR0JSZ0U3UG16Z3ZHUVpabS01S3hqdS00cXlQa3Q0dS1LbWttVXpsOGxqMnNpQ3hsR1JQYzFzZjhNcTV5bUd3em0waUJ2WTJSc0ZRLUw5VkhSa2thc0stcWZVRFVEM29waw?oc=5",
-          "source": "식품저널 foodnews",
-          "sourceInitial": "식품",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-22T08:30:00.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -605,6 +593,18 @@
           "title": "이스탄불 식품박람회서 1400만 달러 규모 K-푸드 수출 상담",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByVWlPTXM5UE5kVHNVQ1QyRmEwUXRiNTZBN0VVTm9DVFJVdWVQTzRueUR2cVFRSl9kbkw1WUphNmpZaXVwU0xDaHhLNmJOR01XZjR4MU9BV1RFRjQzd2d6b1Jxc0ZoaHpaUVVTSUtn?oc=5",
+          "source": "식품저널 foodnews",
+          "sourceInitial": "식품",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-22T01:52:59.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "‘바다의 반도체’ 된 K-김… 동원F&B, 글로벌 경쟁력 조명 영상 공개",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ySUFGV2tyRHFGa3RsaWpTRzBrQTdHUGRDSVdkMC1rV2U1YUxabDY1OFJaNDV6VV9zTzBhV2lKOGo2YXBQcDVaeDZuQjhJcUlNbUdZTDdVS0lmYm54dWlxZXB3blEyX3B2UmpPWQ?oc=5",
           "source": "식품저널 foodnews",
           "sourceInitial": "식품",
           "sourceColor": "#c0392b",
