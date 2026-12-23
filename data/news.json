@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:32:00.390Z",
+  "generatedAt": "2026-12-23T21:05:29.520Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,8 +16,23 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 28,
+      "total": 26,
       "items": [
+        {
+          "title": "국내 외식 프랜차이즈 '경쟁 방식·M&A 공식'이 바뀌었다",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA1R3lhS1BRSFN1dmxmbE5tUGstOWJNeTlreVY1SXdUU3gwclRWZlBaR0M4N2xBdjVDcF9qWUF2TWU3QmU5VWxYQjZtMzZFZEZ6RndnaklMempWMUoyWWhET1dtdkdFMVkzdXc?oc=5",
+          "source": "중기이코노미",
+          "sourceInitial": "중기",
+          "sourceColor": "#3a6ea5",
+          "publishedAt": "2026-12-23T15:00:00.000Z",
+          "tags": [
+            "프랜차이즈",
+            "외식"
+          ],
+          "price": null,
+          "feat": true
+        },
         {
           "title": "도야짬뽕, 국내 가맹점 150호점 돌파… 점주와 함께 성장하는 프랜차이즈",
           "summary": "",
@@ -29,21 +44,6 @@
           "tags": [
             "프랜차이즈",
             "가맹"
-          ],
-          "price": null,
-          "feat": true
-        },
-        {
-          "title": "외식 프랜차이즈 M&A, 핵심 잣대는 ‘해외 확장성’ [시그널]",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14Z1JYc2l0R2F5QWRuYTJqVkNpZEJuMGE4Wl9VX01scmxwNnU2UjdVT1dFaUVXV1hnNWNka2JOeU5oejRranZtb0JKdmJ0a01QOEHSAVNBVV95cUxON1pHRkhXQjVYNVdYTjNPTU5DZU1ZUTlISkZONWtiRlJzblpUNGt6aTNEdUJDanBSMzlpMEw0dlJaZzFSeU1nWjV3d09yWG5ZZ2p3SQ?oc=5",
-          "source": "서울경제",
-          "sourceInitial": "서",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-22T07:41:53.000Z",
-          "tags": [
-            "프랜차이즈",
-            "외식"
           ],
           "price": null,
           "feat": false
@@ -149,7 +149,7 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 27,
+      "total": 26,
       "items": [
         {
           "title": "[공정거래#43] 씨제이프레시웨이, 기부금 상품권 제공으로 부당한 고객유인 혐의 및 식자재 가격 인상 논란",
@@ -176,21 +176,6 @@
           "publishedAt": "2026-12-22T23:19:00.000Z",
           "tags": [
             "원가",
-            "가격"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "볼티모어 과일 도매가격: 2026년 12월 22일 - 뉴스 및 통계",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcUpGNHlnbmw1SHpsSklDblJOcHhYdmpqQ0xLbFBfNGNwZGxITUk1TXpWczVGb194OUlBUmVCQTZldXhNcXowc0tDd3VobHc3VjA0QTBKNTdCM2RQUzJXRGNvdlpBSUFjMmdwZ05xc3k3Q2V2aFRfQ1c4TDBOSk54SU1qWjZ6ZTJsVW9TM3R4ODdXSUM0cHJ2YmxRdDZVR2dS?oc=5",
-          "source": "IndexBox",
-          "sourceInitial": "In",
-          "sourceColor": "#3a6ea5",
-          "publishedAt": "2026-12-22T20:03:23.000Z",
-          "tags": [
-            "도매",
             "가격"
           ],
           "price": null,
@@ -265,6 +250,20 @@
           ],
           "price": null,
           "feat": false
+        },
+        {
+          "title": "[MSM 분석] 10개 제품 주성분 30%·가격 6배차이···부작용·섭취 주의 팁은",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEMVdxVTZIZTJ0VmtZUUJCYktxVXo5N1N3YnlyVGZwUm05aFdrNk9JRUVEUUx5WkhDR3c0SjJRTEVlZ0JXVkZRSUhKbGR5am54ano1OWJDRnFqVno5aWZSVXphYl9ESkFaV291STRXWdIBc0FVX3lxTE03VmFWeDExUUxjUUNJZV9BNTVISHgycmJhRlhEbjhVOHVIbjJIZmQ5a19UYlNWbGlPTHI2UkRlYlZZMFVteVZ0Y25KNmNtQ1dkazlzTGZvVU55U0RuTkM4c3lWT0VoRXp6dEtWQ2pfSW5NbU0?oc=5",
+          "source": "소셜타임스",
+          "sourceInitial": "소셜",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-22T07:12:00.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": false
         }
       ]
     },
@@ -277,21 +276,64 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 19,
+      "total": 20,
       "items": [
         {
-          "title": "인천대 동북아물류대학원, ㈜비젼식품과 식품물류 협력 MOU 체결",
+          "title": "위밋모빌리티, 한국유통대상 기술혁신 부문 수상…AI 물류 솔루션 경쟁력 입증",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjS0E4ejV3VUlqZDJLOUZjNG55RUdoZFpOamFZZVB2M3RadzZmZEFVbV9teE13WmZkUVhzQVJkNUh3MERlbWdjNVM5aUx2dS1zb3lLbVFoUEdTNGFWZTRzcFNHZXVxU2lrbHc?oc=5",
-          "source": "경기도민일보 미디어",
-          "sourceInitial": "경기",
-          "sourceColor": "#8a5cc4",
-          "publishedAt": "2026-12-22T16:38:15.000Z",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBV3JoenAteGc2OG1aUWNlbFZRa2FPaGhNMnJyS3BsU3lJSEFMU1QyZ09JamFncVU4SW1CV3QxcDN5OWZKY0RuVEdET1Y1ZE9ubkNvWmMzWlNfd3lsZ3FaTk4wcVlwa0l2YThYb3lUbw?oc=5",
+          "source": "비즈니스플러스",
+          "sourceInitial": "비즈",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-22T06:48:37.000Z",
           "tags": [
+            "유통",
             "물류"
           ],
           "price": null,
           "feat": true
+        },
+        {
+          "title": "인천대 동북아물류대학원·비젼식품, 식품물류 산학협력 MOU",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15cXZKOFRkdTlpaHFMV3JCR3RISDVvTWlmUGpmOUhLb1BXMGx3a0lPQ2IxalJiNlFzMlREQk1XS085TmpUdU5nMlV4Y1Z6blNHeEFRbW5LMEVrVDBZSVAzZlZVeHBKaVU2NFhLOUxR?oc=5",
+          "source": "국제뉴스",
+          "sourceInitial": "국제",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-22T23:58:26.000Z",
+          "tags": [
+            "물류"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "농산물 1,000원의 유통비용 478원으로 줄 때 조미채소는 644원으로 늘어",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3ZkNJVXVqOGVNRTNRVW1VN2UzT1Q3WE9aZjNTZDRid1lYeGJpS2NTN2ZTWDlGUm10MS1YaDYyS2JjLWVqNVBvWlV6Q2psaTd5M3NNT3lwd1BNRVFHdU12LTdwdlFwMWxMUU02a9IBb0FVX3lxTFBGYU9hSWNQajNYSFUxUE91VlRiUlBzbEQ2Q3FURlRNV1NFWC00aF90ZGRYc0NPS3JWbVZYdUZRZ1NkQ1hEemQ2ZnhVc0lzUWw3eXdsYVdSeXNvTTF2WnVKRHN3MjhWYTBHLVFqMVpSTQ?oc=5",
+          "source": "사례뉴스",
+          "sourceInitial": "사례",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-22T08:36:20.000Z",
+          "tags": [
+            "유통"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "위밋모빌리티, 제31회 한국유통대상 산업통상부 장관 표창 수상",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMk02cEZXWHN6d3E1SkcyVUdTVDdlMXVIdUpRSlRQaG14SWlHV0kyRENDNUMwMkZWczNoWjRxcFJ3NzJWWnZXZFZiMzdXeTJQM0FqZVg1eUNRU2RibE43UEQyT3M0QnAtbFhQSDZaNDBnZTFIZERKR0FoZjA5aGdUWQ?oc=5",
+          "source": "이데일리",
+          "sourceInitial": "이",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-22T05:14:02.000Z",
+          "tags": [
+            "유통"
+          ],
+          "price": null,
+          "feat": false
         },
         {
           "title": "[2026 유통 결산]'홀로서기' 나선 유통가 오너 3세들",
@@ -344,42 +386,6 @@
           "tags": [],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "전남광주 저탄소농산물 인증면적 7974㏊···전국 1위",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TWnNhcWFlV19qUjhfMmJtS2JGcklOOXpXS0g4cERpYWdxUlAxTGxyZFFNcEJiTkJrLW9IZU5HWFNnSFNNampMMmFVUzdTUG10d2dCTGlmLVZ5T09UcjVpemY4b2NNRkU1V1BCUUtn?oc=5",
-          "source": "더리포트",
-          "sourceInitial": "더리",
-          "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-23T04:06:28.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "전남광주통합특별시 저탄소농산물 인증면적 2년 연속 전국 1위…7,974㏊",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9LS01NMVRpeHJmVDdhRVN6cnVBQkpSREc3cUpuaXZCTURoQ2NNbnVaa2pzcDBoT3R0T0tsWTllRUtCQ2M?oc=5",
-          "source": "한국공공정책신문",
-          "sourceInitial": "한국",
-          "sourceColor": "#333333",
-          "publishedAt": "2026-12-23T03:22:42.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "전남광주특별시 저탄소농산물 인증 7천974㏊…전국 면적 35.4%...전국 1위",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55TmhVNFF2RjhxNWdlbGZra2kyWFI5MGhpU1ktS1IzWW9PandRbHo2cFBIbTVHNHg1cWE0VWVpc1Bqc0R5X0J2U0d4b2I3TzJkYTItaV9vMkhIYldTMzNMZVlWU3Q1TDZN?oc=5",
-          "source": "더쎈뉴스",
-          "sourceInitial": "더쎈",
-          "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-23T00:28:36.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -392,7 +398,7 @@
         "식품 물가 정부 대책",
         "식품 안전 규제"
       ],
-      "total": 9,
+      "total": 8,
       "items": [
         {
           "title": "식품안전정보원, 해외 위해·규제정보 365일 제공…K-푸드 수출 지원",
@@ -432,20 +438,6 @@
           "publishedAt": "2026-12-21T23:56:16.000Z",
           "tags": [
             "식약처"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "미국 농업법 통과, 연중 E15 영구화가 곡물 수급 판도에 미치는 의미",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBidUJycG1yaHFjME16V1J4aUpnUFBiamR4ejFYdWtFWUZOX1A4NmhRVTd0ZV95WHNLaVhKamZDbF9LNjZGNy1felM3dm9lc29lSXpj?oc=5",
-          "source": "유스연합",
-          "sourceInitial": "유스",
-          "sourceColor": "#333333",
-          "publishedAt": "2026-12-21T18:47:01.000Z",
-          "tags": [
-            "수급"
           ],
           "price": null,
           "feat": false
@@ -497,6 +489,18 @@
           "tags": [],
           "price": null,
           "feat": false
+        },
+        {
+          "title": "소규모 식품업체 위생관리 사각지대 해소…868곳 맞춤형 기술지원",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JdTUzVFUzVmM5by13bEZXa2otUDBqdVM4TVZ0cU81cGExSzBRdjIyNlpiMExfbHZROFVNTFRxUFdBeUF6OGRiaS04dGpra0t1STNXTmdocVFBY2Q2UlF0dUVjWURwSl9UVUVBRg?oc=5",
+          "source": "푸드아이콘",
+          "sourceInitial": "푸드",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-22T00:10:00.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
         }
       ]
     },
@@ -509,8 +513,99 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 0,
-      "items": []
+      "total": 7,
+      "items": [
+        {
+          "title": "JW생활건강, 음료형 수분보충식품 ‘아쿠아톡’ 출시…트레이더스 입점",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CRzN1dTdnWXBHSkI2ZXVla0hKbThNYVJSTU0tUU5MbExtZWNEeTZBQy02QzVoQTFWclRrT1hVN3FDQTdGYUFya1ZNNXBBQkQ1THE0bU5wdkN2b0s2TDZaT2dPMGhFMnM?oc=5",
+          "source": "한국식품의약신문",
+          "sourceInitial": "한국",
+          "sourceColor": "#8a5cc4",
+          "publishedAt": "2026-12-23T08:06:27.000Z",
+          "tags": [
+            "출시"
+          ],
+          "price": null,
+          "feat": true
+        },
+        {
+          "title": "휴온스엔, 김치 유래 유산균 함유 'K-면역 유산균' 출시…'K-푸드 소재 활용한 건기식 포트폴리오' 확대",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aSFlqSjMtMkZPVndVcU95czFkX01oY1hGQ0pxUG9jYnVlaHhlNWZXUlFCTEpBUU9qbU1DVUNvMnVJUUpsajhPc05uNmVEeWUwbjduZm1kaldTYm13bEk3dG0tT3p2MTBDTnZR0gFvQVVfeXFMTVo5RzBfM1hNeXd1UHZIZWZ0YmxnaGV4bGE1V2d0MkZydGJLTEdYSG5WbnFFaWdzeGxwbndPQlhkYmhDcHR2SzBBb1psaTJWRFI2ZS01d0JuZ083ZDYwaUFib1dlYk55Y0tWODNMV2o0?oc=5",
+          "source": "메디컬헤럴드",
+          "sourceInitial": "메디",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-22T05:30:34.000Z",
+          "tags": [
+            "출시"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "동서식품 카누 바리스타, 올해 7월 오아시스 출시로 머신 라인업 넓혀",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nMTV3Z21vNkk1Zmw4N2U4WHNEc0t2UF85Rkp2TThmUVNaUnlMY0N4cWpKc1JtekJVVkpOdTAya0Z5LVZyNkEzbWdHZDZKWEZlWHhkaWxkaGJIa0ZmbVdDM2RvTkxWQkRNNmxldGdKeUp0NEk3YmRRSzNIWnQ?oc=5",
+          "source": "글로벌에픽",
+          "sourceInitial": "글로",
+          "sourceColor": "#8a5cc4",
+          "publishedAt": "2026-12-22T05:14:56.000Z",
+          "tags": [
+            "출시"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "네슬레 SMA·다논 압타밀 리콜 사태… 분유 독소 사건, 쉽게 정리하면?",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLQ0VEYVhCd1VldG5DV0Q0cTRLNFFnak1UVnc3VlpXRjdNalVHQjdzSHBpTkhCYnoyeHpiU0prMlZjMWxNb2pkYWJJNnN5Nm1XNk5aOVlmc0NJejBQNW1wYlFBQmtET2RpZGxyaA?oc=5",
+          "source": "베이비뉴스",
+          "sourceInitial": "베이",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-22T12:05:21.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[Weekly 식품·식음료] 빙그레ㆍ동서식품ㆍbhcㆍ팀홀튼ㆍ 폴",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnZ1ItSW9udnMxT19fVWxwdkFETnphY1pDTWVGenlIaVV1M1dhbTR6cHpCV2NkV2U3RVNPY0lHcEpqT2d4QklPVlJ4cWlnRk5sV3k4bjdwSEdfb0swVlptTWZGcm1NQjBiWXU5OGo0Z0czcmM?oc=5",
+          "source": "오늘경제",
+          "sourceInitial": "오늘",
+          "sourceColor": "#8a5cc4",
+          "publishedAt": "2026-12-22T04:25:45.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "동원F&B, 서경덕 교수와 K김 알리는 영상 공개",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tRWx1dDQ4U1BpX1JXTjlveGpaTWRjdW5GOVBCbDJhNnVCdHE4b1E1Q09xRDg1N2NGb3l4RjhpMzRXQklEb1lKUjV3U3gzV25NMzVJc3doeGNIU3JiSDlLS1N2NlN2RFJ4T0xDNzJ4Q1VIZWQ1?oc=5",
+          "source": "부산일보",
+          "sourceInitial": "부산",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-22T03:58:29.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[굿모닝! 22일 식품업계 소식] 롯데웰푸드·롯데칠성·동원F&B·풀무원·빙그레·매일유업",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VTGhFMmJIVHF1WW5veTBrZDlnZ1M5NFZRT0pZbVpNLTB5WVJHd2N0Q3kybTk2bWJybFYxQmdNSmVFcm1zR20yOWU0TXVPODFhVEFXLUZ1VzJIWERMNFBiUXlOY2R1M3hMUEp5Mg?oc=5",
+          "source": "굿모닝경제",
+          "sourceInitial": "굿모",
+          "sourceColor": "#8a5cc4",
+          "publishedAt": "2026-12-22T02:14:32.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        }
+      ]
     }
   ],
   "trends": {
