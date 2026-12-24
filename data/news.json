@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:50:31.779Z",
+  "generatedAt": "2026-12-24T21:02:38.048Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,7 +16,7 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 44,
+      "total": 45,
       "items": [
         {
           "title": "[펌] 2025년 프랜차이즈(가맹점)통계 결과(잠정) : 네이버 블로그",
@@ -210,20 +210,6 @@
           "feat": false
         },
         {
-          "title": "USDA 주간 유제품 가격: 버터·체더 치즈·분유 하락 - 뉴스 및 통계",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNenRidy0zaHhYeGVmYXZvUjYzdldRUFdYY3I4Y2FtUmNBYmFkT0MzM0hVZVpXbEFLeTJRTUlOM2J1bThJWVlYdW1GbXRlTmIyUHpkMTNYd1NycGllWkRvZFFMUk5tSEJ1OGYzbTRQLXZINllhcGJiMnhvc0tKX050bDY1cW1nSkE?oc=5",
-          "source": "IndexBox",
-          "sourceInitial": "In",
-          "sourceColor": "#3a6ea5",
-          "publishedAt": "2026-12-23T20:41:44.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "[2026 식품 결산] K푸드 수출 성장세 잇나…내수 회복·원가 부담 과제",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNS1dvU2s4WG5mQy1BRVlxcXhLeHByeU95dG5PdmRqRE9wNjRVYkxjVkhXOFVsdnFOSFM3NnZmdDRVek5aWEV0VHh3ZF9iMUVMYVEyRmExRklLT09kVkwwZkNxY1JiSldBM3fSAW5BVV95cUxPd3Z0aWxveTFOam12dTNUNkNaYmtvNDlIeGl1YmZTR0Jnek0yY1pYeHpiLVBISXlHcnJ2U2RkR3B3NC01Mk5tZGo5R3I5d2FCcWRiZ1U5TW5oTVFpNDd0ZzVZdHFhdXFOZlZoVWpZdw?oc=5",
@@ -264,6 +250,20 @@
           ],
           "price": null,
           "feat": false
+        },
+        {
+          "title": "휘발유 가격이 리터당 거의 8,700 VND나 떨어졌는데, 왜 빵과 국수 가격은 아직 안 내려간 걸까요?",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0FGSU5Ha293aklIWFl4S3VDa1VWUWFuVUZ4bVFLTTUtdFNsNjkyWU9wYTRsNDhGY2dtUDA5OGlvWGQ1TnhMUFM2bWl0OU05ejFfUkZBMEN2bHJJMTU2LTNBdUZ2M0xGYjVGb091Nkp3NXdfX3lON044S3RPMkQzYUxVV3J6a3g4ZkxBeXJyY1JPQklycXEtcg?oc=5",
+          "source": "Vietnam.vn",
+          "sourceInitial": "Vi",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-23T03:26:29.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": false
         }
       ]
     },
@@ -276,21 +276,33 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 10,
+      "total": 13,
       "items": [
         {
-          "title": "인천대 동북아물류대학원, ㈜비젼식품과 식품물류 협력 MOU 체결",
+          "title": "인천대 동북아물류대학원·비젼식품, 식품물류 산학협력 MOU",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjS0E4ejV3VUlqZDJLOUZjNG55RUdoZFpOamFZZVB2M3RadzZmZEFVbV9teE13WmZkUVhzQVJkNUh3MERlbWdjNVM5aUx2dS1zb3lLbVFoUEdTNGFWZTRzcFNHZXVxU2lrbHc?oc=5",
-          "source": "경기도민일보 미디어",
-          "sourceInitial": "경기",
-          "sourceColor": "#8a5cc4",
-          "publishedAt": "2026-12-22T16:38:15.000Z",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15cXZKOFRkdTlpaHFMV3JCR3RISDVvTWlmUGpmOUhLb1BXMGx3a0lPQ2IxalJiNlFzMlREQk1XS085TmpUdU5nMlV4Y1Z6blNHeEFRbW5LMEVrVDBZSVAzZlZVeHBKaVU2NFhLOUxR?oc=5",
+          "source": "국제뉴스",
+          "sourceInitial": "국제",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-22T23:58:26.000Z",
           "tags": [
             "물류"
           ],
           "price": null,
           "feat": true
+        },
+        {
+          "title": "대한급식신문, 메쎄E&D, 2027 설 명절 트렌드를 한눈에… ‘설맞이 명절선물전’ 코엑스서 성황리 폐막",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NM2UtS0xsMmlGWWljS2ZSZXhVTnRkcUNmbzFEdzdDbmRIdTRaQUJZVkc3UVpSM1FMUENnWVpKbC1VNUlFZ05TNk50UVY2ZTNUTVpRalNCVnRGYmp1emJzUGVYamVHc1o3bVdHRVlmNm9pZw?oc=5",
+          "source": "세이프데이뉴스",
+          "sourceInitial": "세이",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-24T15:37:42.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
         },
         {
           "title": "식봄, 12월 거래액 11% 증가…전처리·간편조리 식자재 인기",
@@ -312,6 +324,18 @@
           "sourceInitial": "뉴스",
           "sourceColor": "#c98a2b",
           "publishedAt": "2026-12-23T05:30:00.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "전남광주시, 저탄소농산물 인증 면적 2년 연속 '전국 최대'",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ENXpKb1ZWckdtdEpLOWxUdWc5SDUzQXNmaHg3aFg4aGswcktDMGE4aUl0TWlhVHpubXdGWEhMckpmZ09ianNOcHU1YUt4UTdkNDVQMWJtRVNnOEpHNW5Kd0p1RUZpazBTaS1kVQ?oc=5",
+          "source": "스마트비즈",
+          "sourceInitial": "스마",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-23T04:52:17.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -348,30 +372,6 @@
           "sourceInitial": "더쎈",
           "sourceColor": "#b03a6a",
           "publishedAt": "2026-12-23T00:28:36.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "전남광주, 저탄소농산물 인증 7974㏊...2년 연속 전국 1위",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vUHItbXNtVjZpWklxRHpwQzN1QmFUazh4NjY5ZkJqZEtibjlsWm0tTGZVTVJvaGN1T19URVg0eDRmZkU2SnJIaVBYZTA0b084bTFMbzVGQlZCWXE4djBETDltRm5wbGVRT09pWEk3dEt6ajDSAXdBVV95cUxQWEttbEhLeXZ1LW1kSWs2VWw1cDRTd2k4QlVadi1xLV9vOURpNVdaQ1F5SjZDc09VcTNsY2J5UHh4VzNLVmNGazNaR1F4dzRCQkFZNEpKZjFTRHRWU2lxYklMeU5DU0haUzFjUkpWZ05vZEhwaFNyYw?oc=5",
-          "source": "스트레이트뉴스",
-          "sourceInitial": "스트",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-23T00:22:20.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "전남광주, 전국 저탄소농산물 인증면적 3분의 1 넘어",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oNkN0dVhvS29xSHNlMGUzZk41c2lqQW5nV3Z6ckhuZlhpNUd0bkRMSFdPUmhtYjFVUnNNY0kzNmx2bnFsem8za09iSkdQSjdBMnVVYm1HNktsb1MyanlCdFNlYWtPeFg5T1VV?oc=5",
-          "source": "BBS불교방송",
-          "sourceInitial": "BB",
-          "sourceColor": "#1a7a5a",
-          "publishedAt": "2026-12-23T00:15:06.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -428,7 +428,7 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 15,
+      "total": 14,
       "items": [
         {
           "title": "멕시카나, SSG닷컴 전용 간편식 양념치킨 출시",
@@ -456,21 +456,6 @@
           "tags": [
             "출시",
             "HMR"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "아워홈, 겨울철 간편식 ‘당면쏙어묵탕’ 2종 출시…제품군 확대",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56bFdmVFd6T2pJbFBrbmF4TEZ2NzRVWjgyYjg5eWtqVG9XRm9nY1J0V3NUWk5SdkdGNUttX3Q3VGwwazFFbVlMXzN1WTEyaURxY2xyYzh2c3l4bm4zSkEyakVSSG85dkIycG12NE54QQ?oc=5",
-          "source": "스마트경제",
-          "sourceInitial": "스마",
-          "sourceColor": "#3a6ea5",
-          "publishedAt": "2026-12-23T01:58:58.000Z",
-          "tags": [
-            "출시",
-            "간편식"
           ],
           "price": null,
           "feat": false
@@ -542,6 +527,18 @@
           "tags": [
             "출시"
           ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "\"식품수출 통했다\"… 동원, 매출 10조 돌파",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAxc25WU00wNnJ6eWVTQzg1bWhSNGQ4Mm1UVkNoVnpFTFBPMGQwMl9yWXl2RU9id1RNald2aTh0MFJGWG0wLWc?oc=5",
+          "source": "매일경제",
+          "sourceInitial": "매",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-24T08:39:44.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         }
