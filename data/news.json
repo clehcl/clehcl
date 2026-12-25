@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:16:11.757Z",
+  "generatedAt": "2026-12-25T21:26:27.308Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -19,6 +19,21 @@
       "total": 37,
       "items": [
         {
+          "title": "[데이터 분석] 프랜차이즈 가맹점 늘었지만 점포당 매출 5년 만에 감소",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12Rl8zZjB1TDhsSHVrTEpFMmJRNzd5U2k5NWdvTFd4T015RDA2TXJfc04tVkktdWVjMG45Z3FOLUV5SG96MjV1Y2dzdGlGLXhYUEhXWDk4d2JPRFYyaU5mMlFLREU0djJLMWZXbA?oc=5",
+          "source": "데이터포커스",
+          "sourceInitial": "데이",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-25T20:45:54.000Z",
+          "tags": [
+            "프랜차이즈",
+            "가맹"
+          ],
+          "price": null,
+          "feat": true
+        },
+        {
           "title": "[2026 프랜차이즈 결산] 외형 성장의 역설…2027년 가맹점 수익성 시험대",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ScEVkNnFoUWNSZ1hKdU9mWHgzdkdvRGQ3QmYySU8tT19ocnY4M210Q3dWbVpxX3Blb2FnQmZRXzl1RDhmbjFkNlZCVUtMSktCNmotaDlSYmhxUzVNSFZDd0g1OEU3d2ZOTUHSAW5BVV95cUxQNkVDQUdsSmhWUmhJS1J2YzZRQVNhSm1OYTl0UGpTSHVUWEF1U196M3A2VjEwNnUyS2hDcFVGblJFMjNtX1FZZ01penZIOVNTS09WVlZ2Vlh5UWEwOC1rYkxzc0FpMzhWelN4aWtGUQ?oc=5",
@@ -31,7 +46,7 @@
             "가맹"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "[펌] 2025년 프랜차이즈(가맹점)통계 결과(잠정) : 네이버 블로그",
@@ -122,21 +137,6 @@
           ],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "국가데이터처, 프랜차이즈 가맹점수 35만 9천개…전년 대비 3.3% 증가",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QZHFtMlp2ZDNhVnVLS1ZpYzZyUUZzcTV1ZVFTUnRFcTFZRmRBWGdVbmZ5YmozMUFYVkFBRTdSLW1ROUVTS3V3OHRzaGRma0dHNXlMUGl2aVhTVllIeUNXNWlybF9zNjBTakE?oc=5",
-          "source": "Daily NTN",
-          "sourceInitial": "Da",
-          "sourceColor": "#333333",
-          "publishedAt": "2026-12-24T06:02:37.000Z",
-          "tags": [
-            "프랜차이즈",
-            "가맹"
-          ],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -180,20 +180,6 @@
           "feat": false
         },
         {
-          "title": "겨울장마에 채소값 급등…상추 도매가 한 달 새 5배 육박",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05eGNIT25CaERDX1NsbUxZMWUtOEl4M3h1aDBWcnZreWV6QldWclVwUFVYV1laa0hXbTZuZXlOeWZURDMyaDFjOG4tNEdCd01fdHZYdW1odjBmbmViM2RiLURpNkxHSGxvRkczaA?oc=5",
-          "source": "센머니",
-          "sourceInitial": "센머",
-          "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-24T04:55:00.000Z",
-          "tags": [
-            "도매"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "수입 냉동 블루베리 한 달 새 19.1% 껑충…유통사 할인 뒤엔 원가 시차",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tZF9vOGVveDBNMzlfN1RkZTROUElLVzVtdHEwMXFvZXYtaXlSTHR1QlNsWFNpVkJDTEJDSUJKQXZPajRPWFBfblBDZVRRZkVxXzlmVkprMkNkTlJhb3BEZnFDMXlfSzYyT3U5ag?oc=5",
@@ -204,6 +190,30 @@
           "tags": [
             "원가"
           ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "S&P보다 5배 올랐다 … 고물가에 지친 미국인들이 몰려간 식당의 비밀",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rb3haVkdBSUhQOHRpUXhzRlhwN1pRcG1qdjVocEZCcGd5S0J3QXpYaFpjdDhoYTk0dXNFU01JaUtTN2ZNekREVnV3T3VPZ2QydlE?oc=5",
+          "source": "매일경제",
+          "sourceInitial": "매",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-25T20:00:00.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[식품소비행태조사] 고물가에 장바구니부터 줄였다…식품 주 구입자 87.2% \"물가 올랐다\"",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fUGdKV3Ayb0hBRTdvZlhTb2VhQmYyWDZDMFdsdW9ldWFTTkY4ZzFTZTEtNWNfLWZMVjJBNG1QTVoxdHB1V0FOLVR5X2FpU0ZUbWlVekVDbC16RU5lVUlTTGE2Q1ZGdW1sUzVSalpn?oc=5",
+          "source": "팜인사이트",
+          "sourceInitial": "팜인",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-25T17:04:03.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         },
@@ -239,18 +249,6 @@
           "sourceInitial": "한국",
           "sourceColor": "#333333",
           "publishedAt": "2026-12-24T00:15:59.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "유럽 샤퀴테리를 일상에서, 노브랜드X세스크멘슬 협업 식품 7종 출시",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tSkFLSlc4TFRIX3B5YTZzQjliRnZKNlNmdTI0VFNmN09pbnRxbzlJX3EwNFNoVTJTbzRNb3FkUEVFZHA1WmJia1k1UGF1MjhCUkJPcGUxSUh4dEdOOFd0ZXBmN0cwc2Z5dmktRg?oc=5",
-          "source": "신세계그룹 뉴스룸",
-          "sourceInitial": "신세",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-24T00:00:00.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -417,6 +415,20 @@
           "feat": false
         },
         {
+          "title": "농협식품, 쌀가공식품 12종 신규 출시",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sOUxZLUxEcEZaVVdzYU9GVWtLMXFrWEswd0JfV1lHdTdnVnA4SXo3MlZNNmYxa3BHQXpoY0ZONjVtMVVwaThzMkR6aDctLWpMQUxQcnVXZ2VScVJHQlgyVDVncHBVRkFHYWc?oc=5",
+          "source": "농축유통신문",
+          "sourceInitial": "농축",
+          "sourceColor": "#3a6ea5",
+          "publishedAt": "2026-12-24T06:51:04.000Z",
+          "tags": [
+            "출시"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
           "title": "이마트, 24일부터 창립 할인…노브랜드 협업 식품 7종도 출시",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OX2ZzUFlnT19DeUJnRHJWSFJ3aVVKX3FOTl9NSE52c29YTk1iVTU5dTBnQ0g3N1JZVzBteTh5eUhmeWo5LUNUWmpYYXRCRC0tVW5tWnRNa0wtX05tMFppQl81LWVGaHd4?oc=5",
@@ -427,18 +439,6 @@
           "tags": [
             "출시"
           ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "[이슈UP] 폐업 철거 현장 603곳, 음식점·카페가 절반 넘어",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41R2NiR25HVVpuTFM4QmJVb05jcFVvQ3VHVzJINDF1NEpaOTZBNWFkd080VGJrWk55ZWp3VVEtbkdXczRfeFA1SU9XLWc5Tm93Uy03UlkzMFdiTTlmTVhv?oc=5",
-          "source": "식품외식경영",
-          "sourceInitial": "식품",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-24T23:47:37.000Z",
-          "tags": [],
           "price": null,
           "feat": false
         },
