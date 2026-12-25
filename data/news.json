@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:02:38.048Z",
+  "generatedAt": "2026-12-25T01:32:55.548Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,7 +16,7 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 45,
+      "total": 42,
       "items": [
         {
           "title": "[펌] 2025년 프랜차이즈(가맹점)통계 결과(잠정) : 네이버 블로그",
@@ -96,7 +96,7 @@
         {
           "title": "지난해 프랜차이즈 매출 2.4% 증가…가맹점당 종사자수 10.1%↓",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YVVRZM2JldkVIUnVhSUttaFZ3TTJDNXVuWHhjeEVBVS1FcUExVFZaM2FQWEdZSXZwWFdqLXpxNWN5empUTjl2dktYbThVTG1UR1A4WnlpOWU0alF0cWRTcEt1RHg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lTnVJcjlpSnZaNDVuVlVqbjNzT05NUFJMZlVVTmlaLXo3cVE3OGdRdGFTVEVBeEtYVWI4LXpvYy0yaTQwY2IzVlNqazRzZ1RtOVZNZmZwMTFjV1FCT2pmUUF3S0IzWDBJSEE?oc=5",
           "source": "동양뉴스",
           "sourceInitial": "동양",
           "sourceColor": "#c0392b",
@@ -167,16 +167,29 @@
           "feat": true
         },
         {
-          "title": "원가율 74.21%·관세지원 1058억…식품업계 가격 인하 효과는 실종",
+          "title": "오늘(12월 25일) 금 가격: 크리스마스 연휴를 앞두고 세계 금 가격이 회복세를 보이고 있습니다.",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tVnRqZllRTm5WY2FqSTdpRU1CeFJYb2kwQkNCai1kNl84NlZYU2lsaVVNa1p3WnBaeHhzTXFXTVVIQ2hBZ2JJbHFPV0pXdWQ2dEs4dnNfOThJLUJENGpqVHBBUU52LXFGdmhGTQ?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnJEUDY1aWJRbFc5WFZNaXdaN3djQmJseXBVdzNSOUx3d3I4WWRxZzh3SGFoY19xZENmNEFNYjBOdG1oZU1GcXVCbWxIeUNRRi1UYjJqSU9qcnF3QWdnNnhXbHVtVUEtdFF0WEFtdlJhcTdFWXBDNXFoWFcwdzNqWEUxbTdaX2gxMzlFeGZtN3o4ZVJITzlOS2tua0s?oc=5",
+          "source": "Vietnam.vn",
+          "sourceInitial": "Vi",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-25T00:07:47.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "정부 1058억 관세 지원에도…식품사는 원가 낮추고 값 올려",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44YjUxSXdQUkJvRmxCYk1ac1VGMzlzV2pVb081UW9JQkJBdmFscmxkQUQ4bGxHNlpTTTlGMWtnMkp2bzFpMG1ubzczaHhMTFhJUm9oOEFFcG5nRUJUbThnZFpuTlNrZUQ3TDc2UQ?oc=5",
           "source": "센머니",
           "sourceInitial": "센머",
           "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-22T23:19:00.000Z",
+          "publishedAt": "2026-12-24T23:27:00.000Z",
           "tags": [
-            "원가",
-            "가격"
+            "원가"
           ],
           "price": null,
           "feat": false
@@ -250,20 +263,6 @@
           ],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "휘발유 가격이 리터당 거의 8,700 VND나 떨어졌는데, 왜 빵과 국수 가격은 아직 안 내려간 걸까요?",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0FGSU5Ha293aklIWFl4S3VDa1VWUWFuVUZ4bVFLTTUtdFNsNjkyWU9wYTRsNDhGY2dtUDA5OGlvWGQ1TnhMUFM2bWl0OU05ejFfUkZBMEN2bHJJMTU2LTNBdUZ2M0xGYjVGb091Nkp3NXdfX3lON044S3RPMkQzYUxVV3J6a3g4ZkxBeXJyY1JPQklycXEtcg?oc=5",
-          "source": "Vietnam.vn",
-          "sourceInitial": "Vi",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-23T03:26:29.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -276,22 +275,8 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 13,
+      "total": 7,
       "items": [
-        {
-          "title": "인천대 동북아물류대학원·비젼식품, 식품물류 산학협력 MOU",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15cXZKOFRkdTlpaHFMV3JCR3RISDVvTWlmUGpmOUhLb1BXMGx3a0lPQ2IxalJiNlFzMlREQk1XS085TmpUdU5nMlV4Y1Z6blNHeEFRbW5LMEVrVDBZSVAzZlZVeHBKaVU2NFhLOUxR?oc=5",
-          "source": "국제뉴스",
-          "sourceInitial": "국제",
-          "sourceColor": "#1a7a5a",
-          "publishedAt": "2026-12-22T23:58:26.000Z",
-          "tags": [
-            "물류"
-          ],
-          "price": null,
-          "feat": true
-        },
         {
           "title": "대한급식신문, 메쎄E&D, 2027 설 명절 트렌드를 한눈에… ‘설맞이 명절선물전’ 코엑스서 성황리 폐막",
           "summary": "",
@@ -300,6 +285,18 @@
           "sourceInitial": "세이",
           "sourceColor": "#b03a6a",
           "publishedAt": "2026-12-24T15:37:42.000Z",
+          "tags": [],
+          "price": null,
+          "feat": true
+        },
+        {
+          "title": "전남광주통합특별시, 저탄소농산물 인증면적 2년 연속 전국 1위",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVdVp4ZlNpUFFZTEhlcURJY2s4ckRCR3ZZZUgwbDM5MFNnRUZlM0ZGcXllYnNUdVMxOHRHZGJMT1FnUjVJQnNHdnBSdE9FY1dHOEdYbzlOel9fcmx0clZuZWJR0gFmQVVfeXFMTVdtQVhad3lUQ2Z0Q1hkQjdpb3VYYURaRXBXU2Y2cmZHbEFuV2lHTXg2bUtfVUozNkFfd0lqZE9xYXR4YzIxbTRlT3FtdDNpNml6QjZ4d1QwaW4xOS1vQS1JbG4wS2JR?oc=5",
+          "source": "전남매거진",
+          "sourceInitial": "전남",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-24T06:44:03.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -317,18 +314,6 @@
           "feat": false
         },
         {
-          "title": "전남광주통합특별시, 저탄소농산물 인증 2년 연속 전국 1위",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13a2w4VENqc19JZUx3Qm5QWFRhNWh1NVZ3SGpteGI2aG83NzBkTGhkR3d6b2g2blNGbnB6R2hUVERrc1RuSWpqNTVjeHM1eFp1NzQ3cUxCejRQRTVkU0l6aWdSejltWkd5ZC1VVGNR?oc=5",
-          "source": "뉴스후플러스",
-          "sourceInitial": "뉴스",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-23T05:30:00.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "전남광주시, 저탄소농산물 인증 면적 2년 연속 '전국 최대'",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ENXpKb1ZWckdtdEpLOWxUdWc5SDUzQXNmaHg3aFg4aGswcktDMGE4aUl0TWlhVHpubXdGWEhMckpmZ09ianNOcHU1YUt4UTdkNDVQMWJtRVNnOEpHNW5Kd0p1RUZpazBTaS1kVQ?oc=5",
@@ -336,6 +321,18 @@
           "sourceInitial": "스마",
           "sourceColor": "#b03a6a",
           "publishedAt": "2026-12-23T04:52:17.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "전남광주통합특별시, 저탄소농산물 인증 면적 7974㏊…2년 연속 전국 1위",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB2SDJoOVpqWFYtVERsRGVSbHVwQldzbnJXamdnRTI4dzVZcDZ2QzRZY056UU9SMThLOEhMaTZNanV2VjZObkxxXzgxc0tHMmpPNUhJVE8xbWhRUDc2dUM1bTZUa196ODhSOUhOOG9rUmR4a3Atb2ZxWVNjcHFmQQ?oc=5",
+          "source": "더파워",
+          "sourceInitial": "더파",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-23T04:46:05.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -360,18 +357,6 @@
           "sourceInitial": "뉴스",
           "sourceColor": "#3a6ea5",
           "publishedAt": "2026-12-23T03:36:09.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "전남광주특별시 저탄소농산물 인증 7천974㏊…전국 면적 35.4%...전국 1위",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55TmhVNFF2RjhxNWdlbGZra2kyWFI5MGhpU1ktS1IzWW9PandRbHo2cFBIbTVHNHg1cWE0VWVpc1Bqc0R5X0J2U0d4b2I3TzJkYTItaV9vMkhIYldTMzNMZVlWU3Q1TDZN?oc=5",
-          "source": "더쎈뉴스",
-          "sourceInitial": "더쎈",
-          "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-23T00:28:36.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -517,13 +502,13 @@
           "feat": false
         },
         {
-          "title": "JW생활건강, 음료형 수분 보충 식품 '아쿠아톡' 출시…트레이더스 매장 입점",
+          "title": "JW생활건강, 수분보충용 음료 '아쿠아톡' 출시…대형마트 유통 확대",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5idFlKWnFFV3pSTjNZQkwzeTd5NWxMbUlDOUN4blVnNWd0aG52M2FBVUJwcC0tRWNfTmJIemR3Q25peWdoNlpZQnBGYUxXdw?oc=5",
-          "source": "전자신문",
-          "sourceInitial": "전자",
-          "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-23T01:28:33.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85bVliT0lra3ExeXFaVEJxM0FoVE1fTlRFeGh3NWkxSE9iZUlPdmZISjYzUl9ncjBobGVJMHczNm5oOGFvNm9sWmF3eE9YbEpPSThIWVpNOXU5M1J0?oc=5",
+          "source": "뉴스핌",
+          "sourceInitial": "뉴스",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-23T04:21:00.000Z",
           "tags": [
             "출시"
           ],
@@ -533,7 +518,7 @@
         {
           "title": "\"식품수출 통했다\"… 동원, 매출 10조 돌파",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAxc25WU00wNnJ6eWVTQzg1bWhSNGQ4Mm1UVkNoVnpFTFBPMGQwMl9yWXl2RU9id1RNald2aTh0MFJGWG0wLWc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4ybXJ0ck9ma01STUdMTlg0TDd5TTV0aVNOWVhuNVRBQ0xSME84MXM3QWV5QXVyM0p0aFVsalZ5S2hnWGVXRFhSNjluSU5FYW4wX1NFLVJB?oc=5",
           "source": "매일경제",
           "sourceInitial": "매",
           "sourceColor": "#c0392b",
