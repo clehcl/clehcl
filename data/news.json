@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:26:27.308Z",
+  "generatedAt": "2026-12-26T01:29:51.506Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,7 +16,7 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 37,
+      "total": 33,
       "items": [
         {
           "title": "[데이터 분석] 프랜차이즈 가맹점 늘었지만 점포당 매출 5년 만에 감소",
@@ -149,8 +149,22 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 9,
+      "total": 7,
       "items": [
+        {
+          "title": "호떡·핫도그 가격 상승세…미니꿀호떡 11.6% 올라",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCNnVIQUdUYll1N1U2azZsc1BBQmYxdHA1RS1IYjM1RE55SUZhTjJqQlQyLU9MUDYxNU9nWlJnQ3BCX3p5RTZjR1ZrOA?oc=5",
+          "source": "재경일보",
+          "sourceInitial": "재경",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-25T23:08:00.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": true
+        },
         {
           "title": "오늘(12월 25일) 금 가격: 크리스마스 연휴를 앞두고 세계 금 가격이 회복세를 보이고 있습니다.",
           "summary": "",
@@ -163,7 +177,7 @@
             "가격"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "정부 1058억 관세 지원에도…식품사는 원가 낮추고 값 올려",
@@ -180,16 +194,14 @@
           "feat": false
         },
         {
-          "title": "수입 냉동 블루베리 한 달 새 19.1% 껑충…유통사 할인 뒤엔 원가 시차",
+          "title": "[대규모유통#7] 대규모유통업법 위반 농협유통, 과징금 42억 3,800만 원 부과받아",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tZF9vOGVveDBNMzlfN1RkZTROUElLVzVtdHEwMXFvZXYtaXlSTHR1QlNsWFNpVkJDTEJDSUJKQXZPajRPWFBfblBDZVRRZkVxXzlmVkprMkNkTlJhb3BEZnFDMXlfSzYyT3U5ag?oc=5",
-          "source": "센머니",
-          "sourceInitial": "센머",
-          "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-23T23:16:00.000Z",
-          "tags": [
-            "원가"
-          ],
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SVC1UZEVnS01XanM1MkxjbFF2cXZPZnhwaGN4dmU1c3Z6NmF5Q0oxbS1TdXUtRnl5Tk1sWTFidXZYRURuaDE4LU14U20xaXM?oc=5",
+          "source": "로톡",
+          "sourceInitial": "로톡",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-25T23:57:13.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         },
@@ -218,18 +230,6 @@
           "feat": false
         },
         {
-          "title": "[대규모유통#7] 대규모유통업법 위반 농협유통, 과징금 42억 3,800만 원 부과받아",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SVC1UZEVnS01XanM1MkxjbFF2cXZPZnhwaGN4dmU1c3Z6NmF5Q0oxbS1TdXUtRnl5Tk1sWTFidXZYRURuaDE4LU14U20xaXM?oc=5",
-          "source": "로톡",
-          "sourceInitial": "로톡",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-25T12:16:11.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "가구 월 식비 사상 첫 90만원 돌파…가공식품·외식이 80% 차지",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42QnQxTk9QeEJVUjdFY2hETHZJMlpGM1A4dWpfSzJKeWVmX1dPTUlTR0c5NG9DLUJTY1hYR2hIcnVPYmI3QXJzOHhFY2JseHg2cGdlOXF6MUR6aU5pbzFEcldBbllrajFZU1Y5NQ?oc=5",
@@ -237,18 +237,6 @@
           "sourceInitial": "센머",
           "sourceColor": "#c15a37",
           "publishedAt": "2026-12-25T05:24:00.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "2027년 할당관세 적용, 장바구니 물가 낮출까",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9EOHNVOWQtTEtuS0lZN1ZMTE5vUm1Zam5pbFR4VWVndDdyaUhwLXE1NnJ4eTFkUUN6cW1tWVZBSWxIbEk?oc=5",
-          "source": "한국공공정책신문",
-          "sourceInitial": "한국",
-          "sourceColor": "#333333",
-          "publishedAt": "2026-12-24T00:15:59.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -267,13 +255,13 @@
       "total": 4,
       "items": [
         {
-          "title": "농산물 유통비용률 지난해 47.8%...‘소매단계·양념채소’ 가장 높아",
+          "title": "[유통 직썰] 파이브가이즈 팔고 테이크 키우고…김동선 F&B 승부수 제2막",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzUDI1eGZBNGI0OFNRZVVCSkE1ejhrN0VrOFFZSFpVd3F0bEFUck8tUkZyZ09FbDNWVVJialQ5TzRmLS1qRHBjajhjR1FkQTVtTnpZbGczNzlFQ0w5NjUybThfc3V4ZXJ1cjE1Xw?oc=5",
-          "source": "한국농어민신문",
-          "sourceInitial": "한국",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-24T05:36:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JTWc0V0FkZHZwN1BiR1dpOW9YaG9XMlJSd21DMUVZRl8za2t2RzBzNjRCdWotQTVrYjY0RE5MYlJLRG12MG42VVBmRXRJeEt0NnpxWXRLc2ZEZWh4Q2dCb2swYmpvX0NQ0gFsQVVfeXFMTVhkdmt2NUNqa2ZNcDBJemFfWkxLTTFxcjFBMHNCcTlrUTBuX2tBMDFzc2N2UVM3MDdpQV9Vc2p3ck1nYlNlWWFTeGlXQWlXM25oWmlpazJtRnpGcWtjTTBoZlUtNGxwM1BLSDBS?oc=5",
+          "source": "직썰",
+          "sourceInitial": "직썰",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-25T21:00:00.000Z",
           "tags": [
             "유통"
           ],
@@ -368,8 +356,23 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 10,
+      "total": 13,
       "items": [
+        {
+          "title": "멕시카나, SSG닷컴 전용 HMR '오리지널 양념치킨' 출시",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xckx2MzhxNzd3XzQxb2t1ZXhkLVl4LThIcmpja2NPX2pfVTJYQm5ZUlFYdmpURS13eXZqWF9jODFfUll6X3RENHdrQUNVaFJXMWtIVy1ydzJubDR6WnpXNVNXcGtQQQ?oc=5",
+          "source": "싱글리스트",
+          "sourceInitial": "싱글",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-26T00:55:05.000Z",
+          "tags": [
+            "출시",
+            "HMR"
+          ],
+          "price": null,
+          "feat": true
+        },
         {
           "title": "멕시카나, SSG닷컴 전용 간편식 양념치킨 출시",
           "summary": "",
@@ -381,21 +384,6 @@
           "tags": [
             "출시",
             "간편식"
-          ],
-          "price": null,
-          "feat": true
-        },
-        {
-          "title": "멕시카나, SSG닷컴 손잡고 HMR 시장 공략…‘오리지널 양념치킨’ 출시",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XNGs3dmRVY0lFcHFRV2didU1mS3oyZmhkQXBhRFBnOEZCY1VYY29GSHpoa0c5cDdIRG5PRUNNNm1KMXEtREZ0cFUzdWY0cDBuRU5neWRR?oc=5",
-          "source": "피앤피뉴스",
-          "sourceInitial": "피앤",
-          "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-24T01:03:52.000Z",
-          "tags": [
-            "출시",
-            "HMR"
           ],
           "price": null,
           "feat": false
@@ -429,16 +417,42 @@
           "feat": false
         },
         {
-          "title": "이마트, 24일부터 창립 할인…노브랜드 협업 식품 7종도 출시",
+          "title": "노브랜드, '세스크멘슬'과 협업…샤퀴테리 활용 식품 7종 출시",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OX2ZzUFlnT19DeUJnRHJWSFJ3aVVKX3FOTl9NSE52c29YTk1iVTU5dTBnQ0g3N1JZVzBteTh5eUhmeWo5LUNUWmpYYXRCRC0tVW5tWnRNa0wtX05tMFppQl81LWVGaHd4?oc=5",
-          "source": "데일리팝",
-          "sourceInitial": "데일",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-24T01:04:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1wbWdpcmdKN1Nzc3FFMTJjZUdueWFZY0JzaWVselVFUG5od1RQbmZoczRYTHNhdDYxU2tYNU5mSTVsZzFIYUFnOHNwemZobUhTUjVLdWlJMUUtS2ZrNkVQUXlibGtmbzBa?oc=5",
+          "source": "문화투데이",
+          "sourceInitial": "문화",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-24T02:41:03.000Z",
           "tags": [
             "출시"
           ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "37년 양념치킨 노하우, 온라인 간편식으로…멕시카나 SSG닷컴 전용 제품 선봬",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzRHAxYS1xODhUbVBfa2trbG1GaWxTN1p5VWFpOGxhMlF2QkQ4OHIyWTNQRkpZVmN1NFdBYm82alRmQjRqcmRYUTZhTHdiZVRJSXRTTGxySUk2enJad3hsUFVPTVZ0WXdDNUYw0gFvQVVfeXFMT0haTWxYelE3bEFibWNZYS1XTXViSzUxellkZkM3dVlrbVQ3bEtHdHhxWXlaOUYxWHdDdHdGWXJPNWpGMmg1Z3VkRHViTU9oSGZqbEJXd24xTjhZYXZkYmVFQzFrYUZQWG5uYTBQdkEw?oc=5",
+          "source": "뉴스로드",
+          "sourceInitial": "뉴스",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-24T01:33:44.000Z",
+          "tags": [
+            "간편식"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[이슈UP] 폐업 철거 현장 603곳, 음식점·카페가 절반 넘어",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41R2NiR25HVVpuTFM4QmJVb05jcFVvQ3VHVzJINDF1NEpaOTZBNWFkd080VGJrWk55ZWp3VVEtbkdXczRfeFA1SU9XLWc5Tm93Uy03UlkzMFdiTTlmTVhv?oc=5",
+          "source": "식품외식경영",
+          "sourceInitial": "식품",
+          "sourceColor": "#2f7d4f",
+          "publishedAt": "2026-12-24T23:47:37.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         },
@@ -450,30 +464,6 @@
           "sourceInitial": "매",
           "sourceColor": "#c0392b",
           "publishedAt": "2026-12-24T08:39:44.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "삼양식품 4.75% 하락…미국 크로거와 불닭소스 제품 시험 판매",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SUmpjU0plUEhDZTc1elloTW52M29HWThLczBaVHE4bTFZMm9RakNoTEdXMHBfZEd4VFJSZ1g5Qk5YZnVCbDNJSVE5TWlwcHRXMC1qRGJSMEJ2bmRxeUxHODZLWmdyZDVhN0N4Nm5R0gFyQVVfeXFMT3RXVzJkZ3U0b0RxTV9Oa1RKTzNSTWwxM0NBb0ZOZXlEZzh0RWZrdWNXU3JKTi1TNTUwVWx2b2lKYjZaaG5jLUJEcFJwUm5qMTdacXRUd25fUUJacVdncDVEclh0Wk9oSDNPLThWZ01vX253?oc=5",
-          "source": "잡포스트",
-          "sourceInitial": "잡포",
-          "sourceColor": "#333333",
-          "publishedAt": "2026-12-24T05:52:37.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "사흘 만에 식품 아이디어 1,840개…오픈서베이, AI 합성소비자로 시장성 평가",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MZ1lqdXlCN2MybHV1cGJnZ0ZaalpkbEhzTnlBbHJpY253ZUpiQmV0dUVoQ1JQdllSTThzS0JpMUVMYlZSQklQeHZPeVlRUGZ6eU5QeGxJdXlsMHlrWnRWcjg4U0tyTVVMdG1Peg?oc=5",
-          "source": "뉴스탭",
-          "sourceInitial": "뉴스",
-          "sourceColor": "#1a7a5a",
-          "publishedAt": "2026-12-24T03:24:14.000Z",
           "tags": [],
           "price": null,
           "feat": false
