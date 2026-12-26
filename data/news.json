@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:17:04.771Z",
+  "generatedAt": "2026-12-26T22:56:18.073Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,7 +16,7 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 12,
+      "total": 11,
       "items": [
         {
           "title": "프랜차이즈 가맹점 35만 8천 곳… 점포 늘었지만 점포당 매출은 줄었다",
@@ -34,16 +34,16 @@
           "feat": true
         },
         {
-          "title": "매장은 늘고 직원은 줄고…프랜차이즈 점포당 매출 5년 만에 뒷걸음",
+          "title": "[데이터 분석] 프랜차이즈 가맹점 늘었지만 점포당 매출 5년 만에 감소",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85V2lEejgtc0lhamhyRjJCcnFSZTdlMkliNTd1ZzRYRFNpWkdTUnk0S2F4b0lfUmZ1UlZjZlVYR2VDQzBBTGFnd1FxNTVtcy1wQ1FvNVZCZWVQa0RlZGY3NUJSaWlBaS1RaFl6RQ?oc=5",
-          "source": "미래경제",
-          "sourceInitial": "미래",
-          "sourceColor": "#333333",
-          "publishedAt": "2026-12-26T01:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12Rl8zZjB1TDhsSHVrTEpFMmJRNzd5U2k5NWdvTFd4T015RDA2TXJfc04tVkktdWVjMG45Z3FOLUV5SG96MjV1Y2dzdGlGLXhYUEhXWDk4d2JPRFYyaU5mMlFLREU0djJLMWZXbA?oc=5",
+          "source": "데이터포커스",
+          "sourceInitial": "데이",
+          "sourceColor": "#c0392b",
+          "publishedAt": "2026-12-25T20:45:54.000Z",
           "tags": [
             "프랜차이즈",
-            "매장"
+            "가맹"
           ],
           "price": null,
           "feat": false
@@ -56,21 +56,6 @@
           "sourceInitial": "파이",
           "sourceColor": "#c98a2b",
           "publishedAt": "2026-12-25T04:34:16.000Z",
-          "tags": [
-            "프랜차이즈",
-            "가맹"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "가맹점 1만 1,551개 늘어난 프랜차이즈, 직원은 7만 9,368명 사라졌다",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Rd1VDNVBNLV9Hd1dWLWMzb1FaYW5STXFqSmhteW9hQ2ZXaEk0YW01MjVtRzBXdTZLeXJFSVVLNlg0amlscWtGcmQxem1kSG8?oc=5",
-          "source": "이뉴스코리아",
-          "sourceInitial": "이뉴",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-24T22:46:56.000Z",
           "tags": [
             "프랜차이즈",
             "가맹"
@@ -128,6 +113,20 @@
           "sourceInitial": "Na",
           "sourceColor": "#c98a2b",
           "publishedAt": "2026-12-25T13:01:08.000Z",
+          "tags": [
+            "프랜차이즈"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "프랜차이즈 35만 8664개…점포당 매출 5년 만에 감소",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KWmlBVkl6bnVfRnBDYUx3cXAxZFdtRmV3aFl3aGlabmV6andwZGpVZldOUzVhNVN1T2F4T1NYaXo3N3E5REcyaVBkQjIwZFM3bzVrRkEwc3phcDhNdEtCNG1jVGZ3c3hj?oc=5",
+          "source": "자본시장뉴스",
+          "sourceInitial": "자본",
+          "sourceColor": "#8a5cc4",
+          "publishedAt": "2026-12-25T02:30:00.000Z",
           "tags": [
             "프랜차이즈"
           ],
@@ -351,7 +350,7 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 4,
+      "total": 3,
       "items": [
         {
           "title": "멕시카나, SSG닷컴과 간편식 판로 확대...‘오리지널 양념치킨’ 선봬",
@@ -387,18 +386,6 @@
           "sourceInitial": "네이",
           "sourceColor": "#2f7d4f",
           "publishedAt": "2026-12-26T00:08:11.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "[이슈UP] 폐업 철거 현장 603곳, 음식점·카페가 절반 넘어",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41R2NiR25HVVpuTFM4QmJVb05jcFVvQ3VHVzJINDF1NEpaOTZBNWFkd080VGJrWk55ZWp3VVEtbkdXczRfeFA1SU9XLWc5Tm93Uy03UlkzMFdiTTlmTVhv?oc=5",
-          "source": "식품외식경영",
-          "sourceInitial": "식품",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-24T23:47:37.000Z",
           "tags": [],
           "price": null,
           "feat": false
