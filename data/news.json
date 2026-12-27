@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:28:27.812Z",
+  "generatedAt": "2026-12-27T20:55:28.726Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,7 +16,7 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 14,
+      "total": 13,
       "items": [
         {
           "title": "[단독] 또 탈의실 불법촬영…프랜차이즈 매장 40대 남성 직원 수사",
@@ -25,7 +25,7 @@
           "source": "한겨레",
           "sourceInitial": "한겨",
           "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-27T15:18:00.000Z",
+          "publishedAt": "2026-12-27T16:06:00.000Z",
           "tags": [
             "프랜차이즈",
             "매장"
@@ -34,16 +34,16 @@
           "feat": true
         },
         {
-          "title": "강원 인구 1만 명당 프랜차이즈 가맹점 수 전국 최다 > 뉴스데스크",
+          "title": "[DBR]1세대 외식 프랜차이즈의 위기",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54RkVKTEtic2gteXptdFBYUmNsNnBIc0hzNVpDX0NEYm5HTGgyRHFyMzZNaG8wRGxqeUs0Y0tITUNmalM5d0hDSWVTYw?oc=5",
-          "source": "MBC 강원영동",
-          "sourceInitial": "MB",
-          "sourceColor": "#333333",
-          "publishedAt": "2026-12-27T11:10:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1odVhNMXdGQl9aUWhUTE5LZXo5MXYxdUNIRVFyQ0ZVakZ5Y0xhSmxqdjdFd3o5bnMzQ1NObTZGZ3ExaWNwOFQ4WElRWWxJTGJieUZ3bEFGVWpYbFFVTHg3ZGdVNFdTTDB4NzhUSFl1d0Z0NTk1LWfSAWZBVV95cUxQalBQVFFuWWhjYnp3S0ZwcndOUGg0Nmc0d1lZdGFBSzVRVmF4ekt0eW5ZWmtuZHJDYXJaRHVZT1VKYjU1RVUwMVYybXNrRUZwRy1tQ1ltNEdHV3J3eDlHNzRPOGdOWWc?oc=5",
+          "source": "동아일보",
+          "sourceInitial": "동아",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-27T15:30:00.000Z",
           "tags": [
             "프랜차이즈",
-            "가맹"
+            "외식"
           ],
           "price": null,
           "feat": false
@@ -94,16 +94,30 @@
           "feat": false
         },
         {
-          "title": "[데이터 분석] 프랜차이즈 가맹점 늘었지만 점포당 매출 5년 만에 감소",
+          "title": "매장은 늘고 직원은 줄고…프랜차이즈 점포당 매출 5년 만에 뒷걸음",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12Rl8zZjB1TDhsSHVrTEpFMmJRNzd5U2k5NWdvTFd4T015RDA2TXJfc04tVkktdWVjMG45Z3FOLUV5SG96MjV1Y2dzdGlGLXhYUEhXWDk4d2JPRFYyaU5mMlFLREU0djJLMWZXbA?oc=5",
-          "source": "데이터포커스",
-          "sourceInitial": "데이",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-25T20:45:54.000Z",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85V2lEejgtc0lhamhyRjJCcnFSZTdlMkliNTd1ZzRYRFNpWkdTUnk0S2F4b0lfUmZ1UlZjZlVYR2VDQzBBTGFnd1FxNTVtcy1wQ1FvNVZCZWVQa0RlZGY3NUJSaWlBaS1RaFl6RQ?oc=5",
+          "source": "미래경제",
+          "sourceInitial": "미래",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-26T01:00:00.000Z",
           "tags": [
             "프랜차이즈",
-            "가맹"
+            "매장"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[ 2026년 12월 28일(월) 프랜차이즈 뉴스 ] : 네이버 블로그",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjR1cVhSZGloMGpLbW5xbjYxSEwzRGJEaHhDUTRKM3lWTkpGMnMzNmN1Q0FRYXFfWE9UT0tqLXZmRFNYaDIwWGxvMGZJM1hpeGNIazhhQXRiLTAxN05yT3VZcW5FVElVa2djb1VvdVBKMHZERDlnTk8xaG5YR1RpT3I1N3YxSm05NzVwQ29R?oc=5",
+          "source": "Naver Blog",
+          "sourceInitial": "Na",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-27T19:59:29.000Z",
+          "tags": [
+            "프랜차이즈"
           ],
           "price": null,
           "feat": false
@@ -121,20 +135,6 @@
           ],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "[ 2026년 12월 28일(월) 프랜차이즈 뉴스 ] : 네이버 블로그",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjR1cVhSZGloMGpLbW5xbjYxSEwzRGJEaHhDUTRKM3lWTkpGMnMzNmN1Q0FRYXFfWE9UT0tqLXZmRFNYaDIwWGxvMGZJM1hpeGNIazhhQXRiLTAxN05yT3VZcW5FVElVa2djb1VvdVBKMHZERDlnTk8xaG5YR1RpT3I1N3YxSm05NzVwQ29R?oc=5",
-          "source": "Naver Blog",
-          "sourceInitial": "Na",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-27T13:59:29.000Z",
-          "tags": [
-            "프랜차이즈"
-          ],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -147,7 +147,7 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 17,
+      "total": 16,
       "items": [
         {
           "title": "[공정거래#43] 씨제이프레시웨이, 기부금 상품권 제공으로 부당한 고객유인 혐의 및 식자재 가격 인상 논란",
@@ -163,6 +163,20 @@
           ],
           "price": null,
           "feat": true
+        },
+        {
+          "title": "집값 상승의 착시…물가 빼면 세계 주택가격 16분기째 하락",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tcWFwRFgxYTAwRUhTNldaR200TDFPQlFHVDYzNl8wZjlQOWwzZXdCSTFXc2ZyelhOLVVHaXpsQkhBWThTOWpyZGlpMVliaFd4Yzl1SjFyeUNVT2pKRU1z?oc=5",
+          "source": "조세일보",
+          "sourceInitial": "조세",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-27T05:05:51.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": false
         },
         {
           "title": "오늘(12월 27일) 쌀 가격과 지난주 가격: 수출용 쌀 가격이 상승했습니다.",
@@ -242,20 +256,6 @@
           "sourceInitial": "위키",
           "sourceColor": "#b03a6a",
           "publishedAt": "2026-12-26T05:25:00.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "\"호떡도 핫도그도 비싸졌다\"…겨울 간식 가격 최대 18% 껑충",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XWF96ZjJpd2VCdGxlVnlKZU4zOF9QVW5CYVFRdndvX2pHRktIazNZbndaWVcyV2RBcGRsTTJlc19OMVhBdTlDeWZxQXlqamRYSEhkM3M0TTdiZ2stSHdRUQ?oc=5",
-          "source": "KBC광주방송",
-          "sourceInitial": "KB",
-          "sourceColor": "#1a7a5a",
-          "publishedAt": "2026-12-26T01:52:01.000Z",
           "tags": [
             "가격"
           ],
