@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:13:43.364Z",
+  "generatedAt": "2026-12-27T16:28:27.812Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,8 +16,38 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 10,
+      "total": 14,
       "items": [
+        {
+          "title": "[단독] 또 탈의실 불법촬영…프랜차이즈 매장 40대 남성 직원 수사",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZamxXS00tUUc0U2Y5Sm55QWd6NENoaEJPM2ZGeDQ5Y1pfdW84ZUFVbFJMeDBpMkUzTVJPRkROa2dZRjFFdWYya0pNeWNaRnJnRDdkZWJqSVRyb2ROYXNKQXFrV0ZLcHhGXy0tZ0Q4Z1ZlQQ?oc=5",
+          "source": "한겨레",
+          "sourceInitial": "한겨",
+          "sourceColor": "#2f7d4f",
+          "publishedAt": "2026-12-27T15:18:00.000Z",
+          "tags": [
+            "프랜차이즈",
+            "매장"
+          ],
+          "price": null,
+          "feat": true
+        },
+        {
+          "title": "강원 인구 1만 명당 프랜차이즈 가맹점 수 전국 최다 > 뉴스데스크",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54RkVKTEtic2gteXptdFBYUmNsNnBIc0hzNVpDX0NEYm5HTGgyRHFyMzZNaG8wRGxqeUs0Y0tITUNmalM5d0hDSWVTYw?oc=5",
+          "source": "MBC 강원영동",
+          "sourceInitial": "MB",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-27T11:10:00.000Z",
+          "tags": [
+            "프랜차이즈",
+            "가맹"
+          ],
+          "price": null,
+          "feat": false
+        },
         {
           "title": "전북 프랜차이즈 가맹점 3.1% 증가··· 종사자 수는 줄어",
           "summary": "",
@@ -31,7 +61,7 @@
             "가맹"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "오복오봉집, 우수 프랜차이즈 4년 연속 지정…가맹점 상생 역량 평가 : 네이버 블로그",
@@ -79,57 +109,29 @@
           "feat": false
         },
         {
-          "title": "[집중분석] 프랜차이즈 1만1551곳 늘었는데 일하는 사람은 8만명 줄었다",
+          "title": "외식 대신 '방문 셰프', 휴가는 '요양원'…코트라가 꼽은 2027 소비 트렌드",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41SHdTLUNncTdoM2ltZTB5eU1rRjRyeEp1LVlabGMyTEJReTlhb015NDBrUER6a24tRElhdTQxWFg5QTBHcmxnS1RSTzNuYWRWRWZoODJxMXRjMi1RUl9WaUROa3BxOU8wM2cw0gFvQVVfeXFMUG5tbGVRM0FpeXktUkZ1WGgyNDd1eklMOUstRm5aQ3NMM2NWZ1VqSUsxb0tqRFlqTEd3d3ZhR09jWWpBNjlmeTBDZ0hRYy1SWDhENlBqUUNmUWN6dUJsTUZ4cXh0N0FJNVFFTWVhMFRz?oc=5",
-          "source": "더퍼블릭",
-          "sourceInitial": "더퍼",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-26T22:53:57.000Z",
-          "tags": [
-            "프랜차이즈"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "치킨 프랜차이즈 매출 10조원 육박…김밥·간이음식점 1731곳 줄었다",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iZXhjUUN0bEh1U3hyajJvMnMzelROWlVNZExLVHcwSmlBeDEyREJGUDRJZjUtdndfa2N5LW9zQmh1WnVWMXl3MlpySjEtVlk1WEtZTWc1R3VuMTNVcW1RRGU2Mk5tQQ?oc=5",
-          "source": "푸드투데이",
-          "sourceInitial": "푸드",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-26T07:07:28.000Z",
-          "tags": [
-            "프랜차이즈"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "편의점 제친 한식 프랜차이즈…점포당 매출 9.1%↓ ‘외화내빈’",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96bXpVMk1OSEN0c1RzaVRobzRxVHVWaXlrekpVVFJMQ2dCSTVObHQ1cDl0S01CcnFWZFM0UmI2dy1mYllVc3JWblFtZjJwN2JOSWYtazBHLTNLdXh2Y3Jya0VJcGV4QQ?oc=5",
-          "source": "푸드투데이",
-          "sourceInitial": "푸드",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-26T06:27:07.000Z",
-          "tags": [
-            "프랜차이즈"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "버거는 7000원, 순살치킨은 9900원…연말 외식 할인전",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zd0hwT1Z3b0RHaE1oVnBad1pqNEpNaFNVd0ZhWGY5dFVEUnN2cmh6REpwSHRUdmJCVEM5SEdWakhWbVNLOXAyUVREWS10NU5P?oc=5",
-          "source": "세계일보",
-          "sourceInitial": "세계",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-26T01:30:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqdzlDSjllb3N4U2c4eXJYall2SXdvclNBNElYc1BjUEFkSGt4U09qVVdQRjVjWl92aUtkVDNoZXQtZEFzcmYxY3hMNXdydlp3c1lGa0FUcGR6LW4ta1ByV9IBeEFVX3lxTFBwQmZPSWdFejR0R0lfS0ktcXl3U0U5bVpCWXpSZnhrc3RUOW5PVi1yNVpEQ2hBZWVyMXYtQldILTAzck1JOGl5S0pIV3UzcjlmTXo1ajZvN0dWVTNEcjlobzIxNnFqczg1a0lLN1ladXhBWWtydlFIYg?oc=5",
+          "source": "뉴시스",
+          "sourceInitial": "뉴",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-27T15:00:00.000Z",
           "tags": [
             "외식"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[ 2026년 12월 28일(월) 프랜차이즈 뉴스 ] : 네이버 블로그",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjR1cVhSZGloMGpLbW5xbjYxSEwzRGJEaHhDUTRKM3lWTkpGMnMzNmN1Q0FRYXFfWE9UT0tqLXZmRFNYaDIwWGxvMGZJM1hpeGNIazhhQXRiLTAxN05yT3VZcW5FVElVa2djb1VvdVBKMHZERDlnTk8xaG5YR1RpT3I1N3YxSm05NzVwQ29R?oc=5",
+          "source": "Naver Blog",
+          "sourceInitial": "Na",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-27T13:59:29.000Z",
+          "tags": [
+            "프랜차이즈"
           ],
           "price": null,
           "feat": false
@@ -145,7 +147,7 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 18,
+      "total": 17,
       "items": [
         {
           "title": "[공정거래#43] 씨제이프레시웨이, 기부금 상품권 제공으로 부당한 고객유인 혐의 및 식자재 가격 인상 논란",
@@ -219,20 +221,6 @@
           "feat": false
         },
         {
-          "title": "공급 부족 사태 이후 적양파 가격이 40% 이상 하락했습니다.",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jVVFIY3JwekNEYTdmZ0xVQzRaaTNmZzRWMXdpWWh1bkhtejdQLUZOYWsyazdDZ1BoZXVmTUl5ZTJlMmJrZVh5NjlreXFvTzUzb1M0OU5pcXVfUWVHWmQ4WjJkR2VFNUVMMEpJOUYyaWU2VWdNUElNWlE3Ykg?oc=5",
-          "source": "Vietnam.vn",
-          "sourceInitial": "Vi",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-26T14:19:47.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "다낭시는 2027년 음력 설 연휴 기간 동안 고객들을 위해 467개의 가격 안정화 매장을 운영할 예정입니다.",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQem5oc1FYdl9HeUNFN0EydUZKNDZCYW1ZRHh0SXY0aFZLbWxCaEZsSmo2aFV5RkkzTlJ3WTlHaEljX2poTkhqMkl6Z3Q5M1l5b01YWWZXZmxFTFlYMXdLa2pUOGJtV2hTaG4taThlU241ZUxCSXVYUEdESV9YUTY4dHdQUmV6OXUyWk92YkYxNXBRaVM1ekptNldXaVpwVUx3c0E?oc=5",
@@ -259,6 +247,20 @@
           ],
           "price": null,
           "feat": false
+        },
+        {
+          "title": "\"호떡도 핫도그도 비싸졌다\"…겨울 간식 가격 최대 18% 껑충",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XWF96ZjJpd2VCdGxlVnlKZU4zOF9QVW5CYVFRdndvX2pHRktIazNZbndaWVcyV2RBcGRsTTJlc19OMVhBdTlDeWZxQXlqamRYSEhkM3M0TTdiZ2stSHdRUQ?oc=5",
+          "source": "KBC광주방송",
+          "sourceInitial": "KB",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-26T01:52:01.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": false
         }
       ]
     },
@@ -271,7 +273,7 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 4,
+      "total": 5,
       "items": [
         {
           "title": "[2026 대구 유통 결산] 마트 문 닫고 배달앱 바뀌고…2026 대구 유통지도 달라졌다",
@@ -321,6 +323,18 @@
           "sourceInitial": "뉴스",
           "sourceColor": "#c98a2b",
           "publishedAt": "2026-12-26T22:41:40.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[양지삼의 외식 인사이트 ⑦ ] 8,000억 원의 미용실과 6,000억 원을 바라보는 죽집…기업의 진짜 자산은 무엇인가",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wV3NIdDlSTDZIb2JsR2wzeFQyQjFOdE5jT0FrcklzaUNwcS1DQnRXLTJJT0pwS1gyQjNjUy1LQl9NV0M1el8tR2o2Nm1YWjNocHlSTEtaNmszS3d6bGp2OHZzZGtlakpacFQxQmNjM0xOSlNOR2hB?oc=5",
+          "source": "https://www.celebinfluencernews.com/",
+          "sourceInitial": "ht",
+          "sourceColor": "#3a6ea5",
+          "publishedAt": "2026-12-26T02:25:09.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -375,22 +389,8 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 2,
+      "total": 1,
       "items": [
-        {
-          "title": "멕시카나, SSG닷컴과 간편식 판로 확대...‘오리지널 양념치킨’ 선봬",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MSVZDX1hEQnFOd2dEOWFXUkRpZTVuUVlpQVlEWEo5QlJfc2pjcGYzVjJNcGVlWkVnMktWLXVITzVBWmlNRi0wWVFkNk9ZUmlBdVJ2YzNTa1JSZ2JhLXhqaWRTV09GV3JGX3fSAW5BVV95cUxNU0FENHJpaC0tQ2NoeHVmSDVHb29za2lUSkhOZFBqWEdteGJqWnlycmw2LU95SzdpejNmaVo1VGM2VXdaN2doZHprWDVfejktQTZEdVBYdHZGVGVxck9Vb3NXcXBrcHlpTmNuZ2Nadw?oc=5",
-          "source": "아시아에이",
-          "sourceInitial": "아시",
-          "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-26T00:00:00.000Z",
-          "tags": [
-            "간편식"
-          ],
-          "price": null,
-          "feat": true
-        },
         {
           "title": "흑백요리사 시즌3는 밀키트, 물류 시장의 기회일까",
           "summary": "",
@@ -401,7 +401,7 @@
           "publishedAt": "2026-12-26T00:08:11.000Z",
           "tags": [],
           "price": null,
-          "feat": false
+          "feat": true
         }
       ]
     }
