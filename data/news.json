@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T02:19:06.853Z",
+  "generatedAt": "2026-12-27T09:13:43.364Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -19,6 +19,21 @@
       "total": 10,
       "items": [
         {
+          "title": "전북 프랜차이즈 가맹점 3.1% 증가··· 종사자 수는 줄어",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tRDk1Mko1WHg2ZFdCT2lDaGgtcU9Ib3RjTTZFUy1Pd2R6UTVqQ245VmJGSndDYi1yckF2OFRncU82THo1c2s1QksxakxXR0tJeXhTSk9yaEVDbDJqTUJxNkIwMDNXWFZhNVZlZ3d30gFwQVVfeXFMTlQzOGFUUThEdHBQU2RnTGlFWDdXRVU4WXU0V09BRXBZLXBVT3BLMEpmaEd6bHRrb09wMUtNWHNCSE1RZWhITU43Qk9TNDJINVhqTFRveTVLdFZ1NGFNOExqR0JWWkJCelg1cUJBZ1lMTg?oc=5",
+          "source": "전라일보",
+          "sourceInitial": "전라",
+          "sourceColor": "#b03a6a",
+          "publishedAt": "2026-12-27T02:31:25.000Z",
+          "tags": [
+            "프랜차이즈",
+            "가맹"
+          ],
+          "price": null,
+          "feat": true
+        },
+        {
           "title": "오복오봉집, 우수 프랜차이즈 4년 연속 지정…가맹점 상생 역량 평가 : 네이버 블로그",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3ZEMXppQXVEY1l3M1ZabDBNWFowaktEZUJLaXVZS1V3eXdtNUdseVFtMkpjbHlPanNXSmhtN21UU1ZrU2hjTm9VTmEzNjR2MTgxa0htQlFXSmlQRjlWRklkRFQxZzg0dUZySDZjNzlKTVpVVHQ3NEFUZ0dTU0NEdkFIcEFRUzdDb3JJQWV3?oc=5",
@@ -31,7 +46,7 @@
             "가맹"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "프랜차이즈 가맹점 35만 8천 곳… 점포 늘었지만 점포당 매출은 줄었다",
@@ -56,21 +71,6 @@
           "sourceInitial": "데이",
           "sourceColor": "#c0392b",
           "publishedAt": "2026-12-25T20:45:54.000Z",
-          "tags": [
-            "프랜차이즈",
-            "가맹"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "[2026 프랜차이즈 결산] 외형 성장의 역설…2027년 가맹점 수익성 시험대",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ScEVkNnFoUWNSZ1hKdU9mWHgzdkdvRGQ3QmYySU8tT19ocnY4M210Q3dWbVpxX3Blb2FnQmZRXzl1RDhmbjFkNlZCVUtMSktCNmotaDlSYmhxUzVNSFZDd0g1OEU3d2ZOTUHSAW5BVV95cUxQNkVDQUdsSmhWUmhJS1J2YzZRQVNhSm1OYTl0UGpTSHVUWEF1U196M3A2VjEwNnUyS2hDcFVGblJFMjNtX1FZZ01penZIOVNTS09WVlZ2Vlh5UWEwOC1rYkxzc0FpMzhWelN4aWtGUQ?oc=5",
-          "source": "파이낸셜투데이",
-          "sourceInitial": "파이",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-25T04:34:16.000Z",
           "tags": [
             "프랜차이즈",
             "가맹"
@@ -145,7 +145,7 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 15,
+      "total": 18,
       "items": [
         {
           "title": "[공정거래#43] 씨제이프레시웨이, 기부금 상품권 제공으로 부당한 고객유인 혐의 및 식자재 가격 인상 논란",
@@ -163,6 +163,20 @@
           "feat": true
         },
         {
+          "title": "오늘(12월 27일) 쌀 가격과 지난주 가격: 수출용 쌀 가격이 상승했습니다.",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTDBxR0dLNUk2QlJaRDhnRzFidnNRVV9Hal8zVzM5b0dpVGVtQUlKZ3NCU0JCTlFjQUxCcUFoZmNzd0tPeVRtZ3RFU2w1Y1RsSS1Id25CcUF6UXd6enJqRjNWQ3YweDJYN0pjcTBmSnB3QzhySkhOX3dycUVxNzViUzVZRkg4OVk0S1BHN0o1Ql9wUQ?oc=5",
+          "source": "Vietnam.vn",
+          "sourceInitial": "Vi",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-27T04:49:35.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
           "title": "[청년발언대] K-푸드, 글로벌 '관심'…성장 이면에 남은 현지화·원가·상표권은 '과제'",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13cXRfcFkya2xaZEFaRkl4bFd2U3NObHpteWkxUEpLZkdPenRQeEFkM0hSLWZucXRMLVk5ZmlxOTFLNHdKTnF6dFdlVWdBQzQwdzdTYm5Qc0ZKY1hpZDlnZHpBWDUxb00?oc=5",
@@ -172,6 +186,34 @@
           "publishedAt": "2026-12-26T23:00:00.000Z",
           "tags": [
             "원가"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "모로코 소비자물가지수, 2026년 7월 1.0% 하락…식품 가격 내려 - 뉴스 및 통계",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3RuWER2TTI4MnlxQlJoN0lsaThjYzFjTHF5U01PY18wcGw5YUJwc2c3SU93UGxzYzBrX2dfVFBCdWdiaFBXVGx4dGJhalZ5ZVBrUXMyRUhUUXBxMkVaSFV6YlpreVAtazdmMl9RdUtBcU1pSlVaZzJXcjQxUko2ek9sTDZhTjVMVUNz?oc=5",
+          "source": "IndexBox",
+          "sourceInitial": "In",
+          "sourceColor": "#3a6ea5",
+          "publishedAt": "2026-12-26T22:12:16.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "정부 1586억 깎아준 식료품 10개 품목…7개는 가격 인하 없었다",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9CWWdpS0psXzlCX2xESDEwYmxYNFRuRXVvYWotVVZuU3EtQmJaWVZ3WjFQMXFwSXpERHRvNUdxdHRqSE41a2ZqNkc5cUY1eDQ?oc=5",
+          "source": "센머니",
+          "sourceInitial": "센머",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-26T18:41:01.000Z",
+          "tags": [
+            "가격"
           ],
           "price": null,
           "feat": false
@@ -215,46 +257,6 @@
           "tags": [
             "가격"
           ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "\"호떡도 핫도그도 비싸졌다\"…겨울 간식 가격 최대 18% 껑충",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XWF96ZjJpd2VCdGxlVnlKZU4zOF9QVW5CYVFRdndvX2pHRktIazNZbndaWVcyV2RBcGRsTTJlc19OMVhBdTlDeWZxQXlqamRYSEhkM3M0TTdiZ2stSHdRUQ?oc=5",
-          "source": "KBC광주방송",
-          "sourceInitial": "KB",
-          "sourceColor": "#1a7a5a",
-          "publishedAt": "2026-12-26T01:52:01.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "호떡·핫도그 가격 상승세…미니꿀호떡 11.6% 올라",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCNnVIQUdUYll1N1U2azZsc1BBQmYxdHA1RS1IYjM1RE55SUZhTjJqQlQyLU9MUDYxNU9nWlJnQ3BCX3p5RTZjR1ZrOA?oc=5",
-          "source": "재경일보",
-          "sourceInitial": "재경",
-          "sourceColor": "#1a7a5a",
-          "publishedAt": "2026-12-25T23:08:00.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "건강기능식품 수요 확대에 글로벌 베타-시토스테롤 식물 추출물 시장 2035년까지 성장 전망 - 뉴스 및 통계",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUE5xZGhEMEJiQlpVejJfaU55dnJROWJjbnhHcG9wRl92eGRJQWJoSGg4Y05sdk11UVpETzhub09IdDlibjNUU056OWhjSzNUa0pNSnBxc1hqQVA0bWJEMEMxRlg5OVJxaW05Sy1mQi1kTUJLTVFEajdQUWFzZTQ1cTZvVXVGRVhiWEdIei00S1Z4LWtRMk9wUUliWlVlTHROcjd0ZjB2VTk5S1lQelRmMmU5OUpZb0YtRi1ueEtESEtTdw?oc=5",
-          "source": "IndexBox",
-          "sourceInitial": "In",
-          "sourceColor": "#3a6ea5",
-          "publishedAt": "2026-12-26T10:01:19.000Z",
-          "tags": [],
           "price": null,
           "feat": false
         }
@@ -302,23 +304,23 @@
         {
           "title": "몽골, 2027년 학교 250곳 단일 교대 전환, 점심 급식 시간 40분으로 확대",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vUmIyaVpuYUpQdzhyVlJYcTQ5dUtVSmhQOHZaNjBaOFpHTDNONnpCeXA5ckNReGkzcDJKZGIzVkJGSEQxMGNDaWd3?oc=5",
-          "source": "얼리어답터뉴스",
-          "sourceInitial": "얼리",
-          "sourceColor": "#8a5cc4",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4tUFNBQktEUU9NaXBoXy1QeFF0SXltTERQbXpnbGk0VTV0bk9JdDRLd0lvcldjY2FoTWF0ZDBNMlotR3A0OTdlN3dWaHI4Zw?oc=5",
+          "source": "한국IT산업뉴스",
+          "sourceInitial": "한국",
+          "sourceColor": "#3a6ea5",
           "publishedAt": "2026-12-27T00:04:38.000Z",
           "tags": [],
           "price": null,
           "feat": false
         },
         {
-          "title": "[케이만남] \"한국 명품 먹거리 10년 전 가격에\"…라하브라 직거래장터",
+          "title": "[리더십] 한화, 창업 후 첫 재계 5위… 김동선, 2002억 공개매수로 한화M&S 최대주주",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Demtuby0wLUdZQW1BTG8wNi1fZFRKei15aWJoMFhQdXQyVGIxbmVQaEdPT3dvVWZuT3c0aE9zNEZVTW1RVmx3RjU2dE9QVHNKVE1fVl9ZcExQVmNablZ2M3d3?oc=5",
-          "source": "미주중앙일보",
-          "sourceInitial": "미주",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HNW1tSFU4bVJvNHl0aV9vaWpLaXNBbUVIdjJNMWxZREtTdGFqNS1TRExRQUtlU2hlazhpbFlCR3Y4MmJXWXZHT2RMYVNfNXgwcVlsbG12YUxabDNzWUI0WnUtOG9DeEdmYTV3SVNzd2vSAXRBVV95cUxQNFlLTEJzYVVVenVIbVJVQUt3NFY3S2ZyU3Jlb1VuR2N6OEFBZ054Yzd0aVQ0MGVXRGtQalJFalJhdVRwR0lGRkhsVnBXNy1FcHBCZmtuU1gzVzFRVDBSZGxVYVBPRjFDb2I5cGxGWFpvYUNIcQ?oc=5",
+          "source": "뉴스클레임",
+          "sourceInitial": "뉴스",
           "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-25T04:33:00.000Z",
+          "publishedAt": "2026-12-26T22:41:40.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -334,7 +336,7 @@
         "식품 물가 정부 대책",
         "식품 안전 규제"
       ],
-      "total": 3,
+      "total": 2,
       "items": [
         {
           "title": "해외 20개국 식품안전 규제 협력…K-푸드 수출 장벽 낮춘다",
@@ -351,27 +353,13 @@
           "feat": true
         },
         {
-          "title": "2027년 4월 1일부터 식품 안전에 대한 정부 관리 단일 창구가 운영됩니다.",
+          "title": "[주간 유통 나침반] 상비약 판매 확대·GMO 표시제 시행…홈플러스 실적 공개·녹십자 새 대표 선임",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeTZ4Rl8yTi13Y0VxT0R3ajVWUXVvbGc1WUxnYU5xVE1EWHM5WERwR3hXdUNtdHJEVGZvVDE2a2dQc1ctTi1wOTNlaURTTGVWb0JGeU41ZVJ4X3JvV1FYd2JyRkYzSWtNR0hZVTZfRnJmLTBGRTFmUlhiV2FNeTB1T05wd05USmZoODZPaXZwdW8?oc=5",
-          "source": "Vietnam.vn",
-          "sourceInitial": "Vi",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-25T04:40:01.000Z",
-          "tags": [
-            "정부"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "\"똑같은 귤인데 4000원 vs 4만3000원\"…가격 10배 차이의 비밀 [프라이스&]",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aelFpQlpOblB4TlAzQ0JlalVBMUJxWW9PVzZLc2lZOExGQjdhUDExRG9fWDNMMGVDVzR3OUhyY2xreWtzZTZNSUtvSE53d2prLTkyWmtjZi1FUQ?oc=5",
-          "source": "한국경제",
-          "sourceInitial": "한",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-27T01:00:02.000Z",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEYmNUZzRKYlZ3dXk4SG14WnU1Z0hQVG9lQUtrMGlnVElUaTlfTExJOUFIQzJOS0YzWWIyLVVaM3hfb3lkTnRkdzloNFdOUnNsQmVrS2pzdC14YnNVUU5SbWVMU3laTnlQX19ldERWNVpZUQ?oc=5",
+          "source": "중앙이코노미뉴스",
+          "sourceInitial": "중앙",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-27T03:00:00.000Z",
           "tags": [],
           "price": null,
           "feat": false
