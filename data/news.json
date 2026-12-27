@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T22:56:18.073Z",
+  "generatedAt": "2026-12-27T02:19:06.853Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,8 +16,23 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 11,
+      "total": 10,
       "items": [
+        {
+          "title": "오복오봉집, 우수 프랜차이즈 4년 연속 지정…가맹점 상생 역량 평가 : 네이버 블로그",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3ZEMXppQXVEY1l3M1ZabDBNWFowaktEZUJLaXVZS1V3eXdtNUdseVFtMkpjbHlPanNXSmhtN21UU1ZrU2hjTm9VTmEzNjR2MTgxa0htQlFXSmlQRjlWRklkRFQxZzg0dUZySDZjNzlKTVpVVHQ3NEFUZ0dTU0NEdkFIcEFRUzdDb3JJQWV3?oc=5",
+          "source": "Naver Blog",
+          "sourceInitial": "Na",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-27T01:37:18.000Z",
+          "tags": [
+            "프랜차이즈",
+            "가맹"
+          ],
+          "price": null,
+          "feat": true
+        },
         {
           "title": "프랜차이즈 가맹점 35만 8천 곳… 점포 늘었지만 점포당 매출은 줄었다",
           "summary": "",
@@ -31,7 +46,7 @@
             "가맹"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "[데이터 분석] 프랜차이즈 가맹점 늘었지만 점포당 매출 5년 만에 감소",
@@ -59,6 +74,20 @@
           "tags": [
             "프랜차이즈",
             "가맹"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[집중분석] 프랜차이즈 1만1551곳 늘었는데 일하는 사람은 8만명 줄었다",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41SHdTLUNncTdoM2ltZTB5eU1rRjRyeEp1LVlabGMyTEJReTlhb015NDBrUER6a24tRElhdTQxWFg5QTBHcmxnS1RSTzNuYWRWRWZoODJxMXRjMi1RUl9WaUROa3BxOU8wM2cw0gFvQVVfeXFMUG5tbGVRM0FpeXktUkZ1WGgyNDd1eklMOUstRm5aQ3NMM2NWZ1VqSUsxb0tqRFlqTEd3d3ZhR09jWWpBNjlmeTBDZ0hRYy1SWDhENlBqUUNmUWN6dUJsTUZ4cXh0N0FJNVFFTWVhMFRz?oc=5",
+          "source": "더퍼블릭",
+          "sourceInitial": "더퍼",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-26T22:53:57.000Z",
+          "tags": [
+            "프랜차이즈"
           ],
           "price": null,
           "feat": false
@@ -104,34 +133,6 @@
           ],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "[ 2026년 12월 26일(토) 프랜차이즈 뉴스 ] : 네이버 블로그",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN0pDdFBhOVU2LTlwWFlwYnRZWUNqVU5kbXYzTm1tTnpYRGkxellYakhhYWhJSnpUUjdmcDlnMHprdXh2RG1HT1REc0tlOVcyeWNwNUxPbHNyU25TZnkxV1hrQ1FEbDNzOFlmLXlmclRwNjRvOHA5WlhIdDB1T1FNUmlzOV9QSHVEMWd5ZjN3?oc=5",
-          "source": "Naver Blog",
-          "sourceInitial": "Na",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-25T13:01:08.000Z",
-          "tags": [
-            "프랜차이즈"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "프랜차이즈 35만 8664개…점포당 매출 5년 만에 감소",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KWmlBVkl6bnVfRnBDYUx3cXAxZFdtRmV3aFl3aGlabmV6andwZGpVZldOUzVhNVN1T2F4T1NYaXo3N3E5REcyaVBkQjIwZFM3bzVrRkEwc3phcDhNdEtCNG1jVGZ3c3hj?oc=5",
-          "source": "자본시장뉴스",
-          "sourceInitial": "자본",
-          "sourceColor": "#8a5cc4",
-          "publishedAt": "2026-12-25T02:30:00.000Z",
-          "tags": [
-            "프랜차이즈"
-          ],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -160,6 +161,20 @@
           ],
           "price": null,
           "feat": true
+        },
+        {
+          "title": "[청년발언대] K-푸드, 글로벌 '관심'…성장 이면에 남은 현지화·원가·상표권은 '과제'",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13cXRfcFkya2xaZEFaRkl4bFd2U3NObHpteWkxUEpLZkdPenRQeEFkM0hSLWZucXRMLVk5ZmlxOTFLNHdKTnF6dFdlVWdBQzQwdzdTYm5Qc0ZKY1hpZDlnZHpBWDUxb00?oc=5",
+          "source": "청년일보",
+          "sourceInitial": "청년",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2026-12-26T23:00:00.000Z",
+          "tags": [
+            "원가"
+          ],
+          "price": null,
+          "feat": false
         },
         {
           "title": "공급 부족 사태 이후 적양파 가격이 40% 이상 하락했습니다.",
@@ -232,30 +247,14 @@
           "feat": false
         },
         {
-          "title": "오늘(12월 25일) 금 가격: 크리스마스 연휴를 앞두고 세계 금 가격이 회복세를 보이고 있습니다.",
+          "title": "건강기능식품 수요 확대에 글로벌 베타-시토스테롤 식물 추출물 시장 2035년까지 성장 전망 - 뉴스 및 통계",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnJEUDY1aWJRbFc5WFZNaXdaN3djQmJseXBVdzNSOUx3d3I4WWRxZzh3SGFoY19xZENmNEFNYjBOdG1oZU1GcXVCbWxIeUNRRi1UYjJqSU9qcnF3QWdnNnhXbHVtVUEtdFF0WEFtdlJhcTdFWXBDNXFoWFcwdzNqWEUxbTdaX2gxMzlFeGZtN3o4ZVJITzlOS2tua0s?oc=5",
-          "source": "Vietnam.vn",
-          "sourceInitial": "Vi",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-25T00:07:47.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "정부 1058억 관세 지원에도…식품사는 원가 낮추고 값 올려",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44YjUxSXdQUkJvRmxCYk1ac1VGMzlzV2pVb081UW9JQkJBdmFscmxkQUQ4bGxHNlpTTTlGMWtnMkp2bzFpMG1ubzczaHhMTFhJUm9oOEFFcG5nRUJUbThnZFpuTlNrZUQ3TDc2UQ?oc=5",
-          "source": "센머니",
-          "sourceInitial": "센머",
-          "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-24T23:27:00.000Z",
-          "tags": [
-            "원가"
-          ],
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUE5xZGhEMEJiQlpVejJfaU55dnJROWJjbnhHcG9wRl92eGRJQWJoSGg4Y05sdk11UVpETzhub09IdDlibjNUU056OWhjSzNUa0pNSnBxc1hqQVA0bWJEMEMxRlg5OVJxaW05Sy1mQi1kTUJLTVFEajdQUWFzZTQ1cTZvVXVGRVhiWEdIei00S1Z4LWtRMk9wUUliWlVlTHROcjd0ZjB2VTk5S1lQelRmMmU5OUpZb0YtRi1ueEtESEtTdw?oc=5",
+          "source": "IndexBox",
+          "sourceInitial": "In",
+          "sourceColor": "#3a6ea5",
+          "publishedAt": "2026-12-26T10:01:19.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         }
@@ -270,8 +269,22 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 2,
+      "total": 4,
       "items": [
+        {
+          "title": "[2026 대구 유통 결산] 마트 문 닫고 배달앱 바뀌고…2026 대구 유통지도 달라졌다",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BZHktOHdUTG9YNGNkanNoRDVYMHpxZG13anpnSVhVMm5PSTFqa3pkTGpEd190V0FEZllmSHpFSjBYemxLbHhWU2g0WXhFNEc0LTUyVlhxLUlzaS1LU2QycWp3VGhoY0pPYmg0?oc=5",
+          "source": "영남일보",
+          "sourceInitial": "영남",
+          "sourceColor": "#8a5cc4",
+          "publishedAt": "2026-12-27T01:05:24.000Z",
+          "tags": [
+            "유통"
+          ],
+          "price": null,
+          "feat": true
+        },
         {
           "title": "[유통 직썰] 파이브가이즈 팔고 테이크 키우고…김동선 F&B 승부수 제2막",
           "summary": "",
@@ -284,7 +297,19 @@
             "유통"
           ],
           "price": null,
-          "feat": true
+          "feat": false
+        },
+        {
+          "title": "몽골, 2027년 학교 250곳 단일 교대 전환, 점심 급식 시간 40분으로 확대",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9vUmIyaVpuYUpQdzhyVlJYcTQ5dUtVSmhQOHZaNjBaOFpHTDNONnpCeXA5ckNReGkzcDJKZGIzVkJGSEQxMGNDaWd3?oc=5",
+          "source": "얼리어답터뉴스",
+          "sourceInitial": "얼리",
+          "sourceColor": "#8a5cc4",
+          "publishedAt": "2026-12-27T00:04:38.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
         },
         {
           "title": "[케이만남] \"한국 명품 먹거리 10년 전 가격에\"…라하브라 직거래장터",
@@ -309,7 +334,7 @@
         "식품 물가 정부 대책",
         "식품 안전 규제"
       ],
-      "total": 2,
+      "total": 3,
       "items": [
         {
           "title": "해외 20개국 식품안전 규제 협력…K-푸드 수출 장벽 낮춘다",
@@ -338,6 +363,18 @@
           ],
           "price": null,
           "feat": false
+        },
+        {
+          "title": "\"똑같은 귤인데 4000원 vs 4만3000원\"…가격 10배 차이의 비밀 [프라이스&]",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aelFpQlpOblB4TlAzQ0JlalVBMUJxWW9PVzZLc2lZOExGQjdhUDExRG9fWDNMMGVDVzR3OUhyY2xreWtzZTZNSUtvSE53d2prLTkyWmtjZi1FUQ?oc=5",
+          "source": "한국경제",
+          "sourceInitial": "한",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2026-12-27T01:00:02.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
         }
       ]
     },
@@ -350,7 +387,7 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 3,
+      "total": 2,
       "items": [
         {
           "title": "멕시카나, SSG닷컴과 간편식 판로 확대...‘오리지널 양념치킨’ 선봬",
@@ -365,18 +402,6 @@
           ],
           "price": null,
           "feat": true
-        },
-        {
-          "title": "휴온스엔, \"김치 유래 유산균 담은 ‘K-면역 유산균’ 선봬\"",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VdUdRMjBuTm5yYng4Q0xpRVNaTEZsNzNramtJb0xBZ3VRSXJkRW52Tm0zS1g1UFJWRWl4MlZKcUdvVVJyN0VDa1lpTmNGa01maTFJRTVJMVZOX21hRWhGeDZUdVl6MGNiQVE?oc=5",
-          "source": "비즈월드",
-          "sourceInitial": "비즈",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-26T05:38:00.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
         },
         {
           "title": "흑백요리사 시즌3는 밀키트, 물류 시장의 기회일까",
