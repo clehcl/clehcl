@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:49:00.990Z",
+  "generatedAt": "2027-01-01T02:28:25.703Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -94,16 +94,29 @@
           "feat": false
         },
         {
-          "title": "가맹점주 5명만 모여도 단체협상…프랜차이즈 본사 ‘줄협의’ 부담 커지나",
+          "title": "굽네치킨, 필리핀 퀘존시티에 3호점…현지 식문화 반영한 메뉴 확대 : 네이버 블로그",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OVDlpRHpiMU84Q3haSUgtNWVCQWdVUi16M1duOUtzSkJHZHdZdmJJbXZ2N1FBSVlWa0hhdXEzTExFR05GOHlwTnhNMkdDeHVYcWoybXBLZ0lXakF6V2JuT1c3LVlKYmxla2Ew0gFvQVVfeXFMT2w2UGROckM4dVdLYnJRaFBhR0VBVFVYOTI4a19zVTZjcHRRdGU3bjU3ckF0SThxYTdWWktvalVaeFhkU3VMVW00LXhTTDBxeWp4amlDeXpaT0M3dWJWWkdsTlhEUGEyak5yVkYwZlAw?oc=5",
-          "source": "더퍼블릭",
-          "sourceInitial": "더퍼",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-30T01:04:27.000Z",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQWFpZW4wLUl6c25CbGpEdW0zWEV1UjRMZ1FveVVyTzZBQ08zX2Ezamx3OVVnNWFtZ1lhYms3dDVnTzRlOVVEOGpfN1RLWHN2Qk5iU1BxWFgtUkZCNnNKWVVHZWJRU3FZQmh3ei16czRMT2Z5aFlBUk83U29FSXB0cXBBSXJmVGFrTEo0c1JR?oc=5",
+          "source": "Naver Blog",
+          "sourceInitial": "Na",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2027-01-01T01:38:44.000Z",
           "tags": [
-            "프랜차이즈",
-            "가맹"
+            "메뉴"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "[2027 신년사] 나명석 KFA 회장 “불합리한 규제 개선·K프랜차이즈 세계화 앞장”",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBta1huT1hyZkVCY3IzdHlnaGl6Y3R5bXFFREdWbm5KLUdtdW1TX3A3VDRUQi0xTmJKcFFOcnlkbXRZeGFTTXlDWW9tSTlRZw?oc=5",
+          "source": "전자신문",
+          "sourceInitial": "전자",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2027-01-01T00:47:46.000Z",
+          "tags": [
+            "프랜차이즈"
           ],
           "price": null,
           "feat": false
@@ -121,20 +134,6 @@
           ],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "인싸맨의 프랜차이즈 스케치 Vol.02",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GWDY5T2VydlFJSktkcUFDVGJxTmdUc0NkOGNPeG02Nnp4VXRsTzZrYUZMeUlrYmV5dk1zMDctX1QydVlCamxNNlFpMjJxTWpBc0E?oc=5",
-          "source": "브런치",
-          "sourceInitial": "브런",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-31T10:06:03.000Z",
-          "tags": [
-            "프랜차이즈"
-          ],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -147,8 +146,37 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 37,
+      "total": 33,
       "items": [
+        {
+          "title": "캐나다 | 식자재 원가 폭등에 비명... 식당 10곳 중 9곳 가격 인상 감행",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdUstTkYxTm8xaU00UHpUeUF0MEFBdTlFbG1McEVOVkFtSkR4SGRoOGw0VTNmS3JtaXZfM0hCdS1tTGNDcjZOcUhkWlpKVFZpU0JtNnVLUmhyM3pNcDlNSWZmdFRSanJSZmxNMVY4UG5BV2xBbXQ2S3Nkd0pnSXBpQ0FTLWRNdDZ2b3NUMjZIMUM0QQ?oc=5",
+          "source": "밴쿠버 중앙일보",
+          "sourceInitial": "밴쿠",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-31T22:06:30.000Z",
+          "tags": [
+            "식자재",
+            "원가"
+          ],
+          "price": null,
+          "feat": true
+        },
+        {
+          "title": "새해 먹거리 가격 줄인상…\"과자 가격 평균 8.9%↑\"",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVDZSWjNaT09hX2dUN0JwZk9SQjdxdmNMRFNUaUZ5NmY3SGR6bllESE02c29ONmtHYl80SGoydkU2ZEg0b3RmZ2tiZXNHRWlWa0dHWi04b1Z6ZndBRFpfZE1YNTVJOWl5YjQ2QXBKMXVTX3ZESmNsbDVXb09zQjU1NHlhbEkxZw?oc=5",
+          "source": "news.sbs.co.kr",
+          "sourceInitial": "ne",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2026-12-31T22:49:01.000Z",
+          "tags": [
+            "가격"
+          ],
+          "price": null,
+          "feat": false
+        },
         {
           "title": "[120g 계산서]① 매출 3위 삼양식품, 원가율 54%로 판 뒤집다",
           "summary": "",
@@ -161,7 +189,7 @@
             "원가"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "[식음료] 김정수 삼양식품 회장 ‘불닭’ 영상 200만뷰…파리바게뜨 ‘파란라벨’ 3800만개 넘어…삼립, 단호박 인절미맛 디저트 출시…배스킨라빈스, 새해 첫 츄러스 아이스크림…롯데웰푸드, 제과류 1월 평균 8.9%·푸드류 3월 9.0% 가격 인상",
@@ -206,20 +234,6 @@
           "feat": false
         },
         {
-          "title": "롯데웰푸드, 과자·가공식품 가격 인상…제과 평균 8.9%↑",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZd0M1NUpVUzJqemRUTVMtN3lacnY3RUxGa0ZmZU5mT2h2QTdQTjUxSmpIcXJydTJEMkUwRHREbDZhdU9aNWJxc0RVLWl3d1lEemJ4dTN1RDBSeXQzMWI2d2FjT0w2dWwzdGxaWEZJdF8tREdqV2l6dDg3LXU?oc=5",
-          "source": "한국금융신문",
-          "sourceInitial": "한국",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-31T01:48:30.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
           "title": "롯데웰푸드, 새해 제과·가공식품 가격 인상…평균 8.9~9.0%↑",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HRk1ZREtJanFuQjdkMTBYcjlOUVdfTkFqTngzOHhxR0VRUlRCQ1E5djFUR2FYWUgtbXhIcmM4V2JMNGlSZ3dxQjVVSXNiejRTSlhwNF91NkNwSWpZbTBpcnRtOHBqSFNmYWlNWg?oc=5",
@@ -246,20 +260,6 @@
           ],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "채소·과일값 내렸는데 가공식품 4%↑…유통·식품업계 새해도 ‘가격 딜레마’",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lUzNpUUVjM1p1UFdGY3JTUXBDbUQzeTg5bWtNTkJCUXBKTW1oYzhobDlZYXA4UGhiTW16a2V3LVJfRi16OHhuNy1OUnpXREt4eDBHazc2akcxZTFMZlJxTEhKLTNVdTk2VlhvRw?oc=5",
-          "source": "뉴시안",
-          "sourceInitial": "뉴시",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-30T23:50:34.000Z",
-          "tags": [
-            "가격"
-          ],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -272,7 +272,7 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 18,
+      "total": 13,
       "items": [
         {
           "title": "CJ프레시웨이, 3분기 매출 9614억원…온라인 식자재 유통 226.6% 성장",
@@ -359,30 +359,26 @@
           "feat": false
         },
         {
-          "title": "[2026 유통·식품 10대 뉴스] 멈춘 홈플, 뚫린 쿠팡, 짬짜미한 CJ·삼양·사조 By EBN",
+          "title": "‘회생 무산’ 놀부, 87억 적자 낸 해 오너 박미희 측 식자재사서 111억 사들였다",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44UE8xRF8tTGdvS0ZrVmRHbV90ZEhIWGZkb0Q3NEVrcXFZMTdlV05nN29IeFFlM3JWa2NsX3lmdkV5MXhVTnB2ZElnLUhMdGxScnl5ZnMyYXZvVHZySXR0ajJhR1BwTlVSSmhUcEp1blU?oc=5",
-          "source": "Investing.com 한국어",
-          "sourceInitial": "In",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-30T00:12:00.000Z",
-          "tags": [
-            "유통"
-          ],
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOalk2M1ctWW5KYlluR2tvRWJvMkp5d0o2SzZVZkhXaDlfZUw0N2lXdWthMW42UVFlRzBBUXpxQVlOWmx1VDhwR1QwYV9hVk5kMmFtSTY4MkpFMHFLOEZQZUNQOWFMa0w2TWFxRS1NNWpObGZBYnJrZ1BwUUd2cDlhaHRkWkxCUDRVSm1GaXFScUxfU3VHdGFKWnByaXpxbC1uTl9MSWsxMkpEYVFFNDZNUEJjVlBjMEZGaEszcDBYOE5jaXd5V0FCOThvcEI0aTRoNEkyN2I0SmpyRUZNdXlzTlcxMTFQNEFlLURfby1WSXg5QzFnTVJXcDhNOUJ0R3NmYWJWUDJVdzFaai1SZjkzcm1ObFJ2Yk4ySU9sYnZtSjM0OG9mbFVUOUc5bmVRMXpmREJwOGJzWWt3dTQ?oc=5",
+          "source": "뉴스필드",
+          "sourceInitial": "뉴스",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-31T07:19:35.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         },
         {
-          "title": "울산 유통 한우 416건 모두 ‘진짜’",
+          "title": "[기획] EU 음식물쓰레기 감축, 내년 법제화 본격화",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sMzRJZ0pHNjB6SHk2aktmcFFUOGVyMGtRYU81VW9QNG9PdF80NTFENlZmRjBpdXhIN0dhVWlHM2ltMkNudXhCMHVwMUtFV2lIRTU3elhJUVM0am5sNXFYSjZIemd5SGg3VVE?oc=5",
-          "source": "대한급식신문",
-          "sourceInitial": "대한",
-          "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-29T23:39:51.000Z",
-          "tags": [
-            "유통"
-          ],
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10cUR6cWxZSnJTQ24yT0kzU0dlaUZ3X2NrNHh0cXd1aTF5eGxtd2tMaklwVk15NUtNVWdaMnYycGxoZkpTRnNUUVhFdEt2b2VGcXFNSWxrQlRxa25Qb18zVE5EaFJmdw?oc=5",
+          "source": "비건뉴스",
+          "sourceInitial": "비건",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-31T01:16:27.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         }
@@ -524,8 +520,23 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 10,
+      "total": 13,
       "items": [
+        {
+          "title": "hy, 소비자 맞춤형 건강기능식품 브랜드 강화…‘브이푸드 케어’ 신제품 2종 출시",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMUF1UVZpNVd3bWQtSmhvSXE0OWNJM1BWMkNUeWl5QVJKRS1kU3JXU1h4ODdoQmpTOGNTZWxxSUl0RUgwa09hd3hWVzJyc19ad2o3Sy1SbHJuRkZOeFYyTXU3WEpMOGJpWHQxS0NNMUxKQ1kzN25aNkNMdElXOVNDT1hZYUNuRF9h?oc=5",
+          "source": "일요시사",
+          "sourceInitial": "일요",
+          "sourceColor": "#2f7d4f",
+          "publishedAt": "2026-12-31T05:32:02.000Z",
+          "tags": [
+            "신제품",
+            "출시"
+          ],
+          "price": null,
+          "feat": true
+        },
         {
           "title": "하림, 닭 윙·봉만 담은 냉장 신제품 출시...에어프라이어로 13~15분간 구우면 끝",
           "summary": "",
@@ -539,7 +550,7 @@
             "출시"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "스타벅스 누룽지 라떼 출시…새해 음료·숀더쉽 메뉴 1월 1일 선보여",
@@ -556,16 +567,26 @@
           "feat": false
         },
         {
-          "title": "2027년 글로벌 식음료 10대 트렌드…저당 넘어 ‘영양 밀도’로",
+          "title": "새해에 이걸 먹으면 부자가 된다고? 세계 각국의 행운 음식 7",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sd2o2am5fMmVNU3pJZ01YUWhvVHNOMlBlTVVlZHh0ZExJVnM3NkFzMnVVb3o5cnpsUjVZTlpZc2VZMTJGell1ZHZhRzdaSUF6eG84S09ZeVhsTTRmaUxLaTN4QTJQUQ?oc=5",
-          "source": "푸드투데이",
-          "sourceInitial": "푸드",
-          "sourceColor": "#c0392b",
-          "publishedAt": "2026-12-30T01:14:54.000Z",
-          "tags": [
-            "트렌드"
-          ],
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QTnFVV19JVC1ZQUFjSURJMjdFTkU3dUtrY1d2b2t1bHNVM0FtY1FNd3g1U2dKdVdjRWlIZkFSRXpvOXZxYXM4SEtnSVl5WVNBaU11Q3VLRjNlX28?oc=5",
+          "source": "하퍼스 바자 코리아",
+          "sourceInitial": "하퍼",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-31T23:00:36.000Z",
+          "tags": [],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "\"‘REDRED’하게 복 받으세양\"···식품업계 빨간 신상 릴레이",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Fck9aMndzQ081RkthVl9fcFBJdmpJa0lWYXhBTTJnQU9MdXVWZ3g5ZlhfOVlEemxnRGo1NFM5TFlsU2NyOEs4bl9SeGhCNl94T0ZENS1GalJoVlRwaURxdWUyMGl4T1VwcmFud0hRX0NxLTdZ?oc=5",
+          "source": "캠페인 인사이트",
+          "sourceInitial": "캠페",
+          "sourceColor": "#c15a37",
+          "publishedAt": "2026-12-31T22:30:00.000Z",
+          "tags": [],
           "price": null,
           "feat": false
         },
@@ -594,37 +615,13 @@
           "feat": false
         },
         {
-          "title": "[유통소식] 김정수·전병우 모자 등판…불닭 영상 200만뷰 돌파",
+          "title": "[유통 Pick] 새해 장보기부터 설 선물 예약까지",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2bi1WYnJTNkFMVVVMOHRCbG9TamlaZ1EzQ0Zhakp4TFhPTXhZRDRob18tMXhkc2F5WFBDM1AweGZuVENSN1o3bGhIY3NqYkp2TnNKZUltWkNWYm5xYnFMYjhSMS0?oc=5",
-          "source": "포쓰저널",
-          "sourceInitial": "포쓰",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IYkZQQ0FJdFVmZFlFOW44UnhSUHR1bXEwOV9JOXV5VjV0cXNkdGQ0QlBfUkVoeUk2LWdwekoycGYyeGdPWkxJV3FndEVmMmw4MEhIX19nWkpoTk82YnJDUnQ2YnNuRG9FMlow?oc=5",
+          "source": "라이센스뉴스",
+          "sourceInitial": "라이",
           "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-31T02:29:20.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "[Cooking&Food] 한국서 성공하면 아시아도 통한다글로벌 식품기업의 실험실",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SUEhvcjlZQVZBMDhndDR3TU1OYWs5eEp4MzJvX29icVVXb3BvRE04SWNjd2pudTllcUdKUHpvQXVnNXBFVEZGcExZMTJPamhBZ3BpdjhB?oc=5",
-          "source": "중앙일보",
-          "sourceInitial": "중앙",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-30T20:30:00.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "커피믹스 50년 이끈 동서식품 김재명 명예회장 별세",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwcHFXWnNSX081eXZpOW5oN3BDSU4tM2tZVVpOcWpJdzFHOHBGZ3BqYWdPU0ZKRlNMNkxybUdLUEg0X0V6cDNIMkhxc2ZmZzFpQnFxZU1ydHJfS3Z0ejQ1SGIxNkdIbDY2ekVWdjJqRXh5QdIBdkFVX3lxTE0temRyMTJkSTFaamkwM1cySlN5Y1NST2JLNGpYUHY4amc3clUwZ2xZeFZLLUxPNUNvNTBYNm5KSnBwREFPT0VlMEpybmtpbFRCMzBPeXFyX2ZCNGdvQjVVTmpqY0pIdDh2c05vbWVKZFRsWWVTQ0E?oc=5",
-          "source": "증권경제신문",
-          "sourceInitial": "증권",
-          "sourceColor": "#c15a37",
-          "publishedAt": "2026-12-30T14:41:25.000Z",
+          "publishedAt": "2026-12-31T02:41:08.000Z",
           "tags": [],
           "price": null,
           "feat": false
