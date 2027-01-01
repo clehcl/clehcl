@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:06:05.065Z",
+  "generatedAt": "2027-01-01T18:25:02.074Z",
   "site": {
     "title": "식자재 클리핑",
     "subtitle": "F&B · 식자재 시장 뉴스",
@@ -16,8 +16,38 @@
         "외식업 트렌드",
         "프랜차이즈 가맹"
       ],
-      "total": 22,
+      "total": 23,
       "items": [
+        {
+          "title": "가맹점 늘고 매출 125조…프랜차이즈 종사자 7.1% 급감",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aUmNfV1loS2VzeUVVWndQdHZNX1BTODgtWVV1aFFlNWxrMXlzSEF5YTVkNXAyeDdYQTZpaGNidzBUWTJVN3VYZ051Mkdmb3RLWTBwaFlob3A2VUdGeWRXWTdDbmhBN1XSAWdBVV95cUxPWlJjX1dZaEtlc3lFVVp3UHR2TV9QUzg4LVlVdWhRZTVsazF5c0hBeWE1ZDVwMng3WEE2aWhjYncwVFkyVTd1WGdOdTJHZm90S1kwcGhZaG9wNlVHRnlkV1k3Q25oQTdV?oc=5",
+          "source": "국민기자뉴스",
+          "sourceInitial": "국민",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2027-01-01T12:24:22.000Z",
+          "tags": [
+            "프랜차이즈",
+            "가맹"
+          ],
+          "price": null,
+          "feat": true
+        },
+        {
+          "title": "서울 김밥값 1년 새 5.4% 올라…만원 이하 외식 메뉴 세 가지",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4RTViN2c0OHkwSjhueVB3UWdWbHB5YTlmSUlLVW9GcVo3c0NlMlJCOFRQM204ZHVSMm1zcFBMQXFaT0FwNHdFVF9HY21MQl9Wb2lzeWFpQXZGTmV2bHZzQmJOZ0tBWUtwNXNZ?oc=5",
+          "source": "https://www.diarypoint.com/",
+          "sourceInitial": "ht",
+          "sourceColor": "#333333",
+          "publishedAt": "2027-01-01T08:35:48.000Z",
+          "tags": [
+            "외식",
+            "메뉴"
+          ],
+          "price": null,
+          "feat": false
+        },
         {
           "title": "덮밥장사장, 우수프랜차이즈 1등급 획득…가맹점주 평가도 반영 : 네이버 블로그",
           "summary": "",
@@ -31,7 +61,7 @@
             "가맹"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "서울 1만원 외식 메뉴 3개뿐…고물가에 슬림 다이닝 확산",
@@ -85,7 +115,7 @@
           "source": "Naver Blog",
           "sourceInitial": "Na",
           "sourceColor": "#c98a2b",
-          "publishedAt": "2027-01-01T08:49:03.000Z",
+          "publishedAt": "2027-01-01T14:49:03.000Z",
           "tags": [
             "프랜차이즈"
           ],
@@ -105,34 +135,6 @@
           ],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "굽네치킨, 필리핀 퀘존시티에 3호점…현지 식문화 반영한 메뉴 확대 : 네이버 블로그",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQWFpZW4wLUl6c25CbGpEdW0zWEV1UjRMZ1FveVVyTzZBQ08zX2Ezamx3OVVnNWFtZ1lhYms3dDVnTzRlOVVEOGpfN1RLWHN2Qk5iU1BxWFgtUkZCNnNKWVVHZWJRU3FZQmh3ei16czRMT2Z5aFlBUk83U29FSXB0cXBBSXJmVGFrTEo0c1JR?oc=5",
-          "source": "Naver Blog",
-          "sourceInitial": "Na",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2027-01-01T01:38:44.000Z",
-          "tags": [
-            "메뉴"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "백억커피, 겨울 신메뉴 6종 출시…뱅쇼 음료·마카롱 선보여 : 네이버 블로그",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa19aRDNJZG1lQjJiY3F2clpzM0dmYnMtVGN5TkM5ODVuTVVfSHBRZHVPQW5OSGNyZTlrUllPN2tMUVE3R3pFcW83MzMtazlybXVORFYxZjFZODBsSTRFOXZZYkhqbDB5a2NtQmJwemZ4aFk3X1lYZHU4VkdqMk5EbnhTeUtxbjZLV1Z1X2ln?oc=5",
-          "source": "Naver Blog",
-          "sourceInitial": "Na",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2027-01-01T00:52:36.000Z",
-          "tags": [
-            "메뉴"
-          ],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -145,7 +147,7 @@
         "식자재 원가",
         "식자재 도매가"
       ],
-      "total": 33,
+      "total": 35,
       "items": [
         {
           "title": "캐나다 | 식자재 원가 폭등에 비명... 식당 10곳 중 9곳 가격 인상 감행",
@@ -271,7 +273,7 @@
         "식자재 물류 콜드체인",
         "급식 유통"
       ],
-      "total": 6,
+      "total": 4,
       "items": [
         {
           "title": "CJ프레시웨이, 3분기 매출 9614억원…온라인 식자재 유통 226.6% 성장",
@@ -286,20 +288,6 @@
           ],
           "price": null,
           "feat": true
-        },
-        {
-          "title": "한국농수산식품유통공사(31일, 2027년 1월 1일, 8일자)",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VaFNlQ0hTc2lMUVFfRE15TGxvWmpZU1VCQXNKcld0Wm1LN2J1ZEdsY1N6dnNncDhsQU56OW1IMGN0V3VqZVFYVWwwNGZwSXA5SUVFVW93VFp4OUNiUGlMc19kb2Y0cHRyR1Z5Sg?oc=5",
-          "source": "식품외식경제",
-          "sourceInitial": "식품",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-30T12:31:15.000Z",
-          "tags": [
-            "유통"
-          ],
-          "price": null,
-          "feat": false
         },
         {
           "title": "‘회생 무산’ 놀부, 87억 적자 낸 해 오너 박미희 측 식자재사서 111억 사들였다",
@@ -326,25 +314,13 @@
           "feat": false
         },
         {
-          "title": "고객사 홍보 도왔더니 식자재 거래 10%↑…삼성웰스토리, 올해 30여 곳 지원",
+          "title": "안성시, ‘제2기 지역먹거리계획’ 수립 최종보고회 개최",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fSE9QS2JoUlVvbW1VcHVVb1dTNzU5Q1Z3eVdvQmxuZGhMa28tdFNtazREVmNDY0NDNmlteUxZRnprT0JwREhHdDBGUnVPR0NlazNXdDhiYlVnbG9KU0tFUmtJVUFpUzFIWF90WFZVc9IBc0FVX3lxTFBIRGRncEJyMEl0YUE1SWZYNnMzSTh1SGF4ekJRR0FfNzdtOTFRRVMtcFVmaGlhVVZPTFB5ajhtQVpPWnpDLWR0cmhWZEJKcjZrV2xfME9feDZrRWpGOHRaVGJFcG4tekhWMkZrcm9RdFNHQlU?oc=5",
-          "source": "뉴스웍스",
-          "sourceInitial": "뉴스",
-          "sourceColor": "#8a5cc4",
-          "publishedAt": "2026-12-30T14:24:07.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "청양군, 경로당 207곳 맞춤형 급식…지역먹거리계획 최우수상",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJU2xNamlTV1JPa2R2dHYtem5OcFI3NGxkVzJqLWZzbjlKLUhuUkh2RVhpR1Q4MThZbWdSeENYaHFYMlpab2l6QWN6VGRyN0Z1X3daTWNKZ1I4V190S3BEcXRNNWhTeTI4Q0E?oc=5",
-          "source": "뉴스티앤티",
-          "sourceInitial": "뉴스",
-          "sourceColor": "#c98a2b",
-          "publishedAt": "2026-12-30T13:27:55.000Z",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Nck9EcHN4S1ZOX3pHUnlZZlM0OXdCejk2UzhTU2ZOZzl6RG9HMGk4bnY1OURhQUNYRFZrNjZISzljcmNGVkNPOURRRHdkNlVwd0JWZzR0T1lCeXQ1c1VxUlhVN0lXS1V5ekc1Sg?oc=5",
+          "source": "시사안성",
+          "sourceInitial": "시사",
+          "sourceColor": "#333333",
+          "publishedAt": "2026-12-30T22:21:25.000Z",
           "tags": [],
           "price": null,
           "feat": false
@@ -360,8 +336,23 @@
         "식품 물가 정부 대책",
         "식품 안전 규제"
       ],
-      "total": 15,
+      "total": 18,
       "items": [
+        {
+          "title": "정부, 2027년 물가 2.4% 전망…설 민생안정대책 1월 마련",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EbV9QWWV2TU9Yck9Wbm4tSE5Nb3N4MVFISlZkVjZYSEpGQWhRcm9NSXZSTDBiMl8yV3lRVi1MdnFxdDFnRFNzTUtKU3ZnYWM1Ym9fZHVGMzVJUjNDQUZEdEpVaVBWM3laSU51cVln?oc=5",
+          "source": "국제뉴스",
+          "sourceInitial": "국제",
+          "sourceColor": "#1a7a5a",
+          "publishedAt": "2027-01-01T16:53:06.000Z",
+          "tags": [
+            "물가",
+            "정부"
+          ],
+          "price": null,
+          "feat": true
+        },
         {
           "title": "정부는 \"내년 2.4%\", 한은은 \"당장 1월 3%\"…엇갈린 물가 전망",
           "summary": "",
@@ -375,7 +366,7 @@
             "정부"
           ],
           "price": null,
-          "feat": true
+          "feat": false
         },
         {
           "title": "석유 가격 통제 출구전략 마련하는 정부…내년 물가 2.4% 목표 전망",
@@ -388,6 +379,20 @@
           "tags": [
             "물가",
             "정부"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "12월 소비자물가 2.9% 상승…근원물가 3.0%로 확대",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55V3pGbGpqbnAtOTJwZUhhVGZCRHNfU1hHUnh4aDdSVXFsc3FPREFsNC0tNFVqWm1JbFNuTVNFazNVZHh5TC1JR0xLbFdNd3RIeEhOWEVn?oc=5",
+          "source": "대한청년일보",
+          "sourceInitial": "대한",
+          "sourceColor": "#333333",
+          "publishedAt": "2027-01-01T10:09:15.000Z",
+          "tags": [
+            "물가"
           ],
           "price": null,
           "feat": false
@@ -407,12 +412,26 @@
           "feat": false
         },
         {
+          "title": "12월 물가 2.9%↑…가공식품 4.0%·근원물가 3.0% 껑충",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kWkt2WkgwOENFQU1wQTIxYmNTN1ZDMUcwNWFCNHhWMlVDME5yMGw3VU95YWpXa0pEbU91UGxZbW5JRHhRdERsLVZUSXZId05kd3VFN2taVEI4U1B6ZWR5VXowQlZEeklk0gFsQVVfeXFMT1F5LTFlUkMwa3QxaWotY29ZUWdXODFyMUtxRUQwZ18wQ1RlM08xRlQ3Sk9Bbkh0UUdqTlJjT19aZVpER2ttNTVQM21lV19qY3dyai1MTUZtd3hmT01JT3pkeUNZNVdBTGg1c0VG?oc=5",
+          "source": "엔지오프레스",
+          "sourceInitial": "엔지",
+          "sourceColor": "#c98a2b",
+          "publishedAt": "2027-01-01T02:00:00.000Z",
+          "tags": [
+            "물가"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
           "title": "12월 소비자물가 2.9% 상승…올해 연간 물가 2.7% 기록",
           "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OUnlOaU1DZnVhVkgxSWxPYlRzTldNbUIydmYxMlVqSFlZZDFfejhBM2pONU5MZVNYY0U3b1FWWmRsQ3JJazdnRThvRUxFdFhFUDNCLVpuLUpmT09vX1RtOUozekUwdXZQeUhzTERjSVdMUQ?oc=5",
-          "source": "한국미래일보",
-          "sourceInitial": "한국",
-          "sourceColor": "#333333",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85eHh1b3N0Q3dLRHdjR0NkSGxhWkJveXVaeDZ4Q05tM2VvR1ljVl9wcW01djFzTjdKMzhhenhPaDhIZlJsb1BKMWNVSGNVWDNhc29VTXFSS1hCQQ?oc=5",
+          "source": "서남투데이",
+          "sourceInitial": "서남",
+          "sourceColor": "#c0392b",
           "publishedAt": "2026-12-31T08:05:28.000Z",
           "tags": [
             "물가"
@@ -433,48 +452,6 @@
           ],
           "price": null,
           "feat": false
-        },
-        {
-          "title": "12월 소비자물가 2.9% 상승, 근원물가 3.0%로 확대",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwRWpZTDBqWHZWRFlRX3lWdFA2RUJnYU1CZkh6d290VlFXRzYyTzJEMThiOHE3Ul8zaFNPYzZtV3VRZlctNEJKVTRR?oc=5",
-          "source": "뉴스N연합",
-          "sourceInitial": "뉴스",
-          "sourceColor": "#3a6ea5",
-          "publishedAt": "2026-12-31T03:28:14.000Z",
-          "tags": [
-            "물가"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "고유가에 올해 물가 2.7% 올라 3년 만에 최고…석유 최고가격제로 0.5%p 낮춰",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4SnhsTVFST093WGk4aU1QaWJ0Q2hSbFYtMlpkdHI2RUlmdnBoRjNFUkFpM3Zub2gxeENCQVFMTm5UTi1vb2hqZ3dOTDhCdnpuQTdWWWtJYXJUNFJ5TGxYSzc1eVdFOFExazE2emdDN00?oc=5",
-          "source": "리드경제",
-          "sourceInitial": "리드",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-31T03:00:53.000Z",
-          "tags": [
-            "물가"
-          ],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "올해 농축산물 물가 0.4% 하락…농산물 3.9% 내릴 때 축산물 4.8% 뛰어",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81NUpUVnVrdC04ZHFLejFIR204YWtMY1hUWjVkODZEaDFidUhiVFQwd2NadVJZYnZ2V3lrX25JcFgwTDFyWS1jRXFXYkFybkdBaFlWNzI4d3MyYnlK?oc=5",
-          "source": "뉴스핌",
-          "sourceInitial": "뉴스",
-          "sourceColor": "#b03a6a",
-          "publishedAt": "2026-12-31T02:23:00.000Z",
-          "tags": [
-            "물가"
-          ],
-          "price": null,
-          "feat": false
         }
       ]
     },
@@ -487,7 +464,7 @@
         "식품 신제품 출시",
         "푸드 트렌드"
       ],
-      "total": 13,
+      "total": 15,
       "items": [
         {
           "title": "hy, 소비자 맞춤형 건강기능식품 브랜드 강화…‘브이푸드 케어’ 신제품 2종 출시",
@@ -519,6 +496,20 @@
           "feat": false
         },
         {
+          "title": "건강식품연구원, ‘울트라 브레인 포스파티딜세린 PS ’출시",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmppRkhvczdocjRMaXJoZzZXS3lMandwa2pFUkJCWTJYZUpmUElIZWMwbk9FLUJibVVsSHVCX3R1VF9FQWVwRGRsSmhIaXRKX1NQOTY1SjhkLUdiTXV0RDVwTWtpeEwtaXJuTU9iNnlaTU9zRnprQU00U1pMS1pzLVNtUVlmYjE0X0NrTzI2MnI5ckkxajd3VHJVa2tVSHl2dnNRYXNVWWttY2lKblZpSzJoSEY?oc=5",
+          "source": "약업닷컴",
+          "sourceInitial": "약업",
+          "sourceColor": "#1a4d8f",
+          "publishedAt": "2027-01-01T02:38:29.000Z",
+          "tags": [
+            "출시"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
           "title": "김재명 동서 명예회장 104세 별세…커피믹스 출시 이끌어",
           "summary": "",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4td21mUlowdjg2UmNsT3Y3ek5IemFzZUY4RDZGY3RwVUxoWnkwWEg2NVFER2kydkM2RUNUMTRHcFZwSkh4WlRxdzE3cG1pZE5UM1FmUEp0UkpRRDU2VC1FbVF5clptWVhp?oc=5",
@@ -526,6 +517,20 @@
           "sourceInitial": "자본",
           "sourceColor": "#8a5cc4",
           "publishedAt": "2026-12-31T05:50:00.000Z",
+          "tags": [
+            "출시"
+          ],
+          "price": null,
+          "feat": false
+        },
+        {
+          "title": "스타벅스, 전통 식재료·숀더쉽 IP 활용…신년 시즌 메뉴 출시",
+          "summary": "",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pWmc4NVlkd3BXbG9TOU10NTMxdjdzYXhNUEhSekV0czk0X1VZQjlMU3dsTUpsU3dRVHpMRk9OUm1ITmYtWk5JcUNIeEdZRUk0UTRJU3M3aEVjdTZaMENmZ3dERVl2RTNkWFZIS3E1MA?oc=5",
+          "source": "스마트경제",
+          "sourceInitial": "스마",
+          "sourceColor": "#3a6ea5",
+          "publishedAt": "2026-12-31T02:45:10.000Z",
           "tags": [
             "출시"
           ],
@@ -564,30 +569,6 @@
           "sourceInitial": "캠페",
           "sourceColor": "#c15a37",
           "publishedAt": "2026-12-31T22:30:00.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "흑백요리사 뜨자 매출 78% 껑충…식품회사가 아니었다",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WWHZPdWFNOVk5aGdOdGVvMHBsS2lRLVpaeTBGOVhmU2lMWFlGQy0teFJQVXh2SlpqRFVvLU1DdlJSYVREQXdnY05IZXlHSTU3eWhaaU5CMNIBV0FVX3lxTE1WWHZPdWFNOVk5aGdOdGVvMHBsS2lRLVpaeTBGOVhmU2lMWFlGQy0teFJQVXh2SlpqRFVvLU1DdlJSYVREQXdnY05IZXlHSTU3eWhaaU5CMA?oc=5",
-          "source": "세계일보",
-          "sourceInitial": "세계",
-          "sourceColor": "#2f7d4f",
-          "publishedAt": "2026-12-31T21:00:00.000Z",
-          "tags": [],
-          "price": null,
-          "feat": false
-        },
-        {
-          "title": "2026년 식품업계 10대 뉴스, “설탕·밀가루·전분 담합 적발, GMO 완전표시제 전격 시행”",
-          "summary": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmNXl0VGw3WENIYWVnTDhrNTRzeGxLLVBUR3NzRnUyOEY4RE4wWWxPYlpFQlV0XzhPa1RNRnBYN0lkN0IweUVnSmtuaVc0OHB3QVMxUGdrbUhjVUtycU0wdlpkX2hWYVB5cjd1Wg?oc=5",
-          "source": "식품외식경제",
-          "sourceInitial": "식품",
-          "sourceColor": "#1a4d8f",
-          "publishedAt": "2026-12-31T05:03:00.000Z",
           "tags": [],
           "price": null,
           "feat": false
